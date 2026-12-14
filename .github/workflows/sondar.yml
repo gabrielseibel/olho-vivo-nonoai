@@ -1,0 +1,12 @@
+name: Diagnóstico
+on:
+  push:
+    branches: [main]
+    paths: [scripts/sondar_camara.py]
+jobs:
+  sondar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/sondar_camara.py
