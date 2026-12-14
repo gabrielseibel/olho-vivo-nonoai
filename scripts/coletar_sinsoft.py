@@ -29,6 +29,8 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 
 BASE = 'https://sistema.sinsoft.com.br/portal.nonoai-rs/'
+PORTAIS = {'prefeitura': 'https://sistema.sinsoft.com.br/portal.nonoai-rs/',
+           'camara': 'https://sistema.sinsoft.com.br/portal.camara.nonoai-rs/'}
 UA = 'Mozilla/5.0 (X11; Linux x86_64) OlhoVivoNonoai/1.0 (+https://github.com/gabrielseibel/olho-vivo-nonoai)'
 PRE = 'ctl00$MainContent$ASPxPageControl1$'
 ANO_SEL = 'ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_Ano'
@@ -640,11 +642,16 @@ def main():
     ap.add_argument('--saida', default='ingest/cache/sinsoft')
     ap.add_argument('--teste', action='store_true')
     ap.add_argument('--so', default='', help='lista: fornecedores,deptos,movimento,api,licitacoes,contratos,diarias,pessoal')
+    ap.add_argument('--portal', default='prefeitura', choices=list(PORTAIS), help='camara: portal da Câmara de Vereadores (só a folha)')
     ap.add_argument('--sondar', action='store_true', help='diagnóstico: páginas de despesa em anos anteriores e folha')
     ap.add_argument('--mes-pessoal', type=int, default=None, help='mês da folha (padrão: o mais recente; anos anteriores: 11)')
     a = ap.parse_args()
+    global BASE
+    BASE = PORTAIS[a.portal]
     raiz = Path(a.saida)
-    pasta = raiz / str(a.ano)
+    pasta = raiz / str(a.ano) / 'camara' if a.portal == 'camara' else raiz / str(a.ano)
+    if a.portal == 'camara':
+        a.so = 'pessoal'
     pasta.mkdir(parents=True, exist_ok=True)
     so = set(filter(None, a.so.split(',')))
     quer = lambda k: not so or k in so  # noqa: E731
@@ -667,6 +674,8 @@ def main():
     if a.sondar:
         return sondar(p, a.ano, log)
     h = etapa(f'portal no ano {a.ano}', lambda: trocar_ano(p, a.ano))
+    if h is None and a.portal == 'camara':
+        h = ''  # a página da folha tem os próprios campos de mês e ano
     if h is None:
         # portal fora do ar: guarda ao menos a API de dados abertos (outro servidor), para o site sair com o resumo
         if quer('api') and not a.teste:

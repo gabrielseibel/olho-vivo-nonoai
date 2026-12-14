@@ -91,7 +91,7 @@ def vinculo(cargo, padrao, cc, carreira):
     return 'Não informado no PDF', None
 
 
-def ler_folha(pdf, cc, carreira):
+def ler_folha(pdf, cc, carreira, camara=False):
     t = texto(pdf)
     m = re.search(r'Periodo:\s*(\d{2})/(\d{4})', t)
     referencia = f'{m.group(2)}-{m.group(1)}' if m else None
@@ -119,11 +119,15 @@ def ler_folha(pdf, cc, carreira):
             continue
         regime, nivel = vinculo(cargo, padrao_v, cc, carreira)
         cargo_limpo = re.sub(r'\s*-?\s*(LEI\s*)?\d{3,4}/\d{2,4}$', '', cargo).strip(' -')
+        if camara and re.search(r'VEREADOR|PRESIDENTE', c):
+            regime, nivel = 'Agente político', None
+            cargo_limpo = 'Vereadores' if re.fullmatch(r'VEREADOR(ES|A)?', c) else cargo_limpo
         partes = {'salario': round(venc_v, 2)}
         if outros_v:
             partes['outros'] = round(outros_v, 2)
         pessoas.append({
-            'nome': nome, 'funcao': f'{nivel} - {cargo_limpo}' if nivel else cargo_limpo, 'lotacao': area(cargo).upper(),
+            'nome': nome, 'funcao': f'{nivel} - {cargo_limpo}' if nivel else cargo_limpo,
+            'lotacao': 'PODER LEGISLATIVO/Câmara Municipal de Vereadores' if camara else area(cargo).upper(),
             'regime': regime, 'admissao': admissao, 'rescisao': '', 'bruto': bruto, 'partes': partes, 'fg': [],
         })
     for g in fora.values():
@@ -135,24 +139,43 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--ano', type=int, required=True)
     ap.add_argument('--dir', default='ingest/cache/sinsoft')
+    ap.add_argument('--orgao', default='prefeitura', choices=['prefeitura', 'camara'])
     a = ap.parse_args()
-    pasta = Path(a.dir) / str(a.ano) / 'pessoal'
-    folhas = sorted(pasta.glob('FOLHA_EXECUTIVO_*.pdf'), key=lambda p: p.name.split('_')[2], reverse=True)
+    camara = a.orgao == 'camara'
+    pasta = Path(a.dir) / str(a.ano) / ('camara' if camara else '') / 'pessoal'
+    mes_ano = lambda p: (re.search(r'_(\d{2})_(\d{4})\.pdf$', p.name) or re.search(r'()()$', '')).groups()  # noqa: E731
+    folhas = [p for p in pasta.glob('*.pdf') if not p.name.upper().startswith('PLANILHA') and re.search(r'_\d{2}_\d{4}\.pdf$', p.name)]
+    folhas = [p for p in folhas if camara or p.name.startswith('FOLHA_EXECUTIVO')]
+    folhas.sort(key=lambda p: (mes_ano(p)[1], mes_ano(p)[0]), reverse=True)
     if not folhas:
-        print(f'sem FOLHA_EXECUTIVO_*.pdf em {pasta}')
+        print(f'sem PDF de folha em {pasta}')
         return 1
     pdf = folhas[0]
-    mm = pdf.name.split('_')[2]
-    cc, carreira = tabela_salarial(pasta / f'PLANILHA_{mm}_{a.ano}.pdf')
-    referencia, pessoas, fora, lidas = ler_folha(pdf, cc, carreira)
-    if len(pessoas) < 50:
+    mm = mes_ano(pdf)[0]
+    planilha = pasta / f'PLANILHA_{mm}_{a.ano}.pdf'
+    if camara and not planilha.exists():
+        planilha = Path(a.dir) / str(a.ano) / 'pessoal' / f'PLANILHA_{mm}_{a.ano}.pdf'
+    cc, carreira = tabela_salarial(planilha)
+    referencia, pessoas, fora, lidas = ler_folha(pdf, cc, carreira, camara=camara)
+    if len(pessoas) < (5 if camara else 50):
         print(f'✖ só {len(pessoas)} pessoas lidas de {lidas} linhas em {pdf.name}: formato mudou?')
+        print(texto(pdf)[:2500])
         return 1
     saida = Path(a.dir) / str(a.ano) / 'pessoal.json'
+    atual = json.loads(saida.read_text(encoding='utf-8')) if saida.exists() else {}
+    if camara:
+        if not atual.get('pessoas'):
+            print('✖ grave a folha da prefeitura antes da Câmara')
+            return 1
+        atual['camara'] = {'referencia': referencia, 'pessoas': pessoas, 'fora': fora}
+        saida.write_text(json.dumps(atual, ensure_ascii=False, indent=0), encoding='utf-8')
+        from collections import Counter
+        print(f'✔ {saida} (Câmara): folha {referencia}, {len(pessoas)} pessoas ({lidas} linhas em {pdf.name}); vínculos:', dict(Counter(p['regime'] for p in pessoas)))
+        return 0
     saida.write_text(json.dumps({
         'referencia': referencia, 'pessoas': pessoas, 'fora': fora,
         'coletadoEm': dt.datetime.now(dt.timezone(dt.timedelta(hours=-3))).isoformat(timespec='seconds'),
-        'fonte': 'https://sistema.sinsoft.com.br/portal.nonoai-rs/WebPessoal.aspx', 'camara': None,
+        'fonte': 'https://sistema.sinsoft.com.br/portal.nonoai-rs/WebPessoal.aspx', 'camara': atual.get('camara'),
         'nota': ('Em Nonoai a folha sai em PDF sem o tipo de vínculo e sem a secretaria. Aqui, cargo em comissão (CC) '
                  'é quem tem o salário-base igual a um dos valores de CC da tabela salarial do mês; efetivo é o cargo de carreira '
                  '("EST", "estatutário" ou valor da tabela de carreira); o setor foi deduzido pelo cargo. "Outros valores do mês" '
