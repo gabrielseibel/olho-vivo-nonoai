@@ -1,38 +1,54 @@
 #!/usr/bin/env python3
-"""Diagnóstico 2: página de servidores da Câmara (HTML) e PDFs PLANILHA_* da Câmara."""
+"""Diagnóstico 3: paginação da grade de servidores da Câmara (callback DevExpress) e botões de exportar."""
 import re, urllib.parse, urllib.request, http.cookiejar
-from pathlib import Path
 from bs4 import BeautifulSoup
 B = 'https://sistema.sinsoft.com.br/portal.camara.nonoai-rs/'
 UA = {'User-Agent': 'Mozilla/5.0 OlhoVivoNonoai'}
 op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
-CPF = re.compile(r'\b(\d{3})[.\s]?(\d{3})[.\s]?(\d{3})-?(\d{2})\b')
-masc = lambda t: CPF.sub(lambda m: f'***.{m.group(2)}.{m.group(3)}-**', t)
-def get(u, corpo=None):
+def req(pag, dados=None):
+    corpo = urllib.parse.urlencode(dados).encode() if dados is not None else None
+    h = {**UA, **({'Content-Type': 'application/x-www-form-urlencoded'} if corpo else {})}
     try:
-        with op.open(urllib.request.Request(u, corpo, {**UA, **({'Content-Type': 'application/x-www-form-urlencoded'} if corpo else {})}), timeout=90) as r:
-            return r.status, r.read()
+        with op.open(urllib.request.Request(B + pag, corpo, h), timeout=90) as r:
+            return r.status, r.read(), r.headers.get('Content-Type', ''), r.headers.get('Content-Disposition', '')
     except Exception as e:
-        return getattr(e, 'code', 'ERRO'), b''
-get(B + 'Inicio.aspx')
-st, b = get(B + 'WebPessoal.aspx'); h = b.decode('utf-8', 'replace'); s = BeautifulSoup(h, 'html.parser')
-print('WebPessoal', st, len(b))
-main = s.find(id=re.compile('MainContent'))
-print('texto:', masc(' '.join((main or s).get_text(' ', strip=True).split()))[:1500])
-for g in s.find_all('table', id=re.compile('Grid', re.I)):
-    hdr = [c.get_text(' ', strip=True) for c in g.find_all(['td', 'th'], class_=re.compile('dxgvHeader'))]
-    rows = g.find_all('tr', id=re.compile(r'DXDataRow\d+$'))
-    pg = g.find(class_=re.compile('dxp-summary'))
-    if hdr or rows:
-        print('GRADE', g.get('id'), hdr, len(rows), pg.get_text(strip=True) if pg else None)
-        for r in rows[:4]: print('   ', masc(' | '.join(c.get_text(' ', strip=True)[:40] for c in r.find_all('td', recursive=False))))
-print('selects:', [(x.get('name'), [o.get_text(strip=True) for o in x.find_all('option')][:5]) for x in s.find_all('select')])
-print('botões:', [((i.get('name') or '')[-40:], i.get('value') or i.get('src')) for i in s.find_all('input') if i.get('type') in ('submit', 'image')][:15])
-MESES = ['JANEIRO', 'FEVEREIRO', 'MARCO', 'ABRIL', 'MAIO', 'JUNHO', 'JULHO', 'AGOSTO', 'SETEMBRO', 'OUTUBRO', 'NOVEMBRO', 'DEZEMBRO']
-for ano, meses in [(2026, range(12, 6, -1)), (2025, [11, 12]), (2024, [11])]:
-    for m in meses:
-        for n in [f'PLANILHA_{m:02d}_{ano}.pdf', f'FOLHA_LEGISLATIVO_{m:02d}_{ano}.pdf']:
-            st, b = get(B + urllib.parse.quote(f'PESSOAL/{ano}/{MESES[m-1]}/{n}'))
-            if st == 200 and b[:4] == b'%PDF':
-                d = Path(f'ingest/cache/sinsoft/{ano}/camara/pessoal'); d.mkdir(parents=True, exist_ok=True); (d / n).write_bytes(b)
-                print('  ✓', ano, MESES[m-1], n, len(b))
+        return getattr(e, 'code', 'ERRO'), b'', '', ''
+def campos(html):
+    s = BeautifulSoup(html, 'html.parser'); d = {}
+    for el in s.find('form').find_all(['input', 'select', 'textarea']):
+        n = el.get('name')
+        if not n or el.get('type') in ('submit', 'button', 'image', 'reset', 'file', 'checkbox', 'radio'): continue
+        if el.name == 'select':
+            o = el.find('option', selected=True) or el.find('option'); d[n] = o.get('value', '') if o else ''
+        else: d[n] = el.get('value', '')
+    d['__EVENTTARGET'] = ''; d['__EVENTARGUMENT'] = ''
+    return d
+def nomes(t):
+    return re.findall(r'DXDataRow\d+"[^>]*>\s*<td[^>]*>([^<]{3,40})<', t)[:3]
+req('Inicio.aspx')
+st, b, ct, cd = req('WebPessoal.aspx'); h = b.decode('utf-8', 'replace')
+m = re.search(r"window\['MainContent_ASPxPageControl1_ASPxGridView1'\] = dxo;(.{0,900})", h, re.S)
+print('cliente da grade:', re.sub(r'\s+', ' ', m.group(1))[:700] if m else None)
+uid = 'ctl00$MainContent$ASPxPageControl1$ASPxGridView1'
+print('página 1:', nomes(h))
+s = BeautifulSoup(h, 'html.parser')
+print('botões:', [((i.get('name') or '')[-45:], i.get('value') or i.get('src'), (i.find_parent('div') or {}).get('id')) for i in s.find_all('input') if i.get('type') in ('submit', 'image') and 'MainContent' in (i.get('name') or '')])
+print('textos dos botões:', [x.get_text(' ', strip=True) for x in s.find_all(class_=re.compile('dxb')) if x.get_text(strip=True)][:20])
+# callbacks
+for arg in ['c0:KV|2;[];GB|20;12|PAGERONCLICK3|PN1;', 'c0:GB|20;12|PAGERONCLICK3|PN1;', 'GB|20;12|PAGERONCLICK3|PN1;', 'c0:KV|' ]:
+    d = campos(h); d['__CALLBACKID'] = uid; d['__CALLBACKPARAM'] = arg
+    st, b2, ct, cd = req('WebPessoal.aspx', d)
+    t = b2.decode('utf-8', 'replace')
+    print('callback', repr(arg), st, len(b2), t[:120].replace('\n', ' '), nomes(t))
+# postback com tamanho de página
+for arg in ['12|PAGERONCLICK3|PN1', '12|PAGERONCLICK6|PSP100', '12|PAGERONCLICK3|PSA']:
+    d = campos(h); d['__EVENTTARGET'] = uid; d['__EVENTARGUMENT'] = arg
+    st, b2, ct, cd = req('WebPessoal.aspx', d)
+    print('postback', arg, st, len(b2), nomes(b2.decode('utf-8', 'replace')))
+# botões submit da página: o que cada um devolve
+for i in s.find_all('input', type='submit'):
+    n = i.get('name') or ''
+    if 'MainContent' not in n: continue
+    d = campos(h); d[n] = i.get('value') or 'x'
+    st, b2, ct, cd = req('WebPessoal.aspx', d)
+    print('botão', n[-30:], st, len(b2), ct[:30], cd[:80], b2[:60] if 'html' not in ct else nomes(b2.decode('utf-8', 'replace')))
