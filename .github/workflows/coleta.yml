@@ -41,8 +41,9 @@ jobs:
           ATUAL=$(TZ=America/Sao_Paulo date +%Y)
           SO="${{ github.event.inputs.so }}"
           if [ "$MODO" = teste ]; then
-            python3 -u scripts/coletar_sinsoft.py --ano $ATUAL --teste ${SO:+--so $SO} 2>&1 | tee coleta.log
-            python3 -u scripts/coletar_sinsoft.py --ano $((ATUAL-1)) --teste --so movimento,licitacoes 2>&1 | tee -a coleta.log
+            python3 -u scripts/coletar_sinsoft.py --ano $((ATUAL-1)) --sondar 2>&1 | tee coleta.log
+            python3 -u scripts/coletar_sinsoft.py --ano $((ATUAL-2)) --sondar 2>&1 | tee -a coleta.log
+            python3 -u scripts/coletar_sinsoft.py --ano $ATUAL --sondar 2>&1 | tee -a coleta.log
           else
             ANOS="${{ github.event.inputs.anos }}"; [ -z "$ANOS" ] && ANOS=$ATUAL
             for ANO in $ANOS; do python3 -u scripts/coletar_sinsoft.py --ano $ANO ${SO:+--so $SO} 2>&1 | tee -a coleta.log; done

@@ -582,6 +582,41 @@ def compactar_movimento(mov):
             'fornecedores': list(forn), 'rubricas': rub, 'projetos': proj, 'linhas': linhas}
 
 
+def sondar(p, ano, log):
+    """Diagnóstico: com quais meses do cabeçalho as páginas de despesa abrem num ano anterior; folha."""
+    for mes in ['12', '11', '6', '1', '0']:
+        try:
+            h = p.html('Inicio.aspx')
+            d = campos(h)
+            d[ANO_SEL] = str(ano)
+            d[MES_SEL] = mes
+            d['__EVENTTARGET'] = MES_SEL
+            p.html('Inicio.aspx', d)
+        except Exception as e:  # noqa: BLE001
+            log(f'  mês {mes}: troca falhou {e}')
+            continue
+        for pag in ['Emp_Desp_OrgaoDeptoSubdepto.aspx', 'Emp_DespFuncao.aspx', 'Emp_Desp_Orgao.aspx', 'Emp_Empresas.aspx']:
+            try:
+                b, ct, cd = p.req(pag, tentativas=1)
+                t = b.decode('utf-8', 'replace')
+                per = re.search(r'Per[ií]odo de (\d{2}/\d{2}/\d{4}) at\S* (\d{2}/\d{2}/\d{4})', t)
+                log(f'  {ano} mês {mes} {pag}: ok {len(b)}b período={per.groups() if per else None}')
+            except Exception as e:  # noqa: BLE001
+                log(f'  {ano} mês {mes} {pag}: {repr(e)[:80]}')
+    # folha: o que a página devolve
+    html = p.html('WebPessoal.aspx')
+    d = campos(html)
+    d['ctl00$MainContent$Dp_mes'] = '11'
+    d['ctl00$MainContent$Dp_Ano'] = str(ano)
+    d['ctl00$MainContent$Confirma'] = 'Confirma'
+    h = p.html('WebPessoal.aspx', d)
+    rows, pg = linhas_grade(h, 'ASPxGridView1')
+    log('  folha 11/', ano, 'linhas:', rows, pg, 'selects:', {k: v for k, v in d.items() if 'Dp_' in k})
+    s = BeautifulSoup(h, 'html.parser')
+    log('  tabelas com Grid:', [t.get('id') for t in s.find_all('table', id=re.compile('Grid'))][:6])
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     hoje = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3)))
@@ -589,6 +624,7 @@ def main():
     ap.add_argument('--saida', default='ingest/cache/sinsoft')
     ap.add_argument('--teste', action='store_true')
     ap.add_argument('--so', default='', help='lista: fornecedores,deptos,movimento,licitacoes,contratos,diarias,pessoal')
+    ap.add_argument('--sondar', action='store_true', help='diagnóstico: páginas de despesa em anos anteriores e folha')
     ap.add_argument('--mes-pessoal', type=int, default=None, help='mês da folha (padrão: o mais recente; anos anteriores: 11)')
     a = ap.parse_args()
     raiz = Path(a.saida)
@@ -612,6 +648,8 @@ def main():
             log(f'  ✖ {nome}: {e}')
             return None
 
+    if a.sondar:
+        return sondar(p, a.ano, log)
     h = etapa(f'portal no ano {a.ano}', lambda: trocar_ano(p, a.ano))
     if h is None:
         return 1
