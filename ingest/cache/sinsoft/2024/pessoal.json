@@ -6304,8 +6304,237 @@
 "total": 0.0
 }
 },
-"coletadoEm": "2026-12-14T18:14:18-03:00",
+"coletadoEm": "2026-12-14T18:22:55-03:00",
 "fonte": "https://sistema.sinsoft.com.br/portal.nonoai-rs/WebPessoal.aspx",
-"camara": null,
+"camara": {
+"referencia": "2024-11",
+"pessoas": [
+{
+"nome": "BENILDES CASARIN ZANATTA",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "CLAIRIANE TERESINHA HAHN",
+"funcao": "AGENTE LEGISLATIVO",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "03/11/2008",
+"rescisao": "",
+"bruto": 7562.55,
+"partes": {
+"salario": 5521.12,
+"outros": 2041.43
+},
+"fg": []
+},
+{
+"nome": "DIMAS DALE TESE DAMO",
+"funcao": "TELEFONISTA/RECEPCIONISTA",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "01/04/2019",
+"rescisao": "",
+"bruto": 3534.42,
+"partes": {
+"salario": 2053.31,
+"outros": 1481.11
+},
+"fg": []
+},
+{
+"nome": "LEOMAR BONETTI",
+"funcao": "CONTADOR",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "04/03/2008",
+"rescisao": "",
+"bruto": 28253.83,
+"partes": {
+"salario": 7727.91,
+"outros": 20525.92
+},
+"fg": []
+},
+{
+"nome": "LUCIANA ZANOVELLO",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "LUIS FERNANDO BACKSCHAT",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "MANOELI PEREIRA",
+"funcao": "OFICIAL LEGISLATIVO",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "01/07/2016",
+"rescisao": "",
+"bruto": 7345.6,
+"partes": {
+"salario": 4562.91,
+"outros": 2782.69
+},
+"fg": []
+},
+{
+"nome": "MARCELE CASIA CAZAROTTO",
+"funcao": "Presidente da Câmara (vereador)",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 5770.57,
+"partes": {
+"salario": 5770.57
+},
+"fg": []
+},
+{
+"nome": "MARTA REGINA PREDEBON CARESIA",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "NELSO DOS SANTOS",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "PAULO CESAR DALLA ROSA",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "PAULO ROBERTO DA ROSA",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "ROMILDA DE FÁTIMA PADILHA",
+"funcao": "SERVENTE",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "09/05/2013",
+"rescisao": "",
+"bruto": 3435.85,
+"partes": {
+"salario": 2107.23,
+"outros": 1328.62
+},
+"fg": []
+},
+{
+"nome": "SERGIO LUIZ MONTAGNA",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "SILVANA TERESINHA MAGRI FARIAS",
+"funcao": "CC3 - ASSESSOR JURIDICO",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Cargo em comissão",
+"admissao": "03/01/2022",
+"rescisao": "",
+"bruto": 4643.62,
+"partes": {
+"salario": 4148.1,
+"outros": 495.52
+},
+"fg": []
+},
+{
+"nome": "TALITA RIZZI",
+"funcao": "CC2 - ASSISTENTE DE COMUNICAÇÃO",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Cargo em comissão",
+"admissao": "19/06/2024",
+"rescisao": "",
+"bruto": 2984.38,
+"partes": {
+"salario": 2488.86,
+"outros": 495.52
+},
+"fg": []
+}
+],
+"fora": {
+"aposentadosPensionistas": {
+"n": 1,
+"total": 2307.94
+},
+"estagiariosAprendizes": {
+"n": 0,
+"total": 0.0
+}
+}
+},
 "nota": "Em Nonoai a folha sai em PDF sem o tipo de vínculo e sem a secretaria. Aqui, cargo em comissão (CC) é quem tem o salário-base igual a um dos valores de CC da tabela salarial do mês; efetivo é o cargo de carreira (\"EST\", \"estatutário\" ou valor da tabela de carreira); o setor foi deduzido pelo cargo. \"Outros valores do mês\" juntam adicionais, gratificações, horas extras e férias. A folha da Câmara de Vereadores não está nesse arquivo."
 }
