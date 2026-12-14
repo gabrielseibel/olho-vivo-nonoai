@@ -251,9 +251,10 @@ export function montarBundleSinsoft(e: EntradaSinsoft): Bundle {
     const nomeBruto = base.fornecedor;
     const k = chaveNome(nomeBruto);
     const cnpj = docs.get(k) ?? null;
-    const tipo = tipoDoCredor(nomeBruto, cnpj);
+    // salários, férias e encargos (elemento 3.1) saem em nome de cada servidor: entram como folha, sem nome
+    const tipo = /^31/.test(base.rubrica ?? '') ? 'FOLHA' : tipoDoCredor(nomeBruto, cnpj);
     const id = tipo === 'FOLHA' ? 'FOLHA' : cnpj ?? `S${codigos.get(k) ?? hashCurto(k)}`;
-    const credorNome = tipo === 'FOLHA' ? 'Servidores municipais (folha de pagamento)' : tipo === 'PF' ? 'Pessoa física' : nomeEmpresa(nomeBruto);
+    const credorNome = tipo === 'FOLHA' ? 'Servidores municipais (folha e encargos)' : tipo === 'PF' ? 'Pessoa física' : nomeEmpresa(nomeBruto);
     if (!fornecedores.has(id)) {
       const info = cnpj ? e.cnpjs.get(cnpj) : null;
       fornecedores.set(id, {
