@@ -19,7 +19,7 @@ with sync_playwright() as p:
             alvo = linhas.nth(i); break
     alvo = alvo or linhas.first
     print('linha:', alvo.inner_text().replace('\n', ' | ')[:200])
-    btn = alvo.locator('input, img, a').last
+    btn = alvo.locator('img').last
     print('botão:', btn.evaluate('e => e.outerHTML')[:400])
     novas = []
     ctx.on('page', lambda pg: novas.append(pg))
@@ -34,9 +34,9 @@ with sync_playwright() as p:
         except Exception: pass
     print('URL depois:', alvo_pg.url, '| abas novas:', len(novas))
     corpo = alvo_pg.inner_text('body')
-    i = max(corpo.find('PROVENTO'), corpo.find('Provento'), corpo.find('RUBRICA'), corpo.find('Rubrica'), 0)
+    i = corpo.find('Informações do Funcionário')
     print('=== texto (trecho) ===')
-    print(corpo[max(0, i - 1500): i + 4000])
+    print(corpo[i: i + 6000] if i >= 0 else corpo[-5000:])
     for fr in alvo_pg.frames[1:]:
         try: print('=== frame', fr.url, '===\n', fr.inner_text('body')[:3000])
         except Exception as e: print('frame', fr.url, e)
