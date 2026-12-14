@@ -2,7 +2,7 @@ name: Sonda (folha da Câmara com detalhe)
 on:
   workflow_dispatch:
   push:
-    paths: [scripts/camara_folha.py, .github/workflows/sonda-camara.yml]
+    paths: [scripts/camara_folha.py, scripts/sonda_voltar.py, .github/workflows/sonda-camara.yml]
 jobs:
   sonda:
     runs-on: ubuntu-latest
@@ -13,7 +13,7 @@ jobs:
         with: { python-version: '3.12' }
       - run: pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null 2>&1
       - run: |
-          mkdir -p /tmp/x && python -u scripts/camara_folha.py --anos 2026 --dir /tmp/x --limite-min 3
+          python -u scripts/sonda_voltar.py; exit 0
           python3 - <<'PY'
           import json, glob
           for f in sorted(glob.glob('/tmp/x/2026/folha/*.json'))[-1:]:
