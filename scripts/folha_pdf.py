@@ -179,7 +179,7 @@ def main():
         'nota': ('Em Nonoai a folha sai em PDF sem o tipo de vínculo e sem a secretaria. Aqui, cargo em comissão (CC) '
                  'é quem tem o salário-base igual a um dos valores de CC da tabela salarial do mês; efetivo é o cargo de carreira '
                  '("EST", "estatutário" ou valor da tabela de carreira); o setor foi deduzido pelo cargo. "Outros valores do mês" '
-                 'juntam adicionais, gratificações, horas extras e férias. A folha da Câmara de Vereadores não está nesse arquivo.'),
+                 'juntam adicionais, gratificações, horas extras e férias. A Câmara de Vereadores tem folha própria, no botão acima.'),
     }, ensure_ascii=False, indent=0), encoding='utf-8')
     from collections import Counter
     print(f'✔ {saida}: folha {referencia}, {len(pessoas)} pessoas na lista ({lidas} linhas no PDF), fora da lista: {fora}')

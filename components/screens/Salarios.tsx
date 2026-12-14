@@ -42,7 +42,7 @@ function DetalheServidor({ s, p, folha, aoFechar }: { s: Servidor | null; p: Pes
   return (
     <Sheet aberto={!!s} aoFechar={aoFechar} titulo="Servidor"
       rodape={
-        <a href={ds.links.servidores ?? p.fonte} target="_blank" rel="noopener noreferrer"
+        <a href={(orgao === 'camara' ? ds.links.servidoresCamara : undefined) ?? ds.links.servidores ?? p.fonte} target="_blank" rel="noopener noreferrer"
           className="flex h-12 w-full items-center justify-center gap-2 rounded-xl border border-linha text-[15px] font-bold text-marca active:bg-slate-50">
           <ExternalLink size={18} aria-hidden /> Ver no portal oficial
         </a>
@@ -320,18 +320,18 @@ function Folha({ p, folha, orgao, params }: { p: Pessoal; folha: FolhaOrgao; org
 
       <footer className="space-y-2 px-1 pb-4 text-[13px] leading-relaxed text-suave">
         <p>
-          Salário bruto do mês, como publicado no Portal da Transparência (Relação de Servidores/Remunerações{orgao === 'camara' ? ', entidade Câmara Municipal de Vereadores' : ''}), sem os descontos.
+          Salário bruto do mês, como publicado no Portal da Transparência (Relação de Servidores/Remunerações{orgao === 'camara' ? ', no portal da própria Câmara' : ''}), sem os descontos.
           Pode variar de um mês para outro por horas extras, férias e convocações.
         </p>
         {p.nota && orgao !== 'camara' && <p>{p.nota}</p>}
         {(ap.n > 0 || ea.n > 0) && (
           <p>
-            Não aparecem por nome:{ap.n > 0 ? ` ${ap.n} aposentados e pensionistas (${porExtenso(ap.total)} no mês)` : ''}{ap.n > 0 && ea.n > 0 ? ' e' : ''}
-            {ea.n > 0 ? ` ${ea.n} estagiários e aprendizes (${porExtenso(ea.total)})` : ''}.
+            Não aparecem por nome:{ap.n > 0 ? ` ${ap.n} ${ap.n === 1 ? 'aposentado ou pensionista' : 'aposentados e pensionistas'} (${porExtenso(ap.total)} no mês)` : ''}{ap.n > 0 && ea.n > 0 ? ' e' : ''}
+            {ea.n > 0 ? ` ${ea.n} ${ea.n === 1 ? 'estagiário ou aprendiz' : 'estagiários e aprendizes'} (${porExtenso(ea.total)})` : ''}.
           </p>
         )}
         <p>
-          <a className="font-semibold text-marca underline underline-offset-2" href={ds.links.servidores ?? p.fonte} target="_blank" rel="noopener noreferrer">Relação de servidores no portal oficial</a>.
+          <a className="font-semibold text-marca underline underline-offset-2" href={ds.links.servidores ?? p.fonte} target="_blank" rel="noopener noreferrer">{orgao === 'camara' ? 'Servidores da Câmara no portal oficial' : 'Relação de servidores no portal oficial'}</a>.
         </p>
       </footer>
 

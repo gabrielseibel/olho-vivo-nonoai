@@ -228,7 +228,7 @@ export interface Dataset {
   qualidade: Qualidade;
   municipio: { nome: string; uf: string; ibge: string; populacao: number; fontePopulacao: string };
   limitesDispensa: { ano: number; obras: number; compras: number; fonte: string };
-  links: { portal: string; despesas: string; licitacoes: string; dadosAbertos: string; apiEmpenho: string; servidores?: string };
+  links: { portal: string; despesas: string; licitacoes: string; dadosAbertos: string; apiEmpenho: string; servidores?: string; servidoresCamara?: string };
   resumo: Resumo;
   gastos: Gasto[];
   fornecedores: Fornecedor[];

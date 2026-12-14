@@ -48,6 +48,7 @@ export const LINKS = {
   dadosAbertos: 'https://solucoes.sinsoft.com.br/dados-abertos-por-api/NONOAI',
   apiEmpenho: '',
   servidores: `${PORTAL}/WebPessoal.aspx`,
+  servidoresCamara: 'https://sistema.sinsoft.com.br/portal.camara.nonoai-rs/WebPessoal.aspx',
 };
 
 export const TCE = {
