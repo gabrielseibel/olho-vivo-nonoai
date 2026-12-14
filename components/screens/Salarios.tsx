@@ -323,6 +323,7 @@ function Folha({ p, folha, orgao, params }: { p: Pessoal; folha: FolhaOrgao; org
           Salário bruto do mês, como publicado no Portal da Transparência (Relação de Servidores/Remunerações{orgao === 'camara' ? ', entidade Câmara Municipal de Vereadores' : ''}), sem os descontos.
           Pode variar de um mês para outro por horas extras, férias e convocações.
         </p>
+        {p.nota && orgao !== 'camara' && <p>{p.nota}</p>}
         {(ap.n > 0 || ea.n > 0) && (
           <p>
             Não aparecem por nome:{ap.n > 0 ? ` ${ap.n} aposentados e pensionistas (${porExtenso(ap.total)} no mês)` : ''}{ap.n > 0 && ea.n > 0 ? ' e' : ''}

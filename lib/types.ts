@@ -194,6 +194,7 @@ export interface Servidor {
   vinculos: VinculoServidor[];
 }
 
+/** Folha publicada. `nota`: como os dados foram lidos, quando a fonte não diz tudo (ex.: PDF sem o vínculo). */
 export interface FolhaOrgao {
   referencia: string;         // "2026-11"
   servidores: Servidor[];
@@ -204,6 +205,8 @@ export interface FolhaOrgao {
 export interface Pessoal extends FolhaOrgao {
   coletadoEm: string;
   fonte: string;
+  /** como os dados foram lidos, quando a fonte não diz tudo (ex.: folha em PDF sem o vínculo) */
+  nota?: string | null;
   camara?: FolhaOrgao | null;
 }
 

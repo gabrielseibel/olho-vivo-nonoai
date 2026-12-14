@@ -10,10 +10,10 @@ interface PessoaBruta {
   partes: Partial<Record<F.ParteSalario, number>>; fg: string[]; cargoDetalhe?: string; funcaoDetalhe?: string;
 }
 interface FolhaBruta { referencia: string; pessoas: PessoaBruta[]; fora: F.FolhaOrgao['fora'] }
-interface Bruto extends FolhaBruta { coletadoEm: string; fonte: string; camara?: FolhaBruta | null }
+interface Bruto extends FolhaBruta { coletadoEm: string; fonte: string; nota?: string | null; camara?: FolhaBruta | null }
 
 const MINUSC = new Set(['de', 'da', 'do', 'das', 'dos', 'e', 'em', 'a', 'o', 'para', 'com']);
-const SIGLAS = /^(PIM|CRAS|CREAS|ESF|UBS|SUS|FUNDEB|MDE|EMEF|EMEI|CMEI|PSF|ACS|SAMU|CC\d*|FG\d*)$/;
+const SIGLAS = /^(PIM|CPA|CRAS|CREAS|ESF|UBS|SUS|FUNDEB|MDE|EMEF|EMEI|CMEI|PSF|ACS|SAMU|CC\d*|FG\d*)$/;
 
 export function titulo(s: string) {
   return s.replace(/\s+/g, ' ').trim().split(' ').map((w, i) => {
@@ -86,7 +86,7 @@ function paraFolha(b: FolhaBruta, primeiroId: number): F.FolhaOrgao {
 
 export function paraPessoal(b: Bruto): F.Pessoal {
   return {
-    ...paraFolha(b, 1), coletadoEm: b.coletadoEm, fonte: b.fonte,
+    ...paraFolha(b, 1), coletadoEm: b.coletadoEm, fonte: b.fonte, nota: b.nota ?? null,
     camara: b.camara?.pessoas?.length ? paraFolha(b.camara, 10001) : null,
   };
 }

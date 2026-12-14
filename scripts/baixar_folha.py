@@ -50,18 +50,21 @@ def main():
         for pasta in pastas:
             for nome in NOMES:
                 n = nome.format(mm=f'{mes:02d}', ano=ano)
+                destino = Path(a.saida) / str(ano) / 'pessoal' / n
+                if destino.exists() and not (ano == hoje.year and mes >= hoje.month - 1):
+                    ok = ok or n.startswith('FOLHA_EXECUTIVO')
+                    continue
                 url = BASE + urllib.parse.quote(f'PESSOAL/{ano}/{pasta}/{n}')
                 b = baixar(url)
                 time.sleep(0.3)
                 if b:
-                    destino = Path(a.saida) / str(ano) / 'pessoal' / n
                     destino.parent.mkdir(parents=True, exist_ok=True)
                     destino.write_bytes(b)
                     print(f'  ✓ {ano}/{pasta}/{n}: {len(b)} bytes')
-                    ok = True
+                    ok = ok or n.startswith('FOLHA_EXECUTIVO')
                     achou += 1
         if ok:
-            feitos.add(ano)  # o mês mais recente com arquivos basta
+            feitos.add(ano)  # o mês mais recente com a folha basta
     print(f'fim: {achou} arquivo(s)')
     return 0 if achou else 1
 
