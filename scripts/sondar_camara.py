@@ -34,21 +34,17 @@ print('página 1:', nomes(h))
 s = BeautifulSoup(h, 'html.parser')
 print('botões:', [((i.get('name') or '')[-45:], i.get('value') or i.get('src'), (i.find_parent('div') or {}).get('id')) for i in s.find_all('input') if i.get('type') in ('submit', 'image') and 'MainContent' in (i.get('name') or '')])
 print('textos dos botões:', [x.get_text(' ', strip=True) for x in s.find_all(class_=re.compile('dxb')) if x.get_text(strip=True)][:20])
-# callbacks
-for arg in ['c0:KV|2;[];GB|20;12|PAGERONCLICK3|PN1;', 'c0:GB|20;12|PAGERONCLICK3|PN1;', 'GB|20;12|PAGERONCLICK3|PN1;', 'c0:KV|' ]:
-    d = campos(h); d['__CALLBACKID'] = uid; d['__CALLBACKPARAM'] = arg
+for bt in ['ImageButton6', 'ImageButton4', 'ImageButton3']:
+    d = campos(h); n = 'ctl00$MainContent$ASPxPageControl1$' + bt; d[n + '.x'] = '9'; d[n + '.y'] = '9'
     st, b2, ct, cd = req('WebPessoal.aspx', d)
-    t = b2.decode('utf-8', 'replace')
-    print('callback', repr(arg), st, len(b2), t[:120].replace('\n', ' '), nomes(t))
-# postback com tamanho de página
-for arg in ['12|PAGERONCLICK3|PN1', '12|PAGERONCLICK6|PSP100', '12|PAGERONCLICK3|PSA']:
-    d = campos(h); d['__EVENTTARGET'] = uid; d['__EVENTARGUMENT'] = arg
-    st, b2, ct, cd = req('WebPessoal.aspx', d)
-    print('postback', arg, st, len(b2), nomes(b2.decode('utf-8', 'replace')))
-# botões submit da página: o que cada um devolve
-for i in s.find_all('input', type='submit'):
-    n = i.get('name') or ''
-    if 'MainContent' not in n: continue
-    d = campos(h); d[n] = i.get('value') or 'x'
-    st, b2, ct, cd = req('WebPessoal.aspx', d)
-    print('botão', n[-30:], st, len(b2), ct[:30], cd[:80], b2[:60] if 'html' not in ct else nomes(b2.decode('utf-8', 'replace')))
+    print('export', bt, st, len(b2), ct[:40], cd[:90])
+    if b2 and 'html' not in ct:
+        t = b2.decode('latin-1')
+        print('   ', re.sub(r'\d{3}\.?\d{3}\.?\d{3}-?\d{2}', '***', t[:1500]).replace('\r', '').replace('\n', ' ⏎ '))
+        break
+for banco in ['CAM_B_CANONO']:
+    import json
+    r = urllib.request.Request(f'https://solucoes.sinsoft.com.br/api/pagamentos-efetuados/porAno/2026?banco={banco}&numero=1', json.dumps({'banco': {'banco': banco, 'numero': 1}}).encode(), {**UA, 'Content-Type': 'application/json'})
+    try:
+        with op.open(r, timeout=60) as x: t = x.read(); print('api', banco, len(t), t[:400])
+    except Exception as e: print('api', banco, e)
