@@ -526,8 +526,10 @@ def coletar_diarias(p, ano):
 
 
 def coletar_pessoal(p, pasta, ano, mes, log):
-    """Arquivos da página Informações dos Servidores do mês (PDFs). Se o mês não tiver, tenta os anteriores."""
-    caminhos = []
+    """Arquivos da página Informações dos Servidores do mês (PDFs). Se o mês não tiver, tenta os anteriores.
+    O endereço de cada PDF (PESSOAL/<ano>/<MÊS>/<arquivo>.pdf) aparece na resposta do botão "Abrir"."""
+    g = 'ctl00$MainContent$ASPxGridView1'
+    linhas, h = [], ''
     for _ in range(4):
         html = p.html('WebPessoal.aspx')
         d = campos(html)
@@ -535,21 +537,26 @@ def coletar_pessoal(p, pasta, ano, mes, log):
         d['ctl00$MainContent$Dp_Ano'] = str(ano)
         d['ctl00$MainContent$Confirma'] = 'Confirma'
         h = p.html('WebPessoal.aspx', d)
-        caminhos = sorted(set(re.findall(r'PESSOAL/\d{4}/[A-ZÇ]+/[\w\-.]+\.pdf', h, re.I)))
-        if caminhos:
+        linhas = [r for r in (linhas_grade(h, 'ASPxGridView1')[0] or []) if r and r[0].lower().endswith('.pdf')]
+        if linhas:
             break
         log(f'    sem arquivos de pessoal em {mes:02d}/{ano}; tentando o mês anterior')
         mes, ano = (mes - 1, ano) if mes > 1 else (12, ano - 1)
     out = []
     (pasta / 'pessoal').mkdir(parents=True, exist_ok=True)
-    for c in caminhos:
-        b, ct, cd = p.req(urllib.parse.quote(c))
-        nome = c.rsplit('/', 1)[-1]
+    for k, r in enumerate(linhas):
+        nome = r[0]
+        h2 = p.html('WebPessoal.aspx', clique(h, g + f'$cell{k}_0$TC$ASPxButton2', focado=k, grade=g, extra={g + f'$cell{k}_0$TC$ASPxButton2': 'Abrir'}, imagem=False))
+        cam = next(iter(re.findall(r'PESSOAL/\d{4}/[^\'"\s<>]+?/' + re.escape(nome), h2)), None)
+        if not cam:
+            log(f'    ⚠ {nome}: endereço do arquivo não apareceu')
+            continue
+        b, ct, cd = p.req(urllib.parse.quote(cam))
         if b[:4] != b'%PDF':
-            log(f'    ⚠ {c}: não é PDF ({ct})')
+            log(f'    ⚠ {cam}: não é PDF ({ct})')
             continue
         (pasta / 'pessoal' / nome).write_bytes(b)
-        out.append({'arquivo': nome, 'caminho': c, 'bytes': len(b)})
+        out.append({'arquivo': nome, 'caminho': cam, 'bytes': len(b), 'modificado': r[2] if len(r) > 2 else None})
     return {'referencia': f'{ano}-{mes:02d}', 'arquivos': out}
 
 
