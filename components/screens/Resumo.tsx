@@ -95,7 +95,7 @@ function MesAMes() {
       <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[13px] text-suave">
         <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-marca" />{r.ano}</span>
         {r.anterior.mensal && <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-slate-200" />{r.anterior.ano}</span>}
-        <span>{aprox
+        <span>{aprox && q.notaDatas ? q.notaDatas : aprox
           ? `Meses estimados pela numeração dos empenhos e pelas datas das licitações${q.erroP90Dias != null ? ` (em teste, 9 de cada 10 datas ficaram a até ${q.erroP90Dias} ${q.erroP90Dias === 1 ? 'dia' : 'dias'} da real)` : ''}. Janeiro concentra reservas feitas para o ano inteiro, como energia e contratos.`
           : 'Dezembro costuma subir por causa do 13º salário.'}</span>
       </div>

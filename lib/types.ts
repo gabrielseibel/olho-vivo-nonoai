@@ -163,6 +163,8 @@ export interface Qualidade {
   pagamentos: boolean;               // há liquidação/pagamento (TCE-RS)
   secretarias: boolean;
   modalidades: 'completas' | 'parciais';
+  /** explicação das datas quando aproximadas (substitui o texto padrão) */
+  notaDatas?: string;
   fontes: string[];
 }
 

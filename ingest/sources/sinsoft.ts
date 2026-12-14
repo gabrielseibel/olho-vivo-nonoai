@@ -223,6 +223,8 @@ export function montarBundleSinsoft(e: EntradaSinsoft): Bundle {
   const pasta = join(dir, String(e.ano));
   let mov = lerMovimento(e.ano, dir) as (Lanc & { rubricaDesc: string; projDesc: string })[];
   const soApi = !mov.length;
+  // Sem os lançamentos do portal (fora do ar, ou anos em que as páginas de despesa não abrem): só a API.
+  const SEM_DETALHE = 'Despesa sem detalhe nos dados abertos da prefeitura';
   if (soApi) mov = lerApiComoMovimento(e.ano, dir);
   if (!mov.length) throw new Error(`sem lançamentos em ${pasta}/movimento.json (rode scripts/coletar_sinsoft.py --ano ${e.ano})`);
   const deptos = new Map((ler<{ deptos: { codigo: string; nome: string }[] }>(join(pasta, 'deptos.json'))?.deptos ?? []).map((d) => [d.codigo, d.nome]));
@@ -252,7 +254,9 @@ export function montarBundleSinsoft(e: EntradaSinsoft): Bundle {
     const k = chaveNome(nomeBruto);
     const cnpj = docs.get(k) ?? null;
     // salários, férias e encargos (elemento 3.1) saem em nome de cada servidor: entram como folha, sem nome
-    const tipo = /^31/.test(base.rubrica ?? '') ? 'FOLHA' : tipoDoCredor(nomeBruto, cnpj);
+    // (só com a API, sem rubrica: previdência e encargos da folha pelo nome do credor)
+    const tipo = /^31/.test(base.rubrica ?? '') || (soApi && /^(FUNPREV|FNDO PREV|INSS\b|PASEP\b)/.test(semAcento(nomeBruto.toUpperCase())))
+      ? 'FOLHA' : tipoDoCredor(nomeBruto, cnpj);
     const id = tipo === 'FOLHA' ? 'FOLHA' : cnpj ?? `S${codigos.get(k) ?? hashCurto(k)}`;
     const credorNome = tipo === 'FOLHA' ? 'Servidores municipais (folha e encargos)' : tipo === 'PF' ? 'Pessoa física' : nomeEmpresa(nomeBruto);
     if (!fornecedores.has(id)) {
@@ -271,7 +275,7 @@ export function montarBundleSinsoft(e: EntradaSinsoft): Bundle {
     }
     const lic = licDoEmpenho.get(numero);
     const descricaoOriginal = [base.rubricaDesc, base.projDesc].filter(Boolean).join(' / ');
-    const descricao = lic?.objetivoLimpo ?? (soApi ? 'Sem descrição no portal (ano anterior: só valores e datas de liquidação)' : descreverLancamento(base.rubricaDesc, base.projDesc));
+    const descricao = lic?.objetivoLimpo ?? (soApi ? SEM_DETALHE : descreverLancamento(base.rubricaDesc, base.projDesc));
     const secretaria = nomeSecretaria(deptos.get(base.orgao)) ?? null;
     const categoria: Categoria = tipo === 'FOLHA' ? 'folha' : categorizar(soApi ? `${lic?.objetivo ?? ''} ${nomeBruto}` : `${descricao} ${descricaoOriginal}`, base.rubrica, secretaria);
     const soma = (c: 'empenhado' | 'liquidado' | 'pago') => centavos(ls.reduce((s, x) => s + x[c], 0));
@@ -367,7 +371,8 @@ export function montarBundleSinsoft(e: EntradaSinsoft): Bundle {
     pagamentos: true,
     secretarias: !soApi,
     modalidades: 'parciais',
-    fontes: e.fontesDescritas,
+    fontes: soApi ? ['API de dados abertos da Prefeitura de Nonoai (pagamentos por empenho)', ...e.fontesDescritas.slice(1)] : e.fontesDescritas,
+    ...(soApi ? { notaDatas: 'Datas aproximadas: os dados abertos trazem a data em que cada despesa foi liquidada (serviço ou produto entregue), não a do empenho. O detalhe completo entra quando o portal da prefeitura voltar a responder.' } : {}),
   };
   const listaFornecedores = [...fornecedores.values()];
   const alertas = detectarAlertas({ ano: e.ano, empenhos, fornecedores: listaFornecedores, licitacoes, contratos });

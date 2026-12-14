@@ -668,10 +668,17 @@ def main():
         return sondar(p, a.ano, log)
     h = etapa(f'portal no ano {a.ano}', lambda: trocar_ano(p, a.ano))
     if h is None:
+        # portal fora do ar: guarda ao menos a API de dados abertos (outro servidor), para o site sair com o resumo
         if quer('api') and not a.teste:
             r = etapa('API de pagamentos', lambda: coletar_api(p, a.ano))
             if r:
                 gravar(pasta / 'api.json', {'colunas': ['empenho', 'credor', 'dataLiquidacao', 'dataPagamento', 'empenhado', 'liquidado', 'pago'], 'linhas': r})
+                arq_meta = pasta / 'meta.json'
+                meta = json.loads(arq_meta.read_text(encoding='utf-8')) if arq_meta.exists() else {}
+                if not (pasta / 'movimento.json').exists():
+                    meta.update({'ano': a.ano, 'ate': None, 'coletadoEm': hoje.isoformat(timespec='seconds'), 'fonte': 'API de dados abertos (portal fora do ar)'})
+                gravar(arq_meta, meta)
+                log(f'    {len(r)} empenhos na API, empenhado {sum(x[4] for x in r):,.2f}')
         return 1
     arq_meta = pasta / 'meta.json'
     meta = json.loads(arq_meta.read_text(encoding='utf-8')) if arq_meta.exists() else {}
