@@ -41,6 +41,7 @@ export const VINCULOS: Record<Vinculo, { nome: string; curto: string; explicacao
   cc: { nome: 'Cargos em comissão (CC)', curto: 'CC', explicacao: 'Cargo de confiança, de livre nomeação e exoneração pelo prefeito. Não exige concurso.' },
   politico: { nome: 'Prefeito, vice e secretários', curto: 'Agente político', explicacao: 'Prefeito, vice-prefeito e secretários municipais. Recebem subsídio fixado em lei.' },
   outro: { nome: 'Outros vínculos', curto: 'Outro vínculo', explicacao: 'Conselheiros tutelares e outros vínculos que o portal registra como "sem enquadramento" ou CLT.' },
+  aposentado: { nome: 'Aposentados e pensionistas', curto: 'Aposentado', explicacao: 'Recebe aposentadoria, ou pensão por ser dependente de servidor falecido, paga pela previdência dos servidores do município.' },
 };
 
 export const PARTES: Record<ParteSalario, string> = {

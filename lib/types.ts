@@ -133,6 +133,8 @@ export interface Resumo {
   porMes: { mes: number; atual: number; anterior: number }[];
   porCategoria: { categoria: Categoria; valor: number; pct: number; qtd: number }[];
   semLicitacao: { valor: number; qtd: number; pct: number };
+  /** só nos dados de um mês (public/dados/<ano>/<mm>/): o mês escolhido e se ele já terminou */
+  periodo?: { mes: number; fechado: boolean } | null;
 }
 
 export interface Radar {
@@ -169,7 +171,7 @@ export interface Qualidade {
 }
 
 // ---- servidores e salários (Portal da Transparência: Relação de Servidores/Remunerações) ----
-export type Vinculo = 'concursado' | 'contratado' | 'cc' | 'politico' | 'outro';
+export type Vinculo = 'concursado' | 'contratado' | 'cc' | 'politico' | 'outro' | 'aposentado';
 export type ParteSalario = 'salario' | 'adicionais' | 'extras' | 'gratificacoes' | 'outros';
 
 export interface VinculoServidor {
@@ -184,6 +186,8 @@ export interface VinculoServidor {
   bruto: number;
   partes: Partial<Record<ParteSalario, number>>;
   fg: string[];               // nomes das funções gratificadas/gratificações recebidas
+  /** descontos legais do mês (previdência e imposto de renda), quando a fonte publica; null = não publicado */
+  descontos?: number | null;
 }
 
 export interface Servidor {
@@ -255,5 +259,7 @@ export interface InfoAno {
   geradoEm: string | null;    // ISO com hora, quando houver
   ultimoGasto: string;        // data do gasto mais recente nos dados
   completo: boolean;          // ano já encerrado
+  /** meses com dados próprios (public/dados/<ano>/<mm>/), em ordem */
+  meses?: number[];
 }
 export interface Anos { padrao: number; anos: InfoAno[] }

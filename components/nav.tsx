@@ -35,6 +35,9 @@ export interface Nav {
   ano?: number;
   anos?: InfoAno[];
   irAno?: (ano: number, aba: Aba, params?: Params) => void;
+  /** mês aberto (null = ano todo) e troca de período: abre a mesma aba com os dados daquele ano ou mês */
+  mes?: number | null;
+  irPeriodo?: (ano: number, mes: number | null, aba: Aba, params?: Params) => void;
 }
 
 const Ctx = createContext<Nav | null>(null);

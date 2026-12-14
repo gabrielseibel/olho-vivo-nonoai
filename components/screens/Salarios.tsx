@@ -1,12 +1,14 @@
 'use client';
 // Salários dos servidores: folha do mês mais recente do Portal da Transparência, em linguagem simples.
-// Valores brutos (antes dos descontos). Aposentados, pensionistas, estagiários e aprendizes só em totais.
+// Valores brutos e, quando a fonte publica, os descontos legais (previdência e imposto de renda) de cada pessoa.
+// Estagiários e aprendizes só em totais; aposentados e pensionistas, por nome quando a fonte os lista.
 
 import { useEffect, useMemo, useRef, useState, useDeferredValue } from 'react';
 import { ExternalLink, Search, X } from 'lucide-react';
 import type { FolhaOrgao, Pessoal, Servidor, Vinculo } from '@/lib/types';
 import { Esqueleto, useArquivo, useDados } from '../Dados';
 import { brl, brlCurto, dataCurta, idade, int, nomeMes, pct, porExtenso } from '../format';
+import { useNav } from '../nav';
 import { PARTES, VINCULOS } from '../labels';
 import type { Params } from '../nav';
 import { normalizar } from '../search';
@@ -16,7 +18,10 @@ import { Barra, Cartao, Chip, cx, Selo, Titulo, Vazio } from '../ui';
 type Filtro = 'todos' | Vinculo | 'fg';
 type Orgao = 'prefeitura' | 'camara';
 const NOME_VINCULO = (v: Vinculo, o: Orgao) => (o === 'camara' && v === 'politico' ? 'Vereadores' : VINCULOS[v].nome);
-const ORDEM: Vinculo[] = ['concursado', 'contratado', 'cc', 'politico', 'outro'];
+const ORDEM: Vinculo[] = ['concursado', 'contratado', 'cc', 'politico', 'outro', 'aposentado'];
+const ATIVO = (s: Servidor) => s.vinculos[0].vinculo !== 'aposentado';
+/** descontos legais da pessoa no mês; null quando a fonte não publica */
+const descontosDe = (s: Servidor) => (s.vinculos.some((v) => v.descontos != null) ? s.vinculos.reduce((t, v) => t + (v.descontos ?? 0), 0) : null);
 const PAGINA = 50;
 
 const mesRef = (ref: string) => `${nomeMes(Number(ref.slice(5, 7)))} de ${ref.slice(0, 4)}`;
@@ -29,7 +34,7 @@ function Selos({ s }: { s: Servidor }) {
   const fg = [...new Set(s.vinculos.flatMap((x) => x.fg))];
   return (
     <span className="mt-2 flex flex-wrap gap-1.5">
-      <Selo tom={v.vinculo === 'cc' || v.vinculo === 'politico' ? 'marca' : 'neutro'}>{v.cc ?? VINCULOS[v.vinculo].curto}</Selo>
+      {v.vinculo !== 'aposentado' && <Selo tom={v.vinculo === 'cc' || v.vinculo === 'politico' ? 'marca' : 'neutro'}>{v.cc ?? VINCULOS[v.vinculo].curto}</Selo>}
       {fg.map((f) => <Selo key={f} tom="atencao">{f}</Selo>)}
       {s.vinculos.length > 1 && <Selo>{s.vinculos.length} vínculos</Selo>}
     </span>
@@ -50,27 +55,31 @@ function DetalheServidor({ s, p, folha, camara, aoFechar }: { s: Servidor | null
       {s && (
         <div>
           <p className="pt-1 text-[22px] font-extrabold leading-tight tracking-[-0.02em]">{s.nome}</p>
-          <p className="mt-1 text-[15px] text-suave">{s.vinculos[0].funcao}, {s.vinculos[0].setor}</p>
+          <p className="mt-1 text-[15px] text-suave">{ATIVO(s) ? `${s.vinculos[0].funcao}, ${s.vinculos[0].setor}` : s.vinculos[0].regime}</p>
           <div className="mt-4 rounded-2xl bg-fundo p-4">
-            <p className="text-[13px] font-semibold text-suave">Salário bruto em {mesRef(folha.referencia)}</p>
+            <p className="text-[13px] font-semibold text-suave">{ATIVO(s) ? 'Salário' : 'Valor'} bruto em {mesRef(folha.referencia)}</p>
             <p className="num mt-1 text-[28px] font-extrabold tracking-[-0.02em]">{brl(s.total)}</p>
             <p className="num mt-0.5 text-[13.5px] text-suave">{s.posicao}º maior de {int(folha.servidores.length)} na folha {folha === p ? 'da prefeitura' : 'da Câmara'}</p>
           </div>
 
           {s.vinculos.map((v, i) => {
-            const partes = (Object.keys(PARTES) as (keyof typeof PARTES)[]).filter((k) => v.partes[k]);
+            const inativo = v.vinculo === 'aposentado';
+            const partes = inativo ? [] : (Object.keys(PARTES) as (keyof typeof PARTES)[]).filter((k) => v.partes[k]);
             return (
               <section key={i} className="mt-5">
                 {s.vinculos.length > 1 && <h3 className="mb-2 text-[15px] font-bold">Vínculo {i + 1} de {s.vinculos.length}: {brl(v.bruto)}</h3>}
                 <dl className="divide-y divide-linha rounded-2xl border border-linha text-[14px]">
-                  {([
+                  {((inativo ? [
+                    ['Situação', v.regime],
+                    v.admissao ? ['Admissão no cadastro', `${dataCurta(v.admissao)} (${idade(v.admissao, ref)})`] : null,
+                  ] : [
                     ['Função', v.funcao],
                     ['Setor', v.setor],
                     v.lotacao ? ['Lotação no sistema', v.lotacao] : null,
-                    ['Vínculo', v.cc ? `Cargo em comissão, nível ${v.cc}` : v.vinculo === 'outro' ? v.regime : VINCULOS[v.vinculo].curto],
-                    v.admissao ? [folha === p ? 'Na prefeitura desde' : 'Na Câmara desde', `${dataCurta(v.admissao)} (${idade(v.admissao, ref)})`] : null,
+                    ['Vínculo', v.cc ? `Cargo em comissão, nível ${v.cc}` : v.vinculo === 'outro' || v.vinculo === 'aposentado' ? v.regime : VINCULOS[v.vinculo].curto],
+                    v.admissao ? [v.vinculo === 'aposentado' ? 'Recebe desde' : folha === p ? 'Na prefeitura desde' : 'Na Câmara desde', `${dataCurta(v.admissao)} (${idade(v.admissao, ref)})`] : null,
                     v.rescisao ? ['Desligamento', dataCurta(v.rescisao)] : null,
-                  ].filter(Boolean) as [string, string][]).map(([k, x]) => (
+                  ]).filter(Boolean) as [string, string][]).map(([k, x]) => (
                     <div key={k} className="flex items-start justify-between gap-4 px-4 py-3">
                       <dt className="shrink-0 text-suave">{k}</dt>
                       <dd className="text-right font-medium">{x}</dd>
@@ -105,9 +114,30 @@ function DetalheServidor({ s, p, folha, camara, aoFechar }: { s: Servidor | null
               </section>
             );
           })}
+          {descontosDe(s) != null && (
+            <section className="mt-5">
+              <h3 className="text-[13px] font-semibold text-suave">Descontos legais no mês</h3>
+              <dl className="mt-2 divide-y divide-linha rounded-2xl border border-linha text-[14px]">
+                {([
+                  ['Salário bruto', brl(s.total)],
+                  ['Descontos legais', `−${brl(descontosDe(s)!)}`],
+                  ['Depois dos descontos legais', brl(s.total - descontosDe(s)!)],
+                ] as [string, string][]).map(([k, x], i) => (
+                  <div key={k} className="flex items-baseline justify-between gap-4 px-4 py-3">
+                    <dt className={i === 2 ? 'font-semibold' : 'text-suave'}>{k}</dt>
+                    <dd className={cx('num text-right', i === 2 ? 'font-extrabold' : 'font-semibold')}>{x}</dd>
+                  </div>
+                ))}
+              </dl>
+              <p className="mt-2 px-1 text-[13px] leading-relaxed text-suave">
+                Descontos legais são a previdência e o imposto de renda, como {folha === p ? 'a prefeitura' : 'a Câmara'} publica. Descontos pessoais, como empréstimos, não são publicados, por isso o valor que a pessoa recebe na conta pode ser menor.
+              </p>
+            </section>
+          )}
           <p className="mt-5 text-[13px] leading-relaxed text-suave">
-            Valor bruto, antes de INSS, imposto de renda e outros descontos. O valor líquido não aparece aqui porque depende de descontos pessoais.
-            Pode variar de um mês para outro por horas extras, férias e convocações.
+            {descontosDe(s) != null
+              ? 'Pode variar de um mês para outro por horas extras, férias e convocações.'
+              : 'Valor bruto, antes de INSS, imposto de renda e outros descontos. O valor líquido não aparece aqui porque depende de descontos pessoais. Pode variar de um mês para outro por horas extras, férias e convocações.'}
           </p>
         </div>
       )}
@@ -116,13 +146,22 @@ function DetalheServidor({ s, p, folha, camara, aoFechar }: { s: Servidor | null
 }
 
 export function TelaSalarios({ params }: { params: Params }) {
-  const { dados: p, erro } = useArquivo<Pessoal>('pessoal');
+  const { dados: p, erro, pronto } = useArquivo<Pessoal>('pessoal');
+  const { mes } = useNav();
+  const soCamara = !!p && !p.servidores?.length && !!p.camara?.servidores.length;
   const [orgao, setOrgao] = useState<Orgao>(params.servidor && params.servidor > 10000 ? 'camara' : 'prefeitura');
-  useEffect(() => { if (params.servidor && params.servidor > 10000) setOrgao('camara'); }, [params.servidor]);
+  useEffect(() => { if ((params.servidor && params.servidor > 10000) || soCamara) setOrgao('camara'); }, [params.servidor, soCamara]);
   if (erro) return <div className="px-4 pt-5"><Vazio titulo="Os salários não carregaram" texto="Confira sua conexão e abra a aba de novo." /></div>;
-  if (!p) return <Esqueleto dentro />;
-  if (!p.servidores?.length) {
-    return <div className="px-4 pt-5"><Vazio titulo="Salários ainda não carregados" texto="A folha de pagamento entra na próxima atualização automática dos dados." /></div>;
+  if (!p && !pronto) return <Esqueleto dentro />;
+  if (!p || (!p.servidores?.length && !p.camara?.servidores.length)) {
+    return (
+      <div className="px-4 pt-5">
+        <h1 className="text-[24px] font-extrabold leading-tight tracking-[-0.02em]">Salários</h1>
+        {mes
+          ? <Vazio titulo={`Folha de ${nomeMes(mes)} não publicada`} texto="O portal ainda não tem a folha de pagamento deste mês. Escolha outro mês no alto da tela ou veja o ano todo." />
+          : <Vazio titulo="Salários ainda não carregados" texto="A folha de pagamento entra na próxima atualização automática dos dados." />}
+      </div>
+    );
   }
   const folha = orgao === 'camara' && p.camara ? p.camara : p;
   return (
@@ -156,6 +195,11 @@ function Folha({ p, folha, orgao, params }: { p: Pessoal; folha: FolhaOrgao; org
 
   const lista = folha.servidores;
   const total = lista.reduce((t, s) => t + s.total, 0);
+  const ativos = lista.filter(ATIVO);
+  const inativos = lista.length - ativos.length;
+  const totalAtivos = ativos.reduce((t, s) => t + s.total, 0);
+  const comDescontos = lista.some((s) => descontosDe(s) != null);
+  const totalDescontos = lista.reduce((t, s) => t + (descontosDe(s) ?? 0), 0);
   const porVinculo = useMemo(() => ORDEM.map((v) => {
     const vs = lista.filter((s) => s.vinculos[0].vinculo === v);
     return { v, n: vs.length, total: vs.reduce((t, s) => t + s.total, 0) };
@@ -192,14 +236,18 @@ function Folha({ p, folha, orgao, params }: { p: Pessoal; folha: FolhaOrgao; org
   const { aposentadosPensionistas: ap, estagiariosAprendizes: ea } = folha.fora;
   const chips: [Filtro, string][] = [
     ['todos', 'Todos'],
-    ...porVinculo.map(({ v }) => [v, v === 'politico' ? (orgao === 'camara' ? 'Vereadores' : 'Prefeito e secretários') : v === 'cc' ? 'CC' : v === 'concursado' ? 'Concursados' : v === 'contratado' ? 'Contratados' : 'Outros'] as [Filtro, string]),
+    ...porVinculo.map(({ v }) => [v, v === 'politico' ? (orgao === 'camara' ? 'Vereadores' : 'Prefeito e secretários') : v === 'cc' ? 'CC' : v === 'concursado' ? 'Concursados' : v === 'contratado' ? 'Contratados' : v === 'aposentado' ? 'Aposentados' : 'Outros'] as [Filtro, string]),
     ...(fg.length ? [['fg', 'FG'] as [Filtro, string]] : []),
   ];
 
   return (
     <div className="space-y-6 pt-4">
       <p className="text-[15px] leading-relaxed text-suave">
-        {orgao === 'camara' ? 'Na Câmara de Vereadores, na' : 'Na'} folha de {mesRef(folha.referencia)}, <b className="text-tinta">{int(lista.length)} {lista.length === 1 ? 'pessoa recebeu' : 'pessoas receberam'}</b> <b className="num text-tinta">{porExtenso(total)}</b> brutos, antes dos descontos.
+        {orgao === 'camara' ? 'Na Câmara de Vereadores, na' : 'Na'} folha de {mesRef(folha.referencia)},{' '}
+        {inativos > 0
+          ? <><b className="text-tinta">{int(ativos.length)} {ativos.length === 1 ? 'servidor ativo recebeu' : 'servidores ativos receberam'}</b> <b className="num text-tinta">{porExtenso(totalAtivos)}</b> e <b className="text-tinta">{int(inativos)} {inativos === 1 ? 'aposentado ou pensionista' : 'aposentados e pensionistas'}</b>, <b className="num text-tinta">{porExtenso(total - totalAtivos)}</b>, brutos.</>
+          : <><b className="text-tinta">{int(lista.length)} {lista.length === 1 ? 'pessoa recebeu' : 'pessoas receberam'}</b> <b className="num text-tinta">{porExtenso(total)}</b> brutos, antes dos descontos.</>}
+        {comDescontos && <> Os descontos legais (previdência e imposto de renda) somaram <b className="num text-tinta">{porExtenso(totalDescontos)}</b>.</>}
       </p>
 
       <section aria-labelledby="vinculos">
@@ -298,9 +346,12 @@ function Folha({ p, folha, orgao, params }: { p: Pessoal; folha: FolhaOrgao; org
                           <span className="truncate text-[15px] font-semibold">{s.nome}</span>
                           <span className="num shrink-0 text-[15px] font-bold">{brl(s.total)}</span>
                         </span>
-                        <span className="mt-0.5 block truncate text-[13px] text-suave">{s.vinculos[0].funcao}, {setorCurto(s.vinculos[0].setor)}</span>
+                        <span className="mt-0.5 block truncate text-[13px] text-suave">{ATIVO(s) ? `${s.vinculos[0].funcao}, ${setorCurto(s.vinculos[0].setor)}` : s.vinculos[0].regime}</span>
                         <span className="mt-2 block"><Barra valor={s.total / max} altura={5} /></span>
-                        <Selos s={s} />
+                        <span className="flex items-end justify-between gap-3">
+                          <Selos s={s} />
+                          {descontosDe(s) != null && <span className="num mt-2 shrink-0 text-[12.5px] text-suave">descontos legais {brl(descontosDe(s)!)}</span>}
+                        </span>
                       </span>
                     </span>
                   </button>
@@ -321,7 +372,7 @@ function Folha({ p, folha, orgao, params }: { p: Pessoal; folha: FolhaOrgao; org
       <footer className="space-y-2 px-1 pb-4 text-[13px] leading-relaxed text-suave">
         <p>
           Salário bruto do mês, como publicado no Portal da Transparência (Relação de Servidores/Remunerações{orgao === 'camara' ? ', no portal da própria Câmara' : ''}), sem os descontos.
-          Pode variar de um mês para outro por horas extras, férias e convocações.
+          Pode variar de um mês para outro por horas extras, férias e convocações.{comDescontos ? ' Os descontos legais (previdência e imposto de renda) aparecem em cada pessoa; descontos pessoais, como empréstimos, não são publicados.' : ''}
         </p>
         {p.nota && orgao !== 'camara' && <p>{p.nota}</p>}
         {(ap.n > 0 || ea.n > 0) && (

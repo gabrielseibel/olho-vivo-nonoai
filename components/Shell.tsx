@@ -2,7 +2,7 @@
 import { useState, type ReactNode } from 'react';
 import { BookOpen, Building2, ChevronDown, IdCard, Radar, ReceiptText, WalletCards } from 'lucide-react';
 import type { Dataset } from '@/lib/types';
-import { dataCurta } from './format';
+import { dataCurta, maiuscula, nomeMes, periodo } from './format';
 import { GLOSSARIO } from './labels';
 import { useNav, type Aba, type Params } from './nav';
 import { Sheet } from './Sheet';
@@ -36,37 +36,61 @@ export function quandoAtualizou(ds: Pick<Dataset, 'geradoEm' | 'resumo'>) {
 }
 
 /**
- * Seletor de ano + data dos dados, logo abaixo do nome do site. Trocar o ano abre a mesma aba
- * com os dados daquele ano (cada ano tem as suas páginas: /2025/gastos/…).
+ * Seletor de ano e de mês + data dos dados, logo abaixo do nome do site. Trocar o ano ou o mês abre a mesma aba
+ * com os dados daquele período (cada um tem as suas páginas: /2025/gastos/, /2026/03/gastos/…).
  */
 function FaixaDoAno({ aba, params, ds }: { aba: Aba; params?: Params; ds: Pick<Dataset, 'geradoEm' | 'resumo' | 'dadosAte'> }) {
-  const { ano: anoNav, anos, irAno } = useNav();
+  const { ano: anoNav, anos, irAno, mes = null, irPeriodo } = useNav();
   const ano = anoNav ?? ds.resumo.ano;
-  const [carregando, setCarregando] = useState<number | null>(null);
+  const [carregando, setCarregando] = useState<{ ano: number; mes: number | null } | null>(null);
   const lista = anos?.length ? anos.map((a) => a.ano) : [ano];
-  const completo = anos?.find((a) => a.ano === ano)?.completo ?? ano < Number(ds.resumo.atualizadoEm.slice(0, 4));
+  const info = anos?.find((a) => a.ano === ano);
+  const meses = info?.meses ?? [];
+  const completo = info?.completo ?? ano < Number(ds.resumo.atualizadoEm.slice(0, 4));
+  const ir = (novoAno: number, novoMes: number | null) => {
+    if (novoAno === ano && novoMes === mes) return;
+    setCarregando({ ano: novoAno, mes: novoMes });
+    if (irPeriodo) irPeriodo(novoAno, novoMes, aba, params);
+    else irAno?.(novoAno, aba, params);
+  };
+  // trocar o ano mantém o mês, se o outro ano tiver dados daquele mês
+  const mudarAno = (novo: number) => ir(novo, mes && anos?.find((a) => a.ano === novo)?.meses?.includes(mes) ? mes : null);
+  const pill = 'num h-10 appearance-none rounded-full border border-marca/30 bg-marca-claro pl-3.5 pr-8 text-[16px] font-extrabold text-marca outline-none focus-visible:ring-2 focus-visible:ring-marca';
+  const fechado = mes ? (ds.resumo.periodo?.fechado ?? completo) : completo;
+  const ate = ds.dadosAte ?? ds.resumo.ultimoGasto;
   return (
-    <div className="flex items-center gap-3 px-4 pb-2.5">
-      {lista.length > 1 && irAno ? (
-        <label className="relative inline-flex shrink-0">
-          <span className="sr-only">Ano dos dados</span>
-          <select
-            value={carregando ?? ano}
-            onChange={(e) => { const novo = Number(e.target.value); if (novo === ano) return; setCarregando(novo); irAno(novo, aba, params); }}
-            className="num h-10 appearance-none rounded-full border border-marca/30 bg-marca-claro pl-3.5 pr-8 text-[16px] font-extrabold text-marca outline-none focus-visible:ring-2 focus-visible:ring-marca"
-          >
-            {lista.map((a) => <option key={a} value={a}>{a}</option>)}
-          </select>
-          <ChevronDown size={16} strokeWidth={2.6} aria-hidden className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-marca" />
-        </label>
-      ) : (
-        <span className="num inline-flex h-10 shrink-0 items-center rounded-full border border-linha bg-white px-3.5 text-[16px] font-extrabold">{ano}</span>
-      )}
-      <p className="min-w-0 text-[12.5px] leading-snug text-suave" aria-live="polite">
-        {carregando ? <>Carregando os dados de <b className="text-tinta">{carregando}</b>…</> : (
+    <div className="px-4 pb-2.5">
+      <div className="flex items-center gap-2">
+        {lista.length > 1 && (irPeriodo || irAno) ? (
+          <label className="relative inline-flex shrink-0">
+            <span className="sr-only">Ano dos dados</span>
+            <select value={carregando?.ano ?? ano} onChange={(e) => mudarAno(Number(e.target.value))} className={pill}>
+              {lista.map((a) => <option key={a} value={a}>{a}</option>)}
+            </select>
+            <ChevronDown size={16} strokeWidth={2.6} aria-hidden className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-marca" />
+          </label>
+        ) : (
+          <span className="num inline-flex h-10 shrink-0 items-center rounded-full border border-linha bg-white px-3.5 text-[16px] font-extrabold">{ano}</span>
+        )}
+        {meses.length > 0 && irPeriodo && (
+          <label className="relative inline-flex min-w-0 shrink">
+            <span className="sr-only">Mês dos dados</span>
+            <select value={String((carregando ? carregando.mes : mes) ?? '')} onChange={(e) => ir(ano, e.target.value ? Number(e.target.value) : null)}
+              className={cx(pill, 'max-w-full font-bold', !mes && 'border-linha bg-white text-tinta')}>
+              <option value="">Ano todo</option>
+              {meses.map((m) => <option key={m} value={m}>{maiuscula(nomeMes(m))}</option>)}
+            </select>
+            <ChevronDown size={16} strokeWidth={2.6} aria-hidden className={cx('pointer-events-none absolute right-3 top-1/2 -translate-y-1/2', mes ? 'text-marca' : 'text-suave')} />
+          </label>
+        )}
+      </div>
+      <p className="mt-1.5 text-[12.5px] leading-snug text-suave" aria-live="polite">
+        {carregando ? <>Carregando os dados de <b className="text-tinta">{carregando.mes ? `${nomeMes(carregando.mes)} de ${carregando.ano}` : carregando.ano}</b>…</> : (
           <>
-            <span className="block">{completo ? <>Ano completo, de janeiro a dezembro</> : <>Dados até <b className="num font-semibold text-tinta">{dataCurta(ds.dadosAte ?? ds.resumo.ultimoGasto)}</b></>}</span>
-            <span className="block">Atualizado em <b className="num whitespace-nowrap font-semibold text-tinta">{quandoAtualizou(ds)}</b></span>
+            {mes
+              ? (fechado ? <>{maiuscula(nomeMes(mes))} completo</> : <>{maiuscula(nomeMes(mes))} até o dia <b className="num font-semibold text-tinta">{Number(ate.slice(8, 10))}</b></>)
+              : (completo ? <>Ano completo, de janeiro a dezembro</> : <>Dados até <b className="num font-semibold text-tinta">{dataCurta(ate)}</b></>)}
+            {'. '}Atualizado em <b className="num whitespace-nowrap font-semibold text-tinta">{quandoAtualizou(ds)}</b>.
           </>
         )}
       </p>
@@ -133,7 +157,7 @@ export function Shell({ aba, ds, params, children }: { aba: Aba; ds: Pick<Datase
             </div>
           ))}
         </dl>
-        <p className="mt-5 text-[13px] text-suave">Dados de {ds.resumo.ano} atualizados em {quandoAtualizou(ds)}.</p>
+        <p className="mt-5 text-[13px] text-suave">Dados de {periodo(ds.resumo)} atualizados em {quandoAtualizou(ds)}.</p>
       </Sheet>
     </div>
   );

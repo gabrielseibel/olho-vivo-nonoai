@@ -10,8 +10,9 @@ import { DadosProvider, type Arquivos } from '@/components/Dados';
 import { NavProvider, paramsParaQuery, queryParaParams, type Aba, type LinkProps, type Nav, type Params } from '@/components/nav';
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
-/** /gastos/?c=obras no ano padrão; /2025/gastos/?c=obras nos outros */
+/** /gastos/?c=obras no ano padrão; /2025/gastos/?c=obras nos outros; /2026/03/gastos/ num mês */
 const rota = (aba: Aba, p: Params | undefined, prefixo: string) => `${prefixo}${aba === 'resumo' ? '/' : `/${aba}/`}${paramsParaQuery(p)}`;
+const mm = (m: number) => String(m).padStart(2, '0');
 const SEM_PARAMS: Params = {};
 
 /**
@@ -24,17 +25,19 @@ function LeitorParams({ aoMudar }: { aoMudar: (p: Params) => void }) {
   return null;
 }
 
-export function AppNext({ aba, ano, anos, inicial, arquivos }: { aba: Aba; ano: number; anos: Anos; inicial?: Dataset | null; arquivos?: Arquivos }) {
+export function AppNext({ aba, ano, mes = null, anos, inicial, arquivos }: { aba: Aba; ano: number; mes?: number | null; anos: Anos; inicial?: Dataset | null; arquivos?: Arquivos }) {
   const router = useRouter();
   const [params, setParams] = useState<Params>(SEM_PARAMS);
   const nav: Nav = useMemo(() => {
-    const prefixo = (a: number) => (a === anos.padrao ? '' : `/${a}`);
+    const prefixo = (a: number, m: number | null = null) => (m ? `/${a}/${mm(m)}` : a === anos.padrao ? '' : `/${a}`);
     const Link = ({ aba: destino, params: p, children, ...rest }: LinkProps) => (
-      <NextLink href={rota(destino, p, prefixo(ano))} {...rest}>{children}</NextLink>
+      <NextLink href={rota(destino, p, prefixo(ano, mes))} {...rest}>{children}</NextLink>
     );
+    // ao trocar de período ficam só os filtros; os números de gasto, empresa e servidor mudam de um período para outro
+    const filtros = (p?: Params): Params => ({ categoria: p?.categoria, filtro: p?.filtro, q: p?.q });
     return {
       Link,
-      ir: (a, p) => router.push(rota(a, p, prefixo(ano))),
+      ir: (a, p) => router.push(rota(a, p, prefixo(ano, mes))),
       linkDoGasto: (id) => {
         const site = process.env.NEXT_PUBLIC_SITE_URL || (typeof window !== 'undefined' ? window.location.origin + BASE : '');
         return site ? `${site}${prefixo(Number(id.slice(0, 4)) || ano)}/gastos/?e=${encodeURIComponent(id)}` : null;
@@ -42,13 +45,15 @@ export function AppNext({ aba, ano, anos, inicial, arquivos }: { aba: Aba; ano: 
       ano,
       anos: anos.anos,
       // troca de ano: abre a mesma aba no outro ano (os números de gasto, empresa e servidor mudam de um ano para outro)
-      irAno: (novo, a, p) => router.push(rota(a, { categoria: p?.categoria, filtro: p?.filtro, q: p?.q }, prefixo(novo))),
+      irAno: (novo, a, p) => router.push(rota(a, filtros(p), prefixo(novo))),
+      mes,
+      irPeriodo: (novoAno, novoMes, a, p) => router.push(rota(a, filtros(p), prefixo(novoAno, novoMes))),
     };
-  }, [router, ano, anos]);
+  }, [router, ano, mes, anos]);
 
   return (
     <NavProvider value={nav}>
-      <DadosProvider key={ano} base={`${BASE}/dados/${ano}/`} inicial={inicial ?? undefined} arquivos={arquivos}>
+      <DadosProvider key={`${ano}-${mes ?? ''}`} base={`${BASE}/dados/${ano}/${mes ? `${mm(mes)}/` : ''}`} inicial={inicial ?? undefined} arquivos={arquivos}>
         <Suspense fallback={null}><LeitorParams aoMudar={setParams} /></Suspense>
         <App aba={aba} params={params} />
       </DadosProvider>

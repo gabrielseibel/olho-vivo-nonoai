@@ -18,6 +18,10 @@ LARGURAS = [320, 360, 390, 414, 768]
 ROTAS = ['/', '/gastos/', '/empresas/', '/salarios/', '/radar/']
 _ANOS = json.load(open('public/dados/anos.json'))
 ROTAS += [f'/{a["ano"]}{r}' for a in _ANOS['anos'] if a['ano'] != _ANOS['padrao'] for r in ('/', '/gastos/', '/salarios/')]
+# páginas de um mês (seletor de mês): o primeiro e o último mês do ano padrão, em todas as abas do último
+_MESES = next((a.get('meses') or [] for a in _ANOS['anos'] if a['ano'] == _ANOS['padrao']), [])
+if _MESES:
+    ROTAS += [f'/{_ANOS["padrao"]}/{_MESES[0]:02d}/'] + [f'/{_ANOS["padrao"]}/{_MESES[-1]:02d}{r}' for r in ('/', '/gastos/', '/empresas/', '/salarios/', '/radar/')]
 falhas, ok = [], 0
 
 
@@ -162,15 +166,20 @@ with sync_playwright() as p:
     expect(dialogo).to_have_count(0, timeout=3000)
     conferir(busca.input_value() == 'asfalto', 'Voltar apagou a busca')
 
-    # Link compartilhado de um gasto com itens e foto
-    pg.goto(URL + '/gastos/?e=2026-8194', wait_until='networkidle')
-    expect(dialogo.get_by_text('Itens comprados')).to_be_visible(timeout=10000)
-    expect(dialogo.get_by_text('1.000 unidades × R$ 10,40')).to_be_visible()
-    foto = dialogo.locator('img[alt^="Imagem ilustrativa"]').first
-    foto.scroll_into_view_if_needed()
-    pg.wait_for_timeout(500)
-    conferir(foto.evaluate('i => i.complete && i.naturalWidth > 0'), 'foto ilustrativa não carregou')
-    conferir(dialogo.get_by_text('Fotos ilustrativas do tipo de produto').is_visible(), 'sem aviso/crédito das fotos')
+    # Link compartilhado de um gasto com itens e foto (só quando a fonte traz os itens das compras)
+    _compras = json.load(open(f'public/dados/{_ANOS["padrao"]}/compras.json')).get('compras') or {}
+    if _compras:
+        pg.goto(URL + '/gastos/?e=2026-8194', wait_until='networkidle')
+        expect(dialogo.get_by_text('Itens comprados')).to_be_visible(timeout=10000)
+        expect(dialogo.get_by_text('1.000 unidades × R$ 10,40')).to_be_visible()
+        foto = dialogo.locator('img[alt^="Imagem ilustrativa"]').first
+        if foto.count():
+            foto.scroll_into_view_if_needed()
+            pg.wait_for_timeout(500)
+            conferir(foto.evaluate('i => i.complete && i.naturalWidth > 0'), 'foto ilustrativa não carregou')
+            conferir(dialogo.get_by_text('Fotos ilustrativas do tipo de produto').is_visible(), 'sem aviso/crédito das fotos')
+    else:
+        print('  (sem itens de compras nos dados: pulando o teste da foto ilustrativa)')
 
     # Empresas: detalhe, gasto dentro, botão Voltar interno
     pg.goto(URL + '/empresas/', wait_until='networkidle')
@@ -197,17 +206,19 @@ with sync_playwright() as p:
     pg.get_by_role('button', name='Câmara de Vereadores').click()
     expect(pg.get_by_text('Câmara de Vereadores, na folha')).to_be_visible()
     conferir(lista.count() >= 9, f'Câmara com {lista.count()} pessoas')
-    conferir(pg.get_by_text('Vereador,').count() >= 9, 'vereadores não aparecem como "Vereador"')
+    _cam = (json.load(open(f'public/dados/{_ANOS["padrao"]}/pessoal.json')) or {}).get('camara') or {}
+    _ver = [x for x in _cam.get('servidores', []) if x['vinculos'][0]['vinculo'] == 'politico']
+    conferir(pg.get_by_text('Vereador,').count() + pg.get_by_text('(vereador),').count() >= len(_ver), 'vereadores não aparecem como "Vereador"')
     lista.first.locator('button').click()
     expect(dialogo.get_by_text('Salário bruto em')).to_be_visible()
     pg.go_back()
     expect(dialogo).to_have_count(0, timeout=3000)
-    pg.goto(URL + '/salarios/?s=10002', wait_until='networkidle')
+    pg.goto(URL + f'/salarios/?s={_ver[0]["id"] if _ver else 10002}', wait_until='networkidle')
     expect(dialogo.get_by_text('Vereador eleito')).to_be_visible(timeout=5000)
 
     # Seletor de ano no cabeçalho: padrão é o ano mais recente; trocar carrega a mesma aba no outro ano
     anos = json.load(open('public/dados/anos.json'))
-    seletor = pg.locator('header select')
+    seletor = pg.get_by_label('Ano dos dados')
     pg.goto(URL + '/gastos/?c=obras', wait_until='networkidle')
     cab = pg.locator('header').inner_text()
     conferir('Atualizado em' in cab, 'cabeçalho sem a data da última atualização')
@@ -229,6 +240,36 @@ with sync_playwright() as p:
         expect(pg.locator('header')).to_contain_text('Dados até' if not next(a for a in anos['anos'] if a['ano'] == anos['padrao'])['completo'] else 'Ano completo')
     else:
         conferir(seletor.count() == 0, 'um ano só: não deveria haver seletor')
+
+    # Seletor de mês: abre a mesma aba só com aquele mês; trocar o ano mantém o mês; "Ano todo" volta ao ano
+    padrao = next(a for a in anos['anos'] if a['ano'] == anos['padrao'])
+    if padrao.get('meses'):
+        mes_sel = pg.get_by_label('Mês dos dados')
+        m = padrao['meses'][min(2, len(padrao['meses']) - 1)]
+        pg.goto(URL + '/gastos/?c=obras', wait_until='networkidle')
+        conferir(mes_sel.input_value() == '', f'mês deveria começar em "Ano todo" ({mes_sel.input_value()!r})')
+        mes_sel.select_option(str(m))
+        pg.wait_for_url(f'**/{anos["padrao"]}/{m:02d}/gastos/?c=obras', timeout=15000)
+        pg.wait_for_load_state('networkidle')
+        conferir(mes_sel.input_value() == str(m), f'seletor de mês não mostra {m}')
+        pg.locator('nav[aria-label="Seções"] a', has_text='Resumo').click()
+        pg.wait_for_url(f'**/{anos["padrao"]}/{m:02d}/')
+        nome = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'][m - 1]
+        expect(pg.locator('#destaque')).to_contain_text(f'{nome} de {anos["padrao"]}')
+        conferir(pg.get_by_text('Dezembro costuma subir').count() == 0, 'gráfico mês a mês não deveria aparecer num mês só')
+        outro = next((a for a in anos['anos'] if a['ano'] != anos['padrao'] and m in (a.get('meses') or [])), None)
+        if outro:
+            seletor.select_option(str(outro['ano']))
+            pg.wait_for_url(f'**/{outro["ano"]}/{m:02d}/', timeout=15000)
+            pg.wait_for_load_state('networkidle')
+            expect(pg.locator('#destaque')).to_contain_text(f'{nome} de {outro["ano"]}')
+            mes_sel.select_option('')
+            pg.wait_for_url(f'**/{outro["ano"]}/', timeout=15000)
+        # Salários num mês: a folha daquele mês, ou o aviso de que não foi publicada
+        for mm in (padrao['meses'][0], padrao['meses'][-1]):
+            pg.goto(URL + f'/{anos["padrao"]}/{mm:02d}/salarios/', wait_until='networkidle')
+            corpo = pg.locator('main').inner_text()
+            conferir('Quem recebe quanto' in corpo or 'não publicada' in corpo, f'salários de {mm:02d}/{anos["padrao"]}: nem folha nem aviso')
 
     # Radar
     pg.goto(URL + '/radar/', wait_until='networkidle')

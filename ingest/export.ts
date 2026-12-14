@@ -18,29 +18,51 @@ const r1 = (n: number) => Math.round(n * 10) / 10;
 const mesDe = (iso: string) => Number(iso.slice(5, 7));
 const rotulo = (l: Licitacao) => `${modalidadeCidada(l.modalidade) ?? l.modalidade} nº ${l.numeroModalidade ?? l.numero}/${l.ano}`;
 
-export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; hoje: string; idsFornecedor?: Map<string, number> }): F.Dataset {
+/** Empenhos do ano com data, do mais recente para o mais antigo (datas estimadas perto da virada ficam no 1º/último dia). */
+function empenhosDoAno(b: Bundle) {
   const ano = b.ano;
-  // datas estimadas perto da virada podem cair fora do ano: ficam no primeiro/último dia
   const iniAno = `${ano}-01-01`;
   const fimAno = `${ano}-12-31`;
-  const emps = b.empenhos.filter((e) => e.ano === ano && e.dataEmpenho)
+  return b.empenhos.filter((e) => e.ano === ano && e.dataEmpenho)
     .map((e) => (e.dataEmpenho! > fimAno ? { ...e, dataEmpenho: fimAno } : e.dataEmpenho! < iniAno ? { ...e, dataEmpenho: iniAno } : e))
     .sort((a, c) => c.dataEmpenho!.localeCompare(a.dataEmpenho!) || c.numero - a.numero);
-  // ano já encerrado: compara o ano inteiro com o ano anterior inteiro
+}
+
+/** Ids públicos dos fornecedores (maior total do ano primeiro). Os dados de cada mês usam os mesmos ids do ano. */
+export function idsDosFornecedores(b: Bundle): Map<string, number> {
+  const totais = new Map<string, number>();
+  for (const e of empenhosDoAno(b)) if (e.cpfCnpj) totais.set(e.cpfCnpj, (totais.get(e.cpfCnpj) ?? 0) + e.valorEmpenhado);
+  return new Map(
+    [...b.fornecedores].sort((a, c) => (totais.get(c.cpfCnpj) ?? 0) - (totais.get(a.cpfCnpj) ?? 0) || a.cpfCnpj.localeCompare(c.cpfCnpj))
+      .map((f, i) => [f.cpfCnpj, i + 1]),
+  );
+}
+
+/** Meses do ano que têm gastos (para gravar public/dados/<ano>/<mm>/). */
+export function mesesComGastos(b: Bundle): number[] {
+  return [...new Set(empenhosDoAno(b).map((e) => mesDe(e.dataEmpenho!)))].sort((a, c) => a - c);
+}
+
+/**
+ * Bundle → Dataset. Com `mes`, só aquele mês: gastos, empresas, avisos e Radar do mês, comparados com o mesmo
+ * mês do ano anterior (inteiro, se o mês já terminou). Os ids de empresas e avisos são os mesmos do ano.
+ */
+export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; hoje: string; idsFornecedor?: Map<string, number>; mes?: number }): F.Dataset {
+  const ano = b.ano;
+  const doMes = opts.mes ?? null;
+  const emps = empenhosDoAno(b).filter((e) => !doMes || mesDe(e.dataEmpenho!) === doMes);
+  // ano já encerrado: compara o ano inteiro com o ano anterior inteiro (no mês: o mês inteiro, se já terminou)
   const anoFechado = ano < Number(opts.hoje.slice(0, 4));
+  const mesFechado = doMes != null && (anoFechado || doMes < Number(opts.hoje.slice(5, 7)));
   const licPorKey = new Map(b.licitacoes.map((l) => [l.key, l]));
   const fornPorDoc = new Map(b.fornecedores.map((f) => [f.cpfCnpj, f]));
 
   // ---- fornecedores: ids públicos (no banco = fornecedores.id) ----
-  const totais = new Map<string, number>();
-  for (const e of emps) if (e.cpfCnpj) totais.set(e.cpfCnpj, (totais.get(e.cpfCnpj) ?? 0) + e.valorEmpenhado);
-  const ids = opts.idsFornecedor ?? new Map(
-    [...b.fornecedores].sort((a, c) => (totais.get(c.cpfCnpj) ?? 0) - (totais.get(a.cpfCnpj) ?? 0) || a.cpfCnpj.localeCompare(c.cpfCnpj))
-      .map((f, i) => [f.cpfCnpj, i + 1]),
-  );
+  const ids = opts.idsFornecedor ?? idsDosFornecedores(b);
   const idDe = (doc: string | null) => (doc ? ids.get(doc) ?? null : null);
 
-  // ---- alertas ----
+  // ---- alertas (no mês: os que tocam gastos do mês; ids iguais aos do ano) ----
+  const chavesMes = doMes ? new Set(emps.map((e) => e.key)) : null;
   const alertas: F.Alerta[] = b.alertas.map((a, i) => ({
     id: i + 1,
     regra: a.regra,
@@ -52,7 +74,7 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
     fornecedorId: idDe(a.cpfCnpj),
     gastoIds: a.empenhoKeys,
     data: a.data,
-  }));
+  })).filter((a) => !chavesMes || (a.gastoIds.length ? a.gastoIds.some((k) => chavesMes.has(k)) : mesDe(a.data) === doMes && a.data.startsWith(String(ano))));
   const alertasPorGasto = new Map<string, number[]>();
   for (const a of alertas) for (const g of a.gastoIds) alertasPorGasto.set(g, [...(alertasPorGasto.get(g) ?? []), a.id]);
 
@@ -137,15 +159,17 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
 
   // ---- resumo ----
   const total = gastos.reduce((s, g) => s + g.reservado, 0);
-  const ultimoGasto = gastos[0]?.data ?? opts.hoje;
-  const mesAtual = anoFechado ? 12 : mesDe(ultimoGasto);
-  const diaAtual = anoFechado ? 31 : Number(ultimoGasto.slice(8, 10));
+  const ultimoGasto = gastos[0]?.data ?? (doMes ? `${ano}-${String(doMes).padStart(2, '0')}-01` : opts.hoje);
+  const mesAtual = doMes ?? (anoFechado ? 12 : mesDe(ultimoGasto));
+  const diaAtual = doMes ? (mesFechado ? 31 : Number(ultimoGasto.slice(8, 10))) : anoFechado ? 31 : Number(ultimoGasto.slice(8, 10));
   const porMesAtual = Array.from({ length: 12 }, (_, i) => gastos.filter((g) => mesDe(g.data) === i + 1).reduce((s, g) => s + g.reservado, 0));
   const anterior = b.historicoAnterior;
   const antMes = (m: number) => anterior.find((h) => h.mes === m)?.valor ?? 0;
   // mesmo período do ano anterior: meses fechados + fração do mês corrente
   const diasNoMes = new Date(ano, mesAtual, 0).getDate();
-  const mesmoPeriodo = Array.from({ length: mesAtual - 1 }, (_, i) => antMes(i + 1)).reduce((a, c) => a + c, 0) + antMes(mesAtual) * (diaAtual / diasNoMes);
+  const fracao = Math.min(1, diaAtual / diasNoMes);
+  const mesmoPeriodo = doMes ? antMes(doMes) * fracao
+    : Array.from({ length: mesAtual - 1 }, (_, i) => antMes(i + 1)).reduce((a, c) => a + c, 0) + antMes(mesAtual) * fracao;
   const cats = new Map<F.Categoria, { valor: number; qtd: number }>();
   for (const g of gastos) {
     const c = cats.get(g.categoria) ?? { valor: 0, qtd: 0 };
@@ -170,14 +194,15 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
       ano: ano - 1,
       mesmoPeriodo: r2(mesmoPeriodo),
       variacaoPct: mesmoPeriodo ? r1((100 * (total - mesmoPeriodo)) / mesmoPeriodo) : 0,
-      total: r2(b.anteriorTotal || anterior.reduce((s, h) => s + h.valor, 0)),
+      total: r2(doMes ? antMes(doMes) : b.anteriorTotal || anterior.reduce((s, h) => s + h.valor, 0)),
       mensal: anterior.some((h) => h.valor > 0),
     },
-    mes: { mes: mesAtual, total: r2(porMesAtual[mesAtual - 1]), anteriorMesmoMes: r2(antMes(mesAtual) * (diaAtual / diasNoMes)) },
-    porMes: porMesAtual.map((v, i) => ({ mes: i + 1, atual: r2(v), anterior: r2(antMes(i + 1)) })).filter((m) => m.mes <= mesAtual),
+    mes: { mes: mesAtual, total: r2(porMesAtual[mesAtual - 1]), anteriorMesmoMes: r2(antMes(mesAtual) * fracao) },
+    porMes: porMesAtual.map((v, i) => ({ mes: i + 1, atual: r2(v), anterior: r2(antMes(i + 1)) })).filter((m) => (doMes ? m.mes === doMes : m.mes <= mesAtual)),
     porCategoria: [...cats.entries()]
       .map(([categoria, c]) => ({ categoria, valor: r2(c.valor), qtd: c.qtd, pct: r1((100 * c.valor) / total) }))
       .sort((a, c) => c.valor - a.valor),
+    ...(doMes ? { periodo: { mes: doMes, fechado: mesFechado } } : {}),
     semLicitacao: {
       valor: r2(semLicValor),
       qtd: semLic.length,
@@ -186,7 +211,7 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
   };
 
   // ---- radar: diárias ----
-  const diarias = b.diarias.filter((d) => d.ano === ano).sort((a, c) => c.dataSaida.localeCompare(a.dataSaida));
+  const diarias = b.diarias.filter((d) => d.ano === ano && (!doMes || mesDe(d.dataSaida) === doMes)).sort((a, c) => c.dataSaida.localeCompare(a.dataSaida));
   const agrupa = <K extends string>(lista: typeof diarias, k: (d: (typeof diarias)[number]) => K) => {
     const m = new Map<K, { valor: number; qtd: number }>();
     for (const d of lista) {
@@ -222,15 +247,19 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
       l.itens.filter((i) => i.itemNormalizado === item.chave && (i.valorUnitario ?? 0) > 0).map((i) => ({ l, i })));
     if (!compras.length) continue;
     const med = mediana(compras.map((c) => c.i.valorUnitario!));
+    const dataDa = (l: Licitacao) => l.homologacao ?? l.abertura ?? `${l.ano}-01-01`;
+    // no mês: só as compras do mês, comparadas com a mediana do ano todo
+    const doPeriodo = doMes ? compras.filter(({ l }) => dataDa(l).startsWith(`${ano}-${String(doMes).padStart(2, '0')}`)) : compras;
+    if (!doPeriodo.length) continue;
     precos.push({
       item: item.nome,
       unidade: item.unidade,
       mediana: r2(med),
-      compras: compras
+      compras: doPeriodo
         .map(({ l, i }) => {
           const e = emps.find((x) => x.licitacaoKey === l.key);
           return {
-            data: l.homologacao ?? l.abertura ?? `${l.ano}-01-01`,
+            data: dataDa(l),
             valor: r2(i.valorUnitario!),
             licitacao: rotulo(l),
             fornecedor: e?.credorNome ?? null,
@@ -244,6 +273,8 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
   // ---- radar: aditivos ----
   const aditivos: F.Aditivo[] = b.contratos
     .map((c) => {
+      // no mês: só contratos com aditivo assinado no mês
+      if (doMes && !c.aditivos.some((a) => a.data?.startsWith(`${ano}-${String(doMes).padStart(2, '0')}`))) return null;
       const deValor = c.aditivos.filter((a) => (a.tipo === 'valor' || a.tipo === 'valor_prazo') && a.valor > 0);
       const acrescimos = deValor.reduce((s, a) => s + a.valor, 0);
       const al = b.alertas.findIndex((a) => a.contratoKey === c.key);
@@ -259,7 +290,7 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
         alertaId: al >= 0 ? al + 1 : null,
       };
     })
-    .filter((a) => a.qtd > 0)
+    .filter((a): a is F.Aditivo => !!a && a.qtd > 0)
     .sort((a, c) => c.pct - a.pct);
 
   // ---- radar: concentração (todas as categorias, para o gráfico) ----
@@ -323,7 +354,8 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
       },
       combustivel: {
         total: r2(combTotal),
-        porMes: Array.from({ length: mesAtual }, (_, i) => ({ mes: i + 1, valor: r2(comb.filter((g) => mesDe(g.data) === i + 1).reduce((s, g) => s + g.reservado, 0)) })),
+        porMes: Array.from({ length: mesAtual }, (_, i) => ({ mes: i + 1, valor: r2(comb.filter((g) => mesDe(g.data) === i + 1).reduce((s, g) => s + g.reservado, 0)) }))
+          .filter((m) => !doMes || m.mes === doMes),
         fornecedores: [...combForn.entries()]
           .map(([nome, x]) => ({ fornecedorId: x.id, nome, valor: r2(x.valor), pct: r1((100 * x.valor) / combTotal) }))
           .sort((a, c) => c.valor - a.valor)

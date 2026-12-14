@@ -119,7 +119,7 @@ function textoWhatsApp(g: Gasto, link: string | null, municipio: string, aprox: 
   return linhas.filter(Boolean).join('\n');
 }
 
-export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alertas: Alerta[]; ds: Pick<Dataset, 'links' | 'municipio' | 'origem' | 'qualidade' | 'base'>; aoVerEmpresa?: (id: number) => void }) {
+export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alertas: Alerta[]; ds: Pick<Dataset, 'links' | 'municipio' | 'origem' | 'qualidade' | 'base'> & { resumo?: Dataset['resumo'] }; aoVerEmpresa?: (id: number) => void }) {
   const cat = CATEGORIAS[g.categoria];
   const q = ds.qualidade;
   const meus = alertas.filter((a) => g.alertas.includes(a.id));
@@ -148,7 +148,7 @@ export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alert
         {g.documento && <p className="num mt-0.5 text-[14px] text-suave">{g.tipoCredor === 'PF' ? 'CPF ' : 'CNPJ '}{g.documento}</p>}
         {g.fornecedorId && aoVerEmpresa && g.tipoCredor !== 'PF' && (
           <button type="button" onClick={() => aoVerEmpresa(g.fornecedorId!)} className="mt-2 inline-flex items-center gap-1.5 text-[14px] font-semibold text-marca">
-            <Store size={16} aria-hidden /> Ver tudo o que recebeu no ano
+            <Store size={16} aria-hidden /> Ver tudo o que recebeu {ds.resumo?.periodo ? 'no mês' : 'no ano'}
           </button>
         )}
       </div>

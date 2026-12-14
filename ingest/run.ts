@@ -8,8 +8,9 @@
 import { MUNICIPIO } from './config';
 import { enriquecerCnpjs } from './sources/cnpj';
 import { DIR_SINSOFT, cnpjsPorNome, lerMeta, montarBundleSinsoft } from './sources/sinsoft';
-import { gravarArquivos, paraDataset } from './export';
+import { gravarArquivos, idsDosFornecedores, mesesComGastos, paraDataset } from './export';
 import { lerPessoalSinsoft } from './pessoal-sinsoft';
+import { existsSync, readdirSync, rmSync } from 'node:fs';
 import { gravarAnos } from './anos';
 
 const args = process.argv.slice(2);
@@ -43,16 +44,32 @@ async function main() {
   console.log(`    ${bundle.empenhos.length} gastos · ${bundle.fornecedores.length} credores · ${bundle.licitacoes.length} licitações · ${bundle.alertas.length} avisos`);
 
   console.log('3/3 Gravando…');
-  const ds = paraDataset(bundle, { origem: 'oficial', hoje: geradoEm.slice(0, 10) });
+  const hojeIso = geradoEm.slice(0, 10);
+  const ids = idsDosFornecedores(bundle);
+  const ds = paraDataset(bundle, { origem: 'oficial', hoje: hojeIso, idsFornecedor: ids });
   ds.geradoEm = geradoEm;
   ds.dadosAte = meta.ate && meta.ate.slice(0, 4) === String(ano) ? meta.ate : null;
-  ds.pessoal = lerPessoalSinsoft(ano);
+  ds.pessoal = lerPessoalSinsoft(ano, undefined, undefined, hojeIso);
   console.log(ds.pessoal ? `    servidores: ${ds.pessoal.servidores.length} pessoas (folha ${ds.pessoal.referencia})` : '    servidores: sem dados');
   if (ds.gastos.length < 100) {
     console.error(`✖ Só ${ds.gastos.length} gastos com data. ${saida} mantido como estava.`);
     process.exit(2);
   }
   const tamanhos = gravarArquivos(ds, saida);
+
+  // Um conjunto de arquivos por mês (seletor de mês do cabeçalho): public/dados/<ano>/<mm>/
+  const meses = mesesComGastos(bundle);
+  for (const n of existsSync(saida) ? readdirSync(saida) : []) {
+    if (/^\d{2}$/.test(n) && !meses.includes(Number(n))) rmSync(`${saida}/${n}`, { recursive: true, force: true });
+  }
+  for (const m of meses) {
+    const dm = paraDataset(bundle, { origem: 'oficial', hoje: hojeIso, idsFornecedor: ids, mes: m });
+    dm.geradoEm = geradoEm;
+    dm.dadosAte = m === meses.at(-1) ? ds.dadosAte : null;
+    dm.pessoal = lerPessoalSinsoft(ano, m);
+    gravarArquivos(dm, `${saida}/${String(m).padStart(2, '0')}`);
+  }
+  console.log(`    meses: ${meses.length} (${meses.map((m) => String(m).padStart(2, '0')).join(' ')})`);
   const anos = gravarAnos();
   console.log(`✔ ${saida} (${tamanhos}); anos no site: ${anos.anos.map((a) => a.ano).join(', ')}`);
   console.log(`✔ ${ds.gastos.length} gastos, ${ds.alertas.length} avisos, em ${((Date.now() - t0) / 1000).toFixed(0)} s`);

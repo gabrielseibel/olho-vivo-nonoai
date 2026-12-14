@@ -36,7 +36,8 @@ jobs:
         run: |
           ATUAL=$(TZ=America/Sao_Paulo date +%Y); HOJE=$(TZ=America/Sao_Paulo date +%F)
           META=ingest/cache/sinsoft/$ATUAL/meta.json
-          if [ "${{ github.event_name }}" = schedule ] && [ -f ingest/cache/sinsoft/$ATUAL/movimento.json ] && grep -q "\"coletadoEm\":\"$HOJE" $META 2>/dev/null; then
+          # (a folha da Câmara de cada mês é lida aos poucos: enquanto faltar mês, roda de novo)
+          if [ "${{ github.event_name }}" = schedule ] && [ -f ingest/cache/sinsoft/$ATUAL/movimento.json ] && grep -q "\"coletadoEm\":\"$HOJE" $META 2>/dev/null && [ ! -f ingest/cache/sinsoft/folha-pendente.txt ]; then
             echo "pular=1" >> $GITHUB_OUTPUT; echo "Coleta de hoje já feita."
           fi
 
@@ -84,19 +85,20 @@ jobs:
       - name: Baixar e ler a folha (PDF)
         if: steps.hoje.outputs.pular != '1' && vars.SINCRONIZAR != 'false' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[sincronizar]'))
         continue-on-error: true
-        timeout-minutes: 15
+        timeout-minutes: 45
         run: |
           sudo apt-get install -y -qq poppler-utils >/dev/null
           ATUAL=$(TZ=America/Sao_Paulo date +%Y)
           LISTA="${{ vars.ANOS_ANTERIORES }}"; [ -z "$LISTA" ] && LISTA="$((ATUAL-1)) $((ATUAL-2))"
-          python3 -u scripts/baixar_folha.py --ano $ATUAL --anteriores $(echo $LISTA | tr ' ' ',') || true
-          for D in ingest/cache/sinsoft/20*/; do
-            ls $D/pessoal/FOLHA_EXECUTIVO_*.pdf >/dev/null 2>&1 && python3 -u scripts/folha_pdf.py --ano $(basename $D) || true
-          done
-          # Câmara de Vereadores: portal próprio (mesmo sistema); a grade de servidores troca de período e de
-          # página pelo navegador, então a leitura usa o Chromium (Playwright)
-          pip install -q beautifulsoup4 playwright && python3 -m playwright install --with-deps chromium >/dev/null 2>&1
-          python3 -u scripts/camara_folha.py --anos $(echo $ATUAL $LISTA | tr ' ' ',') || true
+          ANOS=$(echo $ATUAL $LISTA | tr ' ' ',')
+          # Prefeitura: um PDF por mês (só os meses que ainda não foram lidos e os dois últimos)
+          python3 -u scripts/baixar_folha.py --anos $ANOS || true
+          python3 -u scripts/folha_pdf.py --anos $ANOS || true
+          # Câmara de Vereadores: portal próprio (mesmo sistema); a grade troca de período e de página pelo
+          # navegador, então a leitura usa o Chromium (Playwright). Abre o detalhe de cada pessoa (FG e descontos
+          # legais) e, no limite de tempo, deixa o resto para a próxima rodada.
+          pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null 2>&1
+          python3 -u scripts/camara_folha.py --anos $ANOS --limite-min 30 || true
 
       # Com os lançamentos do portal, o ano sai completo; sem eles (portal fora do ar), sai o resumo da API
       # de dados abertos, que é trocado pelo completo na primeira coleta que der certo.

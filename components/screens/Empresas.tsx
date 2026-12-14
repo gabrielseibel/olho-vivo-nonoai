@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState, useDeferredValue } from 'react';
 import { Search } from 'lucide-react';
 import { useCompleto, useDados } from '../Dados';
 import { Detalhes, usePilha } from '../Detalhes';
-import { brlCurto, int, pct, porExtenso } from '../format';
+import { periodo, brlCurto, int, pct, porExtenso } from '../format';
 import type { Params } from '../nav';
 import { normalizar } from '../search';
 import { Barra, Cartao, Chip, Selo, Vazio } from '../ui';
@@ -40,7 +40,7 @@ export function TelaEmpresas({ params }: { params: Params }) {
     <div className="px-4 pt-5">
       <h1 className="text-[24px] font-extrabold leading-tight tracking-[-0.02em]">Quem recebeu dinheiro da prefeitura</h1>
       <p className="mt-1.5 text-[15px] leading-relaxed text-suave">
-        {int(rf ? rf.n : ds.fornecedores.length)} empresas e entidades receberam <b className="num text-tinta">{porExtenso(total)}</b> em {ds.resumo.ano}, sem contar salários e diárias.
+        {int(rf ? rf.n : ds.fornecedores.length)} empresas e entidades receberam <b className="num text-tinta">{porExtenso(total)}</b> em {periodo(ds.resumo)}, sem contar salários e diárias.
         As 5 maiores ficaram com <b className="num text-tinta">{pct((100 * top5) / total)}</b>.
       </p>
 
@@ -99,7 +99,7 @@ export function TelaEmpresas({ params }: { params: Params }) {
           )}
       </Cartao>
       <p className="mt-3 px-1 text-[13px] leading-relaxed text-suave">
-        Valores reservados (empenhados) em {ds.resumo.ano}. Toque numa empresa para ver {ds.qualidade.pagamentos ? 'o que já foi transferido, ' : ''}a data de abertura do CNPJ e cada gasto.
+        Valores reservados (empenhados) em {periodo(ds.resumo)}. Toque numa empresa para ver {ds.qualidade.pagamentos ? 'o que já foi transferido, ' : ''}a data de abertura do CNPJ e cada gasto.
       </p>
 
       <Detalhes p={pilha} />

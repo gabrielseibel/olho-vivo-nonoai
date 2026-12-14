@@ -24,7 +24,7 @@ LINHAS = f'{GRADE} tr[id*="DXDataRow"]'
 PARTES = [  # a primeira que casar vale; nomes que revelam a vida pessoal (maternidade, doença…) caem em "outros"
     ('outros', r'MATERNIDADE|DOENCA|FAMILIA|NATALIDADE|FUNERAL|ANIVERSARIO|PENSAO'),
     ('gratificacoes', r'FUNCAO GRATIF|\bF\.?G\.?\b|\bFG ?\d|GRATIFICA'),
-    ('salario', r'^(VENCIMENTO|SUBSIDIO|SALARIO|PROVENTO)'),
+    ('salario', r'^(VENCIMENTO|SUBSIDIO|SALARIO|PROVENTO|REMUNERACAO|CARGO EM COMISS|C\.?C\.? ?\d|CC\b)'),
     ('adicionais', r'ANUENIO|TRIENIO|QUINQUENIO|INSALUBRIDADE|PERICULOSIDADE|ADICIONAL|ASSIDUIDADE|QUEBRA DE CAIXA|AVANCO'),
     ('extras', r'HORA[S]? EXTRA|CONVOCA|PLANTAO|SOBREAVISO|SESSAO EXTRA'),
 ]
@@ -170,6 +170,18 @@ def ler_mes(page, alvo, com_detalhe=True):
 
 
 # ----------------------------------------------------------------------------- conversão
+SIGLAS = {'FUNPREV', 'FG', 'CC', 'IPE', 'INSS', 'RPPS'}
+OUTRAS = set()  # nomes de rubricas que caíram em "outros" (só os nomes, para o log)
+
+
+def nome_rubrica(desc):
+    """'FUNÇAO GRATIFICADA' → 'Função gratificada'; 'GRATIFICAÇÃO MEMBRO CONSELHO FUNPREV' → 'Gratificação membro conselho FUNPREV'."""
+    ps = re.sub(r'\s+', ' ', desc).strip().lower().replace('funçao', 'função').replace('funcao', 'função').split(' ')
+    ps = [w.upper() if re.sub(r'\d', '', w.upper()) in SIGLAS else w for w in ps]
+    s = ' '.join(ps)
+    return s[:1].upper() + s[1:]
+
+
 def classificar(rubricas, bruto):
     """Rubricas do detalhe → partes do salário, nomes das FG e descontos legais."""
     partes, fg, legais = {}, [], 0.0
@@ -179,10 +191,13 @@ def classificar(rubricas, bruto):
             if LEGAIS.search(d):
                 legais += -valor
             continue
-        parte = next((p for p, r in PARTES if re.search(r, d)), 'outros')
+        parte = next((p for p, r in PARTES if re.search(r, d)), None)
+        if parte is None:
+            OUTRAS.add(d)
+            parte = 'outros'
         partes[parte] = round(partes.get(parte, 0) + valor, 2)
         if parte == 'gratificacoes':
-            fg.append(re.sub(r'\s+', ' ', desc).strip())
+            fg.append(nome_rubrica(desc))
     soma = sum(partes.values())
     if abs(soma - bruto) > 0.05:  # o total da grade manda; a diferença vai para "outros"
         partes['outros'] = round(partes.get('outros', 0) + bruto - soma, 2)
@@ -279,6 +294,17 @@ def main():
                   f'FG {sum(1 for x in folha["pessoas"] if x["fg"])}; detalhe {"sim" if folha["detalhe"] else "incompleto"}; '
                   f'{(time.time() - t0) / 60:.1f} min')
         nav.close()
+    # pendências (meses ainda sem o detalhe): o workflow roda de novo enquanto este arquivo existir
+    pend = Path(a.dir) / 'folha-pendente.txt'
+    faltam = [x for x in fila if not ((json.loads((Path(a.dir) / x[3:] / 'folha' / f'{x[:2]}.json').read_text(encoding='utf-8')).get('camara') or {}).get('detalhe')
+                                  if (Path(a.dir) / x[3:] / 'folha' / f'{x[:2]}.json').exists() else False)]
+    if faltam:
+        pend.write_text('Câmara, meses sem o detalhe: ' + ' '.join(faltam) + '\n', encoding='utf-8')
+        print(f'faltam {len(faltam)} mês(es) da Câmara: {" ".join(faltam)}')
+    elif pend.exists():
+        pend.unlink()
+    if OUTRAS:
+        print('rubricas em "outros valores":', ', '.join(sorted(OUTRAS)))
     print(f'fim: {feitos} mês(es) lido(s), {falhas} com erro')
     return 1 if falhas and not feitos else 0
 

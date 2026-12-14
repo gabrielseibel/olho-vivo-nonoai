@@ -68,15 +68,16 @@ export function useExtrato(quando: 'ja' | 'ocioso' | 'nunca' = 'ja') {
 }
 
 /** Arquivo extra (compras.json, pessoal.json), baixado na primeira vez que alguma tela pede. */
-export function useArquivo<T>(nome: 'compras' | 'pessoal'): { dados: T | null; erro: boolean } {
+/** Arquivo opcional do período (compras.json, pessoal.json). `pronto`: já chegou, mesmo que vazio (null = não publicado). */
+export function useArquivo<T>(nome: 'compras' | 'pessoal'): { dados: T | null; erro: boolean; pronto: boolean } {
   const c = useContext(Ctx);
   const base = c?.ds.base ?? '';
   const embutido = (c?.arquivos?.[nome] ?? null) as T | null;
-  const [estado, setEstado] = useState<{ dados: T | null; erro: boolean }>({ dados: embutido, erro: false });
+  const [estado, setEstado] = useState<{ dados: T | null; erro: boolean; pronto: boolean }>({ dados: embutido, erro: false, pronto: !!embutido });
   useEffect(() => {
     if (embutido) return;
     let vivo = true;
-    baixar<T>(`${base}${nome}.json`).then((d) => vivo && setEstado({ dados: d, erro: false })).catch(() => vivo && setEstado({ dados: null, erro: true }));
+    baixar<T>(`${base}${nome}.json`).then((d) => vivo && setEstado({ dados: d, erro: false, pronto: true })).catch(() => vivo && setEstado({ dados: null, erro: true, pronto: true }));
     return () => { vivo = false; };
   }, [base, nome, embutido]);
   return estado;

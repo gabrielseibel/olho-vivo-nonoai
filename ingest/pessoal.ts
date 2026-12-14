@@ -8,9 +8,11 @@ import type * as F from '../lib/types';
 interface PessoaBruta {
   nome: string; funcao: string; lotacao: string; regime: string; admissao: string; rescisao: string; bruto: number;
   partes: Partial<Record<F.ParteSalario, number>>; fg: string[]; cargoDetalhe?: string; funcaoDetalhe?: string;
+  /** descontos legais (previdência e imposto de renda), quando a fonte publica */
+  descontos?: number | null;
 }
-interface FolhaBruta { referencia: string; pessoas: PessoaBruta[]; fora: F.FolhaOrgao['fora'] }
-interface Bruto extends FolhaBruta { coletadoEm: string; fonte: string; nota?: string | null; camara?: FolhaBruta | null }
+export interface FolhaBruta { referencia: string; pessoas: PessoaBruta[]; fora: F.FolhaOrgao['fora'] }
+export interface Bruto extends FolhaBruta { coletadoEm: string; fonte: string; nota?: string | null; camara?: FolhaBruta | null }
 
 const MINUSC = new Set(['de', 'da', 'do', 'das', 'dos', 'e', 'em', 'a', 'o', 'para', 'com']);
 const SIGLAS = /^(PIM|CPA|CRAS|CREAS|ESF|UBS|SUS|FUNDEB|MDE|EMEF|EMEI|CMEI|PSF|ACS|SAMU|CC\d*|FG\d*)$/;
@@ -42,11 +44,14 @@ export function rubricaFg(r: string) {
   const grat = /^gratifica/i.test(s);
   s = s.replace(/^fun[cç][aã]o gratif(icada|\.)?\s*-?\s*/i, '').replace(/^gratifica[cç][aã]o\s*-?\s*/i, '').trim();
   if (/^FG/i.test(s)) return s.replace(/^fg/i, 'FG');
+  if (!s) return fg ? 'Função gratificada (FG)' : 'Gratificação';
+  if (grat && /^(de|da|do|por|membro)\b/i.test(s)) return `Gratificação ${s}`;
   return fg ? `FG: ${s}` : grat ? `Gratificação: ${s}` : s;
 }
 
 export function vinculoDo(regime: string): F.Vinculo {
   const r = regime.toLowerCase();
+  if (/aposentad|pensionist|inativ/.test(r)) return 'aposentado';
   if (r.startsWith('efetivo')) return 'concursado';
   if (r.includes('tempor')) return 'contratado';
   if (r.includes('comiss')) return 'cc';
@@ -72,6 +77,7 @@ function paraFolha(b: FolhaBruta, primeiroId: number): F.FolhaOrgao {
       funcao: titulo(funcaoLimpa).replace(/\bCargo em Comissão\b/, 'Cargo em comissão').replace(/^(Cargo em comissão)\s*-?\s*CC ?\d+$/, '$1'),
       setor, lotacao, vinculo: vinculoDo(p.regime), regime: p.regime, cc: cc ? `CC${cc[1]}` : null,
       admissao: iso(p.admissao), rescisao: iso(p.rescisao), bruto: p.bruto, partes: p.partes, fg: p.fg.map(rubricaFg),
+      ...(p.descontos != null ? { descontos: p.descontos } : {}),
     };
     const n0 = p.nome.replace(/\s+/g, ' ').trim();
     const nome = n0 === n0.toUpperCase() ? titulo(n0) : n0;

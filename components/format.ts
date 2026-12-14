@@ -57,3 +57,9 @@ export const somaDias = (iso: string, n: number) => {
 
 export const mesAno = (iso: string) => `${MESES[Number(iso.slice(5, 7)) - 1]} de ${iso.slice(0, 4)}`;
 export const mesCurto = (iso: string) => `${MESES_CURTOS[Number(iso.slice(5, 7)) - 1]}/${iso.slice(0, 4)}`;
+
+/** Período dos dados abertos: "2026" ou "março de 2026" (dados de um mês: resumo.periodo). */
+export const periodo = (r: { ano: number; periodo?: { mes: number } | null }) => (r.periodo ? `${nomeMes(r.periodo.mes)} de ${r.ano}` : String(r.ano));
+/** "no ano" ou "no mês", conforme o período aberto. */
+export const noPeriodo = (r: { periodo?: { mes: number } | null }) => (r.periodo ? 'no mês' : 'no ano');
+export const maiuscula = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);

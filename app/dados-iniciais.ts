@@ -19,19 +19,27 @@ export function anosComRota(): number[] {
   return outros.length ? outros : [a.padrao];
 }
 
-export function pessoalInicial(ano: number): Pessoal | null {
+/** Ano e mês de cada página de mês (/2026/03/…): os meses com pasta própria em public/dados/<ano>/<mm>/. */
+export function mesesComRota(): { ano: string; mes: string }[] {
+  const out = lerAnos().anos.flatMap((a) => (a.meses ?? []).map((m) => ({ ano: String(a.ano), mes: String(m).padStart(2, '0') })));
+  return out.length ? out : [{ ano: String(lerAnos().padrao), mes: '01' }];
+}
+
+const pasta = (ano: number, mes?: number | null) => `public/dados/${ano}/${mes ? `${String(mes).padStart(2, '0')}/` : ''}`;
+
+export function pessoalInicial(ano: number, mes?: number | null): Pessoal | null {
   try {
-    return JSON.parse(readFileSync(`public/dados/${ano}/pessoal.json`, 'utf8')) as Pessoal;
+    return JSON.parse(readFileSync(`${pasta(ano, mes)}pessoal.json`, 'utf8')) as Pessoal;
   } catch {
     return null;
   }
 }
 
 /** O resumo embutido na página, só com a fatia que aquela aba desenha antes do extrato chegar. */
-export function resumoInicial(aba: 'resumo' | 'gastos' | 'empresas' | 'salarios' | 'radar', ano: number): Dataset | null {
+export function resumoInicial(aba: 'resumo' | 'gastos' | 'empresas' | 'salarios' | 'radar', ano: number, mes?: number | null): Dataset | null {
   let r: Dataset;
   try {
-    r = JSON.parse(readFileSync(`public/dados/${ano}/resumo.json`, 'utf8')) as Dataset;
+    r = JSON.parse(readFileSync(`${pasta(ano, mes)}resumo.json`, 'utf8')) as Dataset;
   } catch {
     return null;
   }

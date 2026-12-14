@@ -20,6 +20,7 @@ export function listarAnos(dir = 'public/dados'): Anos {
       geradoEm: r.geradoEm && r.geradoEm.includes('T') ? r.geradoEm : null,
       ultimoGasto: r.dadosAte ?? r.resumo.ultimoGasto,
       completo: Number(nome) < Number(atualizadoEm.slice(0, 4)),
+      meses: readdirSync(`${dir}/${nome}`).filter((m) => /^\d{2}$/.test(m) && existsSync(`${dir}/${nome}/${m}/resumo.json`)).map(Number).sort((a, b) => a - b),
     });
   }
   anos.sort((a, b) => b.ano - a.ano);

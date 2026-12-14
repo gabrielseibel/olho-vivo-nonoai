@@ -3,7 +3,7 @@ import { ChevronRight, IdCard, TrendingDown, TrendingUp } from 'lucide-react';
 import { useDados } from '../Dados';
 import { Detalhes, usePilha } from '../Detalhes';
 import { LinhaGasto } from '../Gasto';
-import { brl, brlCurto, dataLonga, diaMes, int, MESES_CURTOS, nomeMes, pct, porExtenso } from '../format';
+import { brl, brlCurto, dataLonga, diaMes, int, maiuscula, MESES_CURTOS, nomeMes, pct, periodo, porExtenso } from '../format';
 import { CATEGORIAS } from '../labels';
 import { useNav } from '../nav';
 import { Barra, Cartao, cx, IconeCategoria, Titulo } from '../ui';
@@ -12,7 +12,9 @@ function Destaque() {
   const { resumo: r, qualidade: q, fornecedores, totalFornecedores } = useDados();
   const aprox = q.datas === 'aproximadas';
   const sobe = r.anterior.variacaoPct >= 0;
-  const completo = r.ano < Number(r.atualizadoEm.slice(0, 4));
+  const mes = r.periodo?.mes ?? null;
+  const completo = mes ? !!r.periodo?.fechado : r.ano < Number(r.atualizadoEm.slice(0, 4));
+  const comparado = mes ? `${nomeMes(mes)} de ${r.anterior.ano}` : String(r.anterior.ano);
   const [inteiro, resto] = (r.total >= 1e6 ? (r.total / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) : int(r.total)).split(',');
   return (
     <section aria-labelledby="destaque" className="relative overflow-hidden rounded-[24px] bg-marca p-5 text-white">
@@ -20,7 +22,7 @@ function Destaque() {
         <circle cx="50" cy="50" r="46" fill="none" stroke="#fff" strokeWidth="8" />
         <circle cx="50" cy="50" r="22" fill="#fff" />
       </svg>
-      <p id="destaque" className="text-[15px] font-medium text-white/80">A prefeitura reservou em {r.ano}</p>
+      <p id="destaque" className="text-[15px] font-medium text-white/80">A prefeitura reservou em {periodo(r)}</p>
       <p className="num mt-2 flex items-baseline gap-1.5 leading-none">
         <span className="text-[22px] font-bold text-white/85">R$</span>
         <span className="text-[56px] font-extrabold tracking-[-0.045em]">{inteiro}{resto ? <span className="text-[40px]">,{resto}</span> : null}</span>
@@ -30,12 +32,12 @@ function Destaque() {
       {!aprox && r.anterior.mesmoPeriodo > 0 && (
         <p className="mt-4 inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13.5px] font-semibold" style={{ background: 'rgba(255,255,255,.13)' }}>
           {sobe ? <TrendingUp size={16} aria-hidden /> : <TrendingDown size={16} aria-hidden />}
-          {sobe ? '+' : ''}{pct(r.anterior.variacaoPct)} {completo ? 'que em' : 'que no mesmo período de'} {r.anterior.ano}
+          {sobe ? '+' : ''}{pct(r.anterior.variacaoPct)} {completo ? 'que em' : 'que no mesmo período de'} {comparado}
         </p>
       )}
       {aprox && r.anterior.total > 0 && (
         <p className="mt-4 inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13.5px] font-semibold" style={{ background: 'rgba(255,255,255,.13)' }}>
-          Em {r.anterior.ano} inteiro: {porExtenso(r.anterior.total)}
+          Em {comparado} inteiro: {porExtenso(r.anterior.total)}
         </p>
       )}
       <div className="mt-5 grid grid-cols-2 gap-4 border-t border-white/15 pt-4">
@@ -56,7 +58,9 @@ function Destaque() {
         </div>
       </div>
       <p className="mt-3 text-[12.5px] text-white/60">
-        {completo ? `Ano de ${r.ano} completo.` : aprox ? `Dados de ${dataLonga(r.atualizadoEm)}.` : `Até ${diaMes(r.ultimoGasto)}.`} {int(r.populacao)} habitantes (IBGE, Censo 2022).
+        {mes
+          ? `${completo ? `${maiuscula(nomeMes(mes))} de ${r.ano} completo.` : `Até ${diaMes(r.ultimoGasto)}.`}${aprox ? ' Mês estimado pela numeração dos empenhos.' : ''}`
+          : completo ? `Ano de ${r.ano} completo.` : aprox ? `Dados de ${dataLonga(r.atualizadoEm)}.` : `Até ${diaMes(r.ultimoGasto)}.`} {int(r.populacao)} habitantes (IBGE, Censo 2022).
       </p>
     </section>
   );
@@ -115,7 +119,7 @@ export function TelaResumo() {
   return (
     <div className="space-y-6 px-4 pt-5">
       <Destaque />
-      <MesAMes />
+      {!r.periodo && <MesAMes />}
 
       <section aria-labelledby="categorias">
         <Titulo id="categorias">Para onde vai o dinheiro</Titulo>

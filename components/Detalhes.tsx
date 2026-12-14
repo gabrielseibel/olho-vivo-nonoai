@@ -6,7 +6,7 @@ import { ArrowLeft } from 'lucide-react';
 import type { Gasto } from '@/lib/types';
 import { Esqueleto, useDados, useExtrato } from './Dados';
 import { AcoesGasto, DetalheGasto, LinhaGasto } from './Gasto';
-import { brl, dataCurta, idade, int } from './format';
+import { noPeriodo, periodo, brl, dataCurta, idade, int } from './format';
 import { CATEGORIAS } from './labels';
 import { Sheet } from './Sheet';
 import { IconeCategoria, Selo, SeloSeveridade } from './ui';
@@ -53,7 +53,7 @@ export function Detalhes({ p }: { p: ReturnType<typeof usePilha> }) {
         {f.documento && <p className="num mt-1 text-[14px] text-suave">CNPJ {f.documento}</p>}
         <div className="mt-4 grid grid-cols-2 gap-2">
           <div className="rounded-2xl bg-fundo p-3.5">
-            <p className="text-[13px] font-semibold text-suave">Reservado em {ds.resumo.ano}</p>
+            <p className="text-[13px] font-semibold text-suave">Reservado em {periodo(ds.resumo)}</p>
             <p className="num mt-1 text-[19px] font-extrabold">{brl(f.total)}</p>
           </div>
           {ds.qualidade.pagamentos ? (
@@ -63,7 +63,7 @@ export function Detalhes({ p }: { p: ReturnType<typeof usePilha> }) {
             </div>
           ) : (
             <div className="rounded-2xl bg-fundo p-3.5">
-              <p className="text-[13px] font-semibold text-suave">Gastos no ano</p>
+              <p className="text-[13px] font-semibold text-suave">Gastos {noPeriodo(ds.resumo)}</p>
               <p className="num mt-1 text-[19px] font-extrabold">{int(f.qtd)}</p>
             </div>
           )}
@@ -71,7 +71,7 @@ export function Detalhes({ p }: { p: ReturnType<typeof usePilha> }) {
         <dl className="mt-3 divide-y divide-linha rounded-2xl border border-linha text-[14px]">
           {[
             ['Posição no ranking', `${f.posicao}º de ${ds.fornecedores.length}`],
-            ['Gastos no ano', int(f.qtd)],
+            [`Gastos ${noPeriodo(ds.resumo)}`, int(f.qtd)],
             ['Sem licitação', f.semLicitacao ? brl(f.semLicitacao) : 'Nenhum'],
             ['Empresa aberta em', f.abertura ? `${dataCurta(f.abertura)} (há ${idade(f.abertura, ds.resumo.ultimoGasto)})` : 'Não informado'],
             ['Atividade', f.atividade ?? 'Não informada'],
