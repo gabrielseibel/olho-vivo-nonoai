@@ -93,11 +93,10 @@ jobs:
           for D in ingest/cache/sinsoft/20*/; do
             ls $D/pessoal/FOLHA_EXECUTIVO_*.pdf >/dev/null 2>&1 && python3 -u scripts/folha_pdf.py --ano $(basename $D) || true
           done
-          # Câmara de Vereadores: portal próprio (mesmo sistema), folha também em PDF
-          pip install -q beautifulsoup4
-          for ANO in $ATUAL $LISTA; do
-            python3 -u scripts/coletar_sinsoft.py --portal camara --ano $ANO || true
-          done
+          # Câmara de Vereadores: portal próprio (mesmo sistema); a grade de servidores troca de período e de
+          # página pelo navegador, então a leitura usa o Chromium (Playwright)
+          pip install -q beautifulsoup4 playwright && python3 -m playwright install --with-deps chromium >/dev/null 2>&1
+          python3 -u scripts/camara_folha.py --anos $(echo $ATUAL $LISTA | tr ' ' ',') || true
 
       # Com os lançamentos do portal, o ano sai completo; sem eles (portal fora do ar), sai o resumo da API
       # de dados abertos, que é trocado pelo completo na primeira coleta que der certo.

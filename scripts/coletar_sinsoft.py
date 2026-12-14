@@ -639,10 +639,11 @@ def folha_camara_para_bruto(pessoas, ano, mes):
             continue
         cc = re.match(r'CC0?(\d+)', pd)
         if re.search(r'VEREADOR', s + ' ' + f):
-            regime, funcao = 'Agente político', 'Vereadores' if re.fullmatch(r'VEREADOR(ES|A)?', f) else x['funcao']
+            regime = 'Agente político'
+            funcao = 'Vereadores' if re.fullmatch(r'VEREADOR(ES|A)?', f) else 'Presidente da Câmara (vereador)' if 'PRESIDENTE' in f else x['funcao']
         elif cc:
             regime, funcao = 'Cargo em comissão', f'CC{int(cc.group(1))} - {x["funcao"]}'
-        elif re.search(r'EFETIV|PADRAO', s + ' ' + pd):
+        elif re.search(r'EFETIV|CONCURSAD|PADRAO', s + ' ' + pd):
             regime, funcao = 'Efetivo', x['funcao']
         else:
             regime, funcao = 'Não informado no portal', x['funcao']
