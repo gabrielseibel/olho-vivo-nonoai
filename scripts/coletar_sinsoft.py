@@ -560,6 +560,22 @@ def coletar_pessoal(p, pasta, ano, mes, log):
     return {'referencia': f'{ano}-{mes:02d}', 'arquivos': out}
 
 
+API = 'https://solucoes.sinsoft.com.br/api/pagamentos-efetuados/porAno/{ano}?banco=NONOAI&numero=1'
+
+
+def coletar_api(p, ano):
+    """API de dados abertos (pagamentos efetuados): um registro por empenho liquidado, com credor e valores.
+    Serve de base nos anos em que as páginas de despesa do portal não abrem."""
+    corpo = json.dumps({'banco': {'banco': 'NONOAI', 'numero': 1}}).encode()
+    req = urllib.request.Request(API.format(ano=ano), corpo, {'User-Agent': UA, 'Content-Type': 'application/json', 'Accept': 'application/json'})
+    with p.op.open(req, timeout=300) as r:
+        dados = json.loads(r.read())
+    lista = dados if isinstance(dados, list) else next((v for v in dados.values() if isinstance(v, list)), [])
+    dia = lambda v: (str(v)[:10] if v not in (None, 'None', '') else None)  # noqa: E731
+    return [[int(re.sub(r'\D', '', str(x.get('empenho'))) or 0), limpo(x.get('credor')), dia(x.get('data_liquidacao')), dia(x.get('data_pagamento')),
+             num(x.get('empenhado')), num(x.get('liquidado')), num(x.get('pago'))] for x in lista]
+
+
 # ----------------------------------------------------------------------------- execução
 def gravar(caminho, obj):
     caminho.parent.mkdir(parents=True, exist_ok=True)
@@ -623,7 +639,7 @@ def main():
     ap.add_argument('--ano', type=int, default=hoje.year)
     ap.add_argument('--saida', default='ingest/cache/sinsoft')
     ap.add_argument('--teste', action='store_true')
-    ap.add_argument('--so', default='', help='lista: fornecedores,deptos,movimento,licitacoes,contratos,diarias,pessoal')
+    ap.add_argument('--so', default='', help='lista: fornecedores,deptos,movimento,api,licitacoes,contratos,diarias,pessoal')
     ap.add_argument('--sondar', action='store_true', help='diagnóstico: páginas de despesa em anos anteriores e folha')
     ap.add_argument('--mes-pessoal', type=int, default=None, help='mês da folha (padrão: o mais recente; anos anteriores: 11)')
     a = ap.parse_args()
@@ -652,6 +668,10 @@ def main():
         return sondar(p, a.ano, log)
     h = etapa(f'portal no ano {a.ano}', lambda: trocar_ano(p, a.ano))
     if h is None:
+        if quer('api') and not a.teste:
+            r = etapa('API de pagamentos', lambda: coletar_api(p, a.ano))
+            if r:
+                gravar(pasta / 'api.json', {'colunas': ['empenho', 'credor', 'dataLiquidacao', 'dataPagamento', 'empenhado', 'liquidado', 'pago'], 'linhas': r})
         return 1
     arq_meta = pasta / 'meta.json'
     meta = json.loads(arq_meta.read_text(encoding='utf-8')) if arq_meta.exists() else {}
@@ -679,6 +699,11 @@ def main():
             log(f'    {len(mov)} lançamentos; empenhado {sum(x["empenhado"] for x in mov):,.2f}; {len({x["empenho"] for x in mov})} empenhos')
             if not a.teste:
                 gravar(pasta / 'movimento.json', {**compactar_movimento(mov), 'funcoes': resumo})
+    if quer('api'):
+        r = etapa('API de pagamentos', lambda: coletar_api(p, a.ano))
+        if r:
+            gravar(pasta / 'api.json', {'colunas': ['empenho', 'credor', 'dataLiquidacao', 'dataPagamento', 'empenhado', 'liquidado', 'pago'], 'linhas': r})
+            log(f'    {len(r)} empenhos na API, empenhado {sum(x[4] for x in r):,.2f}')
     if quer('licitacoes'):
         r = etapa('licitações', lambda: coletar_licitacoes(p, a.ano, log, limite=3 if a.teste else None))
         if r is not None:

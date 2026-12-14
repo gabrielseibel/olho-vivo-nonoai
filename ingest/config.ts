@@ -38,13 +38,16 @@ export const SYS523 = {
   entidades: env('SYS523_ENTIDADES', '1').split(',').filter(Boolean).map(Number),
 };
 
+// Portal da Transparência de Nonoai (Sinsoft). Não há endereço por empenho: o "documento oficial"
+// leva à página de despesas por favorecido, onde o gasto aparece no credor.
+const PORTAL = 'https://sistema.sinsoft.com.br/portal.nonoai-rs';
 export const LINKS = {
-  portal: `${SYS523.base}/publico/index.xhtml`,
-  despesas: `${SYS523.base}/publico/despesas.xhtml`,
-  licitacoes: `${SYS523.base}/publico/licitacoes.xhtml`,
-  dadosAbertos: `${SYS523.base}/publico/dadosPublicos.xhtml`,
-  apiEmpenho: `${SYS523.base}/webresources/api/consultar-empenhos`,
-  servidores: `${SYS523.base}/publico/remuneracao.xhtml`,
+  portal: `${PORTAL}/Inicio.aspx`,
+  despesas: `${PORTAL}/Emp_Empresas.aspx`,
+  licitacoes: `${PORTAL}/Licitacoes.aspx`,
+  dadosAbertos: 'https://solucoes.sinsoft.com.br/dados-abertos-por-api/NONOAI',
+  apiEmpenho: '',
+  servidores: `${PORTAL}/WebPessoal.aspx`,
 };
 
 export const TCE = {

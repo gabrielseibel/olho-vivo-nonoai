@@ -217,6 +217,8 @@ export interface DadosCompras { compras: Record<string, Compra>; fotos: Record<s
 
 export interface Dataset {
   geradoEm: string;
+  /** até quando vão os dados na fonte (ex.: "Base de dados atualizada até" do portal) */
+  dadosAte?: string | null;
   origem: 'exemplo' | 'oficial';
   qualidade: Qualidade;
   municipio: { nome: string; uf: string; ibge: string; populacao: number; fontePopulacao: string };
@@ -240,3 +242,13 @@ export interface Dataset {
   /** endereço base dos arquivos estáticos (preenchido ao carregar), terminando em / */
   base?: string;
 }
+
+// ---- anos disponíveis (public/dados/anos.json, gerado por ingest/anos.ts) ----
+export interface InfoAno {
+  ano: number;
+  atualizadoEm: string;       // AAAA-MM-DD (dia da última coleta)
+  geradoEm: string | null;    // ISO com hora, quando houver
+  ultimoGasto: string;        // data do gasto mais recente nos dados
+  completo: boolean;          // ano já encerrado
+}
+export interface Anos { padrao: number; anos: InfoAno[] }

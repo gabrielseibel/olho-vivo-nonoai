@@ -1,5 +1,5 @@
 // Roda o pipeline completo sobre os fixtures (formato idêntico às fontes reais)
-// e grava o dataset que o frontend usa: public/dataset.json
+// e grava o dataset que o frontend usa: public/dados/<ano>/ (⚠ substitui os dados oficiais daquele ano)
 // Uso: npm run mock
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -9,6 +9,7 @@ import { lerDiariasCsv } from './sources/portal';
 import { montarBundle } from './merge';
 import { gravarArquivos, paraDataset } from './export';
 import type { CnpjInfo } from './types';
+import { gravarAnos } from './anos';
 
 const DIR = join(process.cwd(), 'ingest/fixtures/data');
 const ANO = 2026;
@@ -35,8 +36,9 @@ if (process.argv[1]?.endsWith('build-mock.ts')) {
   const bundle = bundleDeExemplo();
   const ds = paraDataset(bundle, { origem: 'exemplo', hoje: '2026-12-13' });
   const tamanhos = gravarArquivos(ds);
+  gravarAnos();
   mkdirSync('ingest/.cache', { recursive: true });
   writeFileSync('ingest/.cache/bundle-exemplo.json', JSON.stringify(bundle));
-  console.log(`public/dados (${tamanhos}): ${ds.gastos.length} gastos, ${ds.fornecedores.length} fornecedores, ${ds.alertas.length} alertas`);
+  console.log(`public/dados/${ANO} (${tamanhos}): ${ds.gastos.length} gastos, ${ds.fornecedores.length} fornecedores, ${ds.alertas.length} alertas`);
   for (const a of ds.alertas) console.log(`  [${a.severidade}] ${a.titulo}: ${a.resumo}`);
 }

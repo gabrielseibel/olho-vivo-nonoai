@@ -1,46 +1,55 @@
-# Olho Vivo Gaurama
+# Olho Vivo Nonoai
 
-Os gastos da Prefeitura de Gaurama/RS (IBGE 4308706) em linguagem simples, no celular.
+Os gastos da Prefeitura de Nonoai/RS (IBGE 4312708) em linguagem simples, no celular.
 Funciona como um extrato bancário: quanto foi gasto, com quem, o que foi comprado sem licitação,
-e avisos automáticos com números oficiais para conferir.
+e avisos automáticos com números oficiais para conferir. Mesmo projeto do Olho Vivo Nonoai,
+com a coleta adaptada ao portal da transparência de Nonoai (sistema Sinsoft).
 
-> Os dados em `ingest/fixtures/data` são **de exemplo**: empresas, CNPJs (com dígito verificador
-> propositalmente inválido) e valores são fictícios, mas o **formato** é idêntico ao das fontes reais.
+Site: https://gabrielseibel.github.io/olho-vivo-nonoai/ (em teste, feito com dados públicos; não é canal oficial da prefeitura).
 
 ## Rodar agora
 
 ```bash
 npm install
-npm run mock        # fixtures → pipeline completo → public/dados/
-npm run dev         # http://localhost:3000
-npm run build       # site estático em out/ (GitHub Pages, Vercel ou Netlify)
-npm run test:sql    # aplica o schema num Postgres embutido e testa carga, busca e permissões
-npm run preview     # prévia de arquivo único em preview-dist/ (sem Next)
+pip install beautifulsoup4
+python3 scripts/coletar_sinsoft.py --ano 2026   # portal → ingest/cache/sinsoft/2026/
+npm run ingest -- --ano 2026                    # cache → public/dados/2026/ (o site)
+npm run dev                                     # http://localhost:3000
+npm run build                                   # site estático em out/
 ```
 
-Requer Node 20 ou mais novo.
+Requer Node 20 ou mais novo e Python 3.
 
-## Dados oficiais em uso (conferidos em 14/12/2026)
+## Dados oficiais (portal Sinsoft, conferido em 14/12/2026)
 
-| Fonte | Situação |
+Portal: https://sistema.sinsoft.com.br/portal.nonoai-rs/ (ASP.NET com grades DevExpress). O coletor
+(`scripts/coletar_sinsoft.py`) entra pela página inicial, escolhe o ano no cabeçalho ("PERÍODO") e usa os
+botões de exportar (TXT/CSV) de cada grade; detalhes vêm por postback com a linha focada, e as grades com
+várias páginas são paginadas por postback.
+
+| Fonte no portal | O que vem |
 |---|---|
-| API sys523 da Prefeitura (`sistema.gaurama.rs.gov.br:8181`) | **Em uso.** Entidades: 1 = Município, 2 = Câmara (o app usa só a 1). Limite de 1 chamada por minuto. Em 2026: 8.451 empenhos do Município. |
-| O que a API **não** traz | Data do empenho, nome do credor, secretaria, liquidação e pagamento. |
-| Datas | **Estimadas** pela numeração dos empenhos (sequencial no tempo), usando como âncoras ~1.000 empenhos ligados às suas licitações (mesmo valor e texto parecido) e as datas escritas nas diárias. Validação cruzada a cada atualização: 9 em cada 10 datas testadas ficam a até ~6 dias da real. O app mostra "aproximado" em tudo que depende disso. |
-| Nomes das empresas | Cadastro de CNPJ (BrasilAPI), com cache em `ingest/cache/cnpj.json`. |
-| TCE-RS (dados.tce.rs.gov.br) | **Não alcançável** dos servidores do GitHub nem deste ambiente. Opcional: com `TCE_EMPENHOS_CSV_URL`, o app passa a ter datas exatas, secretarias e andamento do pagamento. |
-| Limites de dispensa 2026 | R$ 65.492,11 (compras e serviços) e R$ 130.984,20 (obras e engenharia), Decreto 12.807/2025. |
-| População | 5.665 habitantes (IBGE, Censo 2022). |
+| Despesa por departamento → ficha de cada departamento | **Cada empenho, liquidação e pagamento** do ano, com secretaria, rubrica (tipo de despesa), programa/atividade, credor, data e valores. Em 2026: 44.638 lançamentos, 13.381 empenhos, R$ 102.211.229,11 (bate com o total do portal). |
+| Licitações | Licitações e dispensas do ano, itens homologados, vencedores (com CNPJ) e os empenhos de cada uma. |
+| Contratos e aditivos | Com CNPJ do contratado: é daqui (e das licitações) que sai o CNPJ dos credores, pelo nome. |
+| Despesas por favorecido | Lista de credores do ano, com código. |
+| Diárias | Cargo, datas, destino, motivo e valor (o nome do servidor não é guardado). |
+| Informações dos servidores | Folha publicada em PDF (o coletor baixa os arquivos; a leitura do PDF para a aba Salários ainda falta). |
+| API de dados abertos (`solucoes.sinsoft.com.br`) | Pagamentos por empenho. Usada nos anos anteriores, em que as páginas de despesa do portal dão erro: aí o site mostra valores e datas de liquidação, sem secretaria nem descrição. |
 
-**Privacidade.** CPF sempre mascarado. Descrições que citam pacientes pelo nome ("levar a paciente FULANA para consulta")
-são publicadas com "(nome omitido)": é dado de saúde de pessoa comum (`ocultarPacientes`, em `ingest/normalize.ts`).
+O portal **não** traz o CNPJ do credor nem uma descrição do empenho (o histórico é o nome do credor). O site
+descreve cada gasto pelo objeto da licitação ligada ou, sem ela, pelo tipo de despesa e o programa/atividade.
+Credor sem CNPJ conhecido e sem sinal de empresa no nome aparece como "Pessoa física".
 
-A branch `coleta` guarda um workflow de diagnóstico que baixa os dados brutos (com CPF mascarado) para conferência.
+**Privacidade.** CPF sempre mascarado. Nomes de pacientes em motivos de diária e objetos viram "(nome omitido)".
+
+**Atualização.** O workflow "Publicar no GitHub Pages" roda de hora em hora até a coleta do dia dar certo
+(o portal às vezes sai do ar) e só publica quando há os lançamentos completos do ano corrente.
 
 ## Estrutura
 
 ```
-olho-vivo-gaurama/
+olho-vivo-nonoai/
 ├── app/                    Next.js (App Router): layout e as 4 rotas /, /gastos, /empresas, /radar
 ├── components/             Telas e componentes (independentes do Next; a prévia usa os mesmos)
 │   ├── screens/            Resumo, Gastos, Empresas, Radar
@@ -50,7 +59,7 @@ olho-vivo-gaurama/
 │   └── labels.ts           Tradução cidadã dos termos contábeis
 ├── lib/types.ts            Formato do dataset que o frontend lê
 ├── ingest/                 Sincronização (Node/TypeScript)
-│   ├── sources/            sys523 (API), TCE-RS (CSV), BrasilAPI (CNPJ), portal (diárias, contratos)
+│   ├── sources/            sinsoft.ts (portal de Nonoai), BrasilAPI (CNPJ); sys523/TCE-RS ficaram do projeto de Gaurama
 │   ├── normalize.ts        Limpeza de texto: caixa alta, prefixos, acentos, CPF mascarado
 │   ├── categorize.ts       Obras, Saúde, Educação, Eventos, Combustível, Diárias, Salários, Outros
 │   ├── rules.ts            Regras de alerta (linguagem neutra)
@@ -95,7 +104,7 @@ Para aplicar: cole `supabase/migrations/0001_schema.sql` no SQL Editor do projet
 O workflow `.github/workflows/pages.yml` faz tudo: instala, gera o site com o endereço certo
 (`https://SEU-USUARIO.github.io/NOME-DO-REPO/`) e publica. Roda a cada push na `main`, todo dia às 6h17 e quando você mandar.
 
-1. Crie um repositório (ex.: `olho-vivo-gaurama`) e envie o conteúdo desta pasta para a branch `main`.
+1. Crie um repositório (ex.: `olho-vivo-nonoai`) e envie o conteúdo desta pasta para a branch `main`.
 2. No repositório: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 3. Abra a aba **Actions** e espere o "Publicar no GitHub Pages" ficar verde. O link aparece no próprio job.
 
@@ -147,12 +156,15 @@ superfaturamento.
 
 ## Próximos passos sugeridos
 
-1. Confirmar entidades e parâmetros na página de dados públicos de Gaurama.
+1. Confirmar entidades e parâmetros na página de dados públicos de Nonoai.
 2. Confirmar o layout do CSV do TCE-RS e ajustar `ALIASES`.
 3. Exportar diárias e contratos/aditivos (portal ou LicitaCon) e apontar `DIARIAS_CSV` e `CONTRATOS_JSON`.
 4. Publicar o site e definir `NEXT_PUBLIC_SITE_URL` para o link de compartilhamento no WhatsApp.
 
 ## Salários dos servidores
+
+> Seção herdada do Olho Vivo Gaurama (portal sys523). Em Nonoai a folha sai em PDF e ainda não é lida.
+
 
 A guia **Salários** vem da página "Relação de Servidores/Remunerações" do Portal da Transparência
 (`scripts/servidores.py`, rodado pelo GitHub Actions antes do `ingest`). Mostra o salário **bruto** do mês mais
@@ -169,6 +181,9 @@ uma foto de licença livre do Wikimedia Commons escolhida à mão (`public/fotos
 produto, não do item comprado, e mostra autor e licença. Serviços e itens sem tipo ficam sem foto.
 
 ## Câmara de Vereadores
+
+> Seção herdada do Olho Vivo Gaurama (portal sys523). Em Nonoai a folha sai em PDF e ainda não é lida.
+
 
 A mesma página do portal tem o campo "Entidade": o coletor (`scripts/servidores.py`) lê a folha da Prefeitura
 e a da Câmara Municipal de Vereadores. Na guia Salários, um seletor alterna entre as duas.
@@ -193,5 +208,5 @@ Não é site oficial." (`components/MarcaDagua.tsx`). O texto compartilhado no W
 ```bash
 npm test                 # testes de unidade (rodam também no GitHub Actions antes de publicar)
 npm run test:sql         # banco de dados (PGlite)
-NEXT_PUBLIC_BASE_PATH=/olho-vivo-gaurama npm run build && npm run test:e2e   # celular, ponta a ponta (Playwright)
+NEXT_PUBLIC_BASE_PATH=/olho-vivo-nonoai npm run build && npm run test:e2e   # celular, ponta a ponta (Playwright)
 ```

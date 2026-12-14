@@ -1,6 +1,5 @@
-import { AppNext } from '../AppNext';
-import { pessoalInicial, resumoInicial } from '../dados-iniciais';
+import { Pagina } from '../Pagina';
 
 export default function Page() {
-  return <AppNext aba="salarios" inicial={resumoInicial('salarios')} arquivos={{ pessoal: pessoalInicial() }} />;
+  return <Pagina aba="salarios" />;
 }

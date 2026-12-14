@@ -13,7 +13,7 @@ export function App({ aba, params }: { aba: Aba; params: Params }) {
   // o extrato completo só baixa quando a aba precisa; no Resumo, depois que a tela aparece; em Salários, não
   useExtrato(aba === 'resumo' || aba === 'radar' ? 'ocioso' : aba === 'salarios' ? 'nunca' : 'ja');
   return (
-    <Shell aba={aba} ds={ds}>
+    <Shell aba={aba} ds={ds} params={params}>
       {aba === 'resumo' && <TelaResumo />}
       {aba === 'gastos' && <TelaGastos params={params} />}
       {aba === 'empresas' && <TelaEmpresas params={params} />}

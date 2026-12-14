@@ -8,7 +8,7 @@ Confere, em várias larguras de tela: nada vaza para os lados, sem erros no cons
 botões com tamanho de toque, campos que não dão zoom no iPhone, marca d'água de teste visível,
 conteúdo já no HTML (sem JavaScript) e os fluxos principais de cada aba.
 """
-import gzip, http.server, io, json, os, socketserver, sys, threading, time
+import gzip, http.server, io, json, os, socketserver, sys, threading, time, urllib.parse
 from playwright.sync_api import sync_playwright, expect
 
 BASE = os.environ.get('NEXT_PUBLIC_BASE_PATH', '/olho-vivo-nonoai')
@@ -16,6 +16,8 @@ OUT = os.environ.get('OUT_DIR', 'out')
 CHROME = os.environ.get('CHROME_PATH', '/usr/bin/google-chrome')
 LARGURAS = [320, 360, 390, 414, 768]
 ROTAS = ['/', '/gastos/', '/empresas/', '/salarios/', '/radar/']
+_ANOS = json.load(open('public/dados/anos.json'))
+ROTAS += [f'/{a["ano"]}{r}' for a in _ANOS['anos'] if a['ano'] != _ANOS['padrao'] for r in ('/', '/gastos/', '/salarios/')]
 falhas, ok = [], 0
 
 
@@ -31,7 +33,7 @@ def conferir(cond, msg):
 # ---------------------------------------------------------------- servidor estático com gzip (como o GitHub Pages)
 class Servidor(http.server.SimpleHTTPRequestHandler):
     def translate_path(self, path):
-        path = path.split('?', 1)[0]
+        path = urllib.parse.unquote(path.split('?', 1)[0])  # chunks das rotas por ano: /_next/…/%5Bano%5D/…
         if path.startswith(BASE):
             path = path[len(BASE):] or '/'
         return os.path.join(os.path.abspath(OUT), path.lstrip('/'))
@@ -202,6 +204,31 @@ with sync_playwright() as p:
     expect(dialogo).to_have_count(0, timeout=3000)
     pg.goto(URL + '/salarios/?s=10002', wait_until='networkidle')
     expect(dialogo.get_by_text('Vereador eleito')).to_be_visible(timeout=5000)
+
+    # Seletor de ano no cabeçalho: padrão é o ano mais recente; trocar carrega a mesma aba no outro ano
+    anos = json.load(open('public/dados/anos.json'))
+    seletor = pg.locator('header select')
+    pg.goto(URL + '/gastos/?c=obras', wait_until='networkidle')
+    cab = pg.locator('header').inner_text()
+    conferir('Atualizado em' in cab, 'cabeçalho sem a data da última atualização')
+    conferir('Dados até' in cab or 'Ano completo' in cab, 'cabeçalho sem até quando vão os dados')
+    if len(anos['anos']) > 1:
+        conferir(seletor.input_value() == str(anos['padrao']), f'ano padrão {seletor.input_value()} (esperado {anos["padrao"]})')
+        outro = next(a['ano'] for a in anos['anos'] if a['ano'] != anos['padrao'])
+        seletor.select_option(str(outro))
+        pg.wait_for_url(f'**/{outro}/gastos/?c=obras', timeout=15000)
+        pg.wait_for_load_state('networkidle')
+        conferir(seletor.input_value() == str(outro), f'seletor não mostra {outro} depois de trocar')
+        pg.locator('nav[aria-label="Seções"] a', has_text='Resumo').click()
+        pg.wait_for_url(f'**/{outro}/')
+        expect(pg.locator('#destaque')).to_contain_text(str(outro))
+        pg.goto(URL + f'/{outro}/salarios/', wait_until='networkidle')
+        conferir('Quem recebe quanto' in pg.locator('main').inner_text(), f'/{outro}/salarios/ não abre')
+        seletor.select_option(str(anos['padrao']))
+        pg.wait_for_url(URL + '/salarios/')
+        expect(pg.locator('header')).to_contain_text('Dados até' if not next(a for a in anos['anos'] if a['ano'] == anos['padrao'])['completo'] else 'Ano completo')
+    else:
+        conferir(seletor.count() == 0, 'um ano só: não deveria haver seletor')
 
     # Radar
     pg.goto(URL + '/radar/', wait_until='networkidle')

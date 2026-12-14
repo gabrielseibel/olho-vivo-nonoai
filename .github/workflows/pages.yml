@@ -1,7 +1,17 @@
 name: Publicar no GitHub Pages
 
 on:
-  workflow_dispatch:   # (provisório: liga push e agenda quando a coleta de Nonoai estiver pronta)
+  push:
+    branches: [main]
+    paths-ignore: [ingest/cache/**, scripts/coletar_sinsoft.py, .github/workflows/coleta.yml]
+  schedule:
+    # De hora em hora, até a coleta do dia dar certo (o portal às vezes sai do ar); depois, só no dia seguinte.
+    - cron: '47 * * * *'
+  workflow_dispatch:
+    inputs:
+      anos_anteriores:
+        description: 'Recoletar os anos anteriores agora? (sim/não)'
+        default: 'não'
 
 permissions:
   contents: write
@@ -15,65 +25,109 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 150
+    outputs:
+      tem: ${{ steps.tem.outputs.sim }}
     steps:
       - uses: actions/checkout@v4
+
+      - name: Já coletado hoje?
+        id: hoje
+        run: |
+          ATUAL=$(TZ=America/Sao_Paulo date +%Y); HOJE=$(TZ=America/Sao_Paulo date +%F)
+          META=ingest/cache/sinsoft/$ATUAL/meta.json
+          if [ "${{ github.event_name }}" = schedule ] && [ -f ingest/cache/sinsoft/$ATUAL/movimento.json ] && grep -q "\"coletadoEm\":\"$HOJE" $META 2>/dev/null; then
+            echo "pular=1" >> $GITHUB_OUTPUT; echo "Coleta de hoje já feita."
+          fi
+
       - uses: actions/setup-node@v4
+        if: steps.hoje.outputs.pular != '1'
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+        if: steps.hoje.outputs.pular != '1'
 
-      # Busca os dados oficiais todo dia, ao rodar manualmente, ou num push com "[sincronizar]" na mensagem.
-      # Para desligar: variável do repositório SINCRONIZAR = false. Se falhar, o site sai com o último snapshot bom.
-      # Folha de pagamento (Relação de Servidores/Remunerações do portal). Só recoleta quando sai folha nova
-      # ou a última coleta tem mais de 6 dias. Se falhar, fica a coleta anterior.
-      - name: Buscar servidores e salários
-        if: vars.SINCRONIZAR != 'false' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[sincronizar]'))
+      # Coleta do Portal da Transparência (Sinsoft): todo dia, ao rodar à mão, ou num push com "[sincronizar]".
+      # Se o portal falhar, o site sai com a última coleta boa (que fica no repositório).
+      - name: Coletar o ano corrente
+        id: coleta
+        if: steps.hoje.outputs.pular != '1' && vars.SINCRONIZAR != 'false' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[sincronizar]'))
         continue-on-error: true
-        timeout-minutes: 15
+        timeout-minutes: 40
         run: |
           pip install -q beautifulsoup4
-          python3 -u scripts/servidores.py
+          python3 -u scripts/coletar_sinsoft.py --ano $(TZ=America/Sao_Paulo date +%Y)
 
-      - name: Buscar dados oficiais
-        id: sync
-        if: vars.SINCRONIZAR != 'false' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[sincronizar]'))
+      # Anos anteriores (seletor de ano do site): só quando não há coleta ou ela tem mais de 30 dias.
+      # As páginas de despesa do portal não abrem para anos anteriores; aí entra a API de pagamentos.
+      - name: Coletar anos anteriores
+        if: steps.hoje.outputs.pular != '1' && vars.SINCRONIZAR != 'false' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[sincronizar]'))
         continue-on-error: true
-        timeout-minutes: 35
-        run: npm run ingest -- --ano $(TZ=America/Sao_Paulo date +%Y)
-        env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
-          TCE_EMPENHOS_CSV_URL: ${{ vars.TCE_EMPENHOS_CSV_URL }}
+        timeout-minutes: 60
+        run: |
+          ATUAL=$(TZ=America/Sao_Paulo date +%Y)
+          LISTA="${{ vars.ANOS_ANTERIORES }}"; [ -z "$LISTA" ] && LISTA="$((ATUAL-1)) $((ATUAL-2))"
+          for ANO in $LISTA; do
+            META=ingest/cache/sinsoft/$ANO/meta.json
+            IDADE=$(python3 -c "import json,datetime;d=json.load(open('$META'))['coletadoEm'][:10];print((datetime.date.today()-datetime.date.fromisoformat(d)).days)" 2>/dev/null || echo 999)
+            if [ "${{ github.event.inputs.anos_anteriores }}" != "sim" ] && [ "$IDADE" -lt 30 ]; then
+              echo "$ANO: coletado há $IDADE dia(s), fica como está"; continue
+            fi
+            echo "::group::$ANO"
+            python3 -u scripts/coletar_sinsoft.py --ano $ANO || echo "$ANO: coleta com erros (fica o que deu certo)"
+            echo "::endgroup::"
+          done
 
-      - name: Guardar o snapshot no repositório
-        if: steps.sync.outcome == 'success'
+      # O ano corrente só entra com os lançamentos completos do portal; anos anteriores podem vir só da API.
+      - name: Montar os dados do site
+        if: steps.hoje.outputs.pular != '1'
+        run: |
+          ATUAL=$(TZ=America/Sao_Paulo date +%Y)
+          for D in ingest/cache/sinsoft/20*/; do
+            ANO=$(basename $D)
+            if [ -f $D/movimento.json ] || { [ "$ANO" != "$ATUAL" ] && [ -f $D/api.json ]; }; then
+              npm run ingest -- --ano $ANO || echo "$ANO: não montou (fica a versão anterior)"
+            fi
+          done
+
+      - name: Guardar no repositório
+        if: always() && steps.hoje.outputs.pular != '1'
         run: |
           git config user.name "olho-vivo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/dados ingest/cache/
-          git diff --cached --quiet || (git commit -m "dados: $(TZ=America/Sao_Paulo date +%F)" && git push)
+          git diff --cached --quiet || (git commit -m "dados: $(TZ=America/Sao_Paulo date +%F)" && git pull --rebase -q origin main && git push)
 
-      # Testes de unidade (regras de dados, privacidade, fotos, formato dos arquivos). Se falhar, não publica:
-      # o site continua com a versão anterior.
+      - name: Há dados para publicar?
+        id: tem
+        if: steps.hoje.outputs.pular != '1'
+        run: |
+          if [ -f public/dados/anos.json ] && [ -f public/dados/$(TZ=America/Sao_Paulo date +%Y)/resumo.json ]; then echo "sim=1" >> $GITHUB_OUTPUT; else echo "::warning::Ainda não há dados coletados: o site não foi publicado."; fi
+
       - name: Testes
+        if: steps.tem.outputs.sim == '1'
         run: npm test
 
       - id: pages
+        if: steps.tem.outputs.sim == '1'
         uses: actions/configure-pages@v5
 
       - name: Build do site
+        if: steps.tem.outputs.sim == '1'
         run: npm run build
         env:
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
           NEXT_PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
 
       - uses: actions/upload-pages-artifact@v3
+        if: steps.tem.outputs.sim == '1'
         with:
           path: out
 
   deploy:
     needs: build
+    if: needs.build.result == 'success' && needs.build.outputs.tem == '1'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

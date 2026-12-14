@@ -20,8 +20,14 @@ const rotulo = (l: Licitacao) => `${modalidadeCidada(l.modalidade) ?? l.modalida
 
 export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; hoje: string; idsFornecedor?: Map<string, number> }): F.Dataset {
   const ano = b.ano;
-  const emps = b.empenhos.filter((e) => e.ano === ano && e.dataEmpenho).sort((a, c) =>
-    c.dataEmpenho!.localeCompare(a.dataEmpenho!) || c.numero - a.numero);
+  // datas estimadas perto da virada podem cair fora do ano: ficam no primeiro/último dia
+  const iniAno = `${ano}-01-01`;
+  const fimAno = `${ano}-12-31`;
+  const emps = b.empenhos.filter((e) => e.ano === ano && e.dataEmpenho)
+    .map((e) => (e.dataEmpenho! > fimAno ? { ...e, dataEmpenho: fimAno } : e.dataEmpenho! < iniAno ? { ...e, dataEmpenho: iniAno } : e))
+    .sort((a, c) => c.dataEmpenho!.localeCompare(a.dataEmpenho!) || c.numero - a.numero);
+  // ano já encerrado: compara o ano inteiro com o ano anterior inteiro
+  const anoFechado = ano < Number(opts.hoje.slice(0, 4));
   const licPorKey = new Map(b.licitacoes.map((l) => [l.key, l]));
   const fornPorDoc = new Map(b.fornecedores.map((f) => [f.cpfCnpj, f]));
 
@@ -132,8 +138,8 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
   // ---- resumo ----
   const total = gastos.reduce((s, g) => s + g.reservado, 0);
   const ultimoGasto = gastos[0]?.data ?? opts.hoje;
-  const mesAtual = mesDe(ultimoGasto);
-  const diaAtual = Number(ultimoGasto.slice(8, 10));
+  const mesAtual = anoFechado ? 12 : mesDe(ultimoGasto);
+  const diaAtual = anoFechado ? 31 : Number(ultimoGasto.slice(8, 10));
   const porMesAtual = Array.from({ length: 12 }, (_, i) => gastos.filter((g) => mesDe(g.data) === i + 1).reduce((s, g) => s + g.reservado, 0));
   const anterior = b.historicoAnterior;
   const antMes = (m: number) => anterior.find((h) => h.mes === m)?.valor ?? 0;
@@ -370,7 +376,7 @@ export function paraArquivos(ds: F.Dataset) {
   };
 }
 
-export function gravarArquivos(ds: F.Dataset, dir = 'public/dados') {
+export function gravarArquivos(ds: F.Dataset, dir = `public/dados/${ds.resumo.ano}`) {
   mkdirSync(dir, { recursive: true });
   const tamanhos: string[] = [];
   for (const [nome, conteudo] of Object.entries(paraArquivos(ds))) {

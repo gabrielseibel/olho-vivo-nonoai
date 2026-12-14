@@ -3,7 +3,7 @@
 // As telas só conhecem este contrato, então rodam nos dois ambientes sem mudança.
 
 import { createContext, useContext, type ReactNode } from 'react';
-import type { Categoria } from '@/lib/types';
+import type { Categoria, InfoAno } from '@/lib/types';
 
 export type Aba = 'resumo' | 'gastos' | 'empresas' | 'salarios' | 'radar';
 export type Filtro = 'sem-licitacao' | 'acima-50mil' | '7-dias';
@@ -31,6 +31,10 @@ export interface Nav {
   ir: (aba: Aba, params?: Params) => void;
   /** endereço público de um gasto, para compartilhar */
   linkDoGasto: (id: string) => string | null;
+  /** ano aberto, anos com dados e troca de ano (carrega a página daquele ano) */
+  ano?: number;
+  anos?: InfoAno[];
+  irAno?: (ano: number, aba: Aba, params?: Params) => void;
 }
 
 const Ctx = createContext<Nav | null>(null);

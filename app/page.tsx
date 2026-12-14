@@ -1,6 +1,5 @@
-import { AppNext } from './AppNext';
-import { resumoInicial } from './dados-iniciais';
+import { Pagina } from './Pagina';
 
 export default function Page() {
-  return <AppNext aba="resumo" inicial={resumoInicial('resumo')} />;
+  return <Pagina aba="resumo" />;
 }

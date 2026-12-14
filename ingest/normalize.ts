@@ -77,7 +77,7 @@ export function limparDescricao(original: string): string {
 }
 
 const MINUSCULAS = new Set(['de', 'da', 'do', 'das', 'dos', 'e', 'em', 'para', 'a', 'o', 'p/']);
-const MANTER = new Set(['ME', 'EPP', 'EIRELI', 'S/A', 'SA', 'S.A.', 'II', 'III', 'IV', 'RS', 'SC', 'BR']);
+const MANTER = new Set(['ME', 'MEI', 'EPP', 'EIRELI', 'S/A', 'SA', 'S.A.', 'II', 'III', 'IV', 'RS', 'SC', 'BR']);
 
 // A Receita Federal guarda razões sociais sem acento; devolve os acentos das palavras comuns.
 const ACENTOS: Record<string, string> = Object.fromEntries(
@@ -105,7 +105,8 @@ export function nomeEmpresa(nome: string | null | undefined): string {
       if (i > 0 && MINUSCULAS.has(low)) return low;
       return low.replace(/(^|[-/(&])(\p{L})/gu, (_m, p, c) => p + c.toLocaleUpperCase('pt-BR'));
     })
-    .join(' ');
+    .join(' ')
+    .replace(/-(me|mei|epp)$/i, (m) => m.toUpperCase());
 }
 
 export function parseNumero(v: unknown): number {

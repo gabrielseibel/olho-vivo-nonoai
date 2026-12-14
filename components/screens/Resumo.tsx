@@ -12,6 +12,7 @@ function Destaque() {
   const { resumo: r, qualidade: q, fornecedores, totalFornecedores } = useDados();
   const aprox = q.datas === 'aproximadas';
   const sobe = r.anterior.variacaoPct >= 0;
+  const completo = r.ano < Number(r.atualizadoEm.slice(0, 4));
   const [inteiro, resto] = (r.total >= 1e6 ? (r.total / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) : int(r.total)).split(',');
   return (
     <section aria-labelledby="destaque" className="relative overflow-hidden rounded-[24px] bg-marca p-5 text-white">
@@ -29,7 +30,7 @@ function Destaque() {
       {!aprox && r.anterior.mesmoPeriodo > 0 && (
         <p className="mt-4 inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13.5px] font-semibold" style={{ background: 'rgba(255,255,255,.13)' }}>
           {sobe ? <TrendingUp size={16} aria-hidden /> : <TrendingDown size={16} aria-hidden />}
-          {sobe ? '+' : ''}{pct(r.anterior.variacaoPct)} que no mesmo período de {r.anterior.ano}
+          {sobe ? '+' : ''}{pct(r.anterior.variacaoPct)} {completo ? 'que em' : 'que no mesmo período de'} {r.anterior.ano}
         </p>
       )}
       {aprox && r.anterior.total > 0 && (
@@ -55,7 +56,7 @@ function Destaque() {
         </div>
       </div>
       <p className="mt-3 text-[12.5px] text-white/60">
-        {aprox ? `Dados de ${dataLonga(r.atualizadoEm)}.` : `Até ${diaMes(r.ultimoGasto)}.`} {int(r.populacao)} habitantes (IBGE, Censo 2022).
+        {completo ? `Ano de ${r.ano} completo.` : aprox ? `Dados de ${dataLonga(r.atualizadoEm)}.` : `Até ${diaMes(r.ultimoGasto)}.`} {int(r.populacao)} habitantes (IBGE, Censo 2022).
       </p>
     </section>
   );
@@ -71,7 +72,7 @@ function MesAMes() {
     <Cartao className="p-4">
       <div className="flex items-start justify-between gap-3">
         <div>
-          <p className="text-[14px] font-semibold text-suave">{aprox ? `Em ${nomeMes(r.mes.mes)}, estimado` : `Em ${nomeMes(r.mes.mes)}, até o dia ${Number(r.ultimoGasto.slice(8, 10))}`}</p>
+          <p className="text-[14px] font-semibold text-suave">{aprox ? `Em ${nomeMes(r.mes.mes)}, estimado` : r.ano < Number(r.atualizadoEm.slice(0, 4)) ? `Em ${nomeMes(r.mes.mes)} de ${r.ano}` : `Em ${nomeMes(r.mes.mes)}, até o dia ${Number(r.ultimoGasto.slice(8, 10))}`}</p>
           <p className="num mt-0.5 text-[26px] font-extrabold tracking-[-0.02em]">{brl(r.mes.total)}</p>
         </div>
         {!aprox && r.mes.anteriorMesmoMes > 0 && (

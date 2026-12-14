@@ -1,10 +1,10 @@
 'use client';
 import { useState, type ReactNode } from 'react';
-import { BookOpen, Building2, IdCard, Radar, ReceiptText, WalletCards } from 'lucide-react';
+import { BookOpen, Building2, ChevronDown, IdCard, Radar, ReceiptText, WalletCards } from 'lucide-react';
 import type { Dataset } from '@/lib/types';
-import { dataLonga } from './format';
+import { dataCurta } from './format';
 import { GLOSSARIO } from './labels';
-import { useNav, type Aba } from './nav';
+import { useNav, type Aba, type Params } from './nav';
 import { Sheet } from './Sheet';
 import { cx } from './ui';
 import { MarcaDagua } from './MarcaDagua';
@@ -29,13 +29,58 @@ function Marca() {
   );
 }
 
-export function Shell({ aba, ds, children }: { aba: Aba; ds: Pick<Dataset, 'origem' | 'municipio' | 'resumo'>; children: ReactNode }) {
+/** "14/12/2026 às 06:20" (com a hora quando a coleta registrou) ou "14/12/2026" */
+export function quandoAtualizou(ds: Pick<Dataset, 'geradoEm' | 'resumo'>) {
+  const g = ds.geradoEm ?? '';
+  return /T\d{2}:\d{2}/.test(g) ? `${dataCurta(g.slice(0, 10))} às ${g.slice(11, 16)}` : dataCurta(ds.resumo.atualizadoEm);
+}
+
+/**
+ * Seletor de ano + data dos dados, logo abaixo do nome do site. Trocar o ano abre a mesma aba
+ * com os dados daquele ano (cada ano tem as suas páginas: /2025/gastos/…).
+ */
+function FaixaDoAno({ aba, params, ds }: { aba: Aba; params?: Params; ds: Pick<Dataset, 'geradoEm' | 'resumo' | 'dadosAte'> }) {
+  const { ano: anoNav, anos, irAno } = useNav();
+  const ano = anoNav ?? ds.resumo.ano;
+  const [carregando, setCarregando] = useState<number | null>(null);
+  const lista = anos?.length ? anos.map((a) => a.ano) : [ano];
+  const completo = anos?.find((a) => a.ano === ano)?.completo ?? ano < Number(ds.resumo.atualizadoEm.slice(0, 4));
+  return (
+    <div className="flex items-center gap-3 px-4 pb-2.5">
+      {lista.length > 1 && irAno ? (
+        <label className="relative inline-flex shrink-0">
+          <span className="sr-only">Ano dos dados</span>
+          <select
+            value={carregando ?? ano}
+            onChange={(e) => { const novo = Number(e.target.value); if (novo === ano) return; setCarregando(novo); irAno(novo, aba, params); }}
+            className="num h-10 appearance-none rounded-full border border-marca/30 bg-marca-claro pl-3.5 pr-8 text-[16px] font-extrabold text-marca outline-none focus-visible:ring-2 focus-visible:ring-marca"
+          >
+            {lista.map((a) => <option key={a} value={a}>{a}</option>)}
+          </select>
+          <ChevronDown size={16} strokeWidth={2.6} aria-hidden className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-marca" />
+        </label>
+      ) : (
+        <span className="num inline-flex h-10 shrink-0 items-center rounded-full border border-linha bg-white px-3.5 text-[16px] font-extrabold">{ano}</span>
+      )}
+      <p className="min-w-0 text-[12.5px] leading-snug text-suave" aria-live="polite">
+        {carregando ? <>Carregando os dados de <b className="text-tinta">{carregando}</b>…</> : (
+          <>
+            <span className="block">{completo ? <>Ano completo, de janeiro a dezembro</> : <>Dados até <b className="num font-semibold text-tinta">{dataCurta(ds.dadosAte ?? ds.resumo.ultimoGasto)}</b></>}</span>
+            <span className="block">Atualizado em <b className="num whitespace-nowrap font-semibold text-tinta">{quandoAtualizou(ds)}</b></span>
+          </>
+        )}
+      </p>
+    </div>
+  );
+}
+
+export function Shell({ aba, ds, params, children }: { aba: Aba; ds: Pick<Dataset, 'origem' | 'municipio' | 'resumo' | 'geradoEm' | 'dadosAte'>; params?: Params; children: ReactNode }) {
   const { Link } = useNav();
   const [glossario, setGlossario] = useState(false);
   return (
     <div className="mx-auto min-h-dvh max-w-[520px] bg-fundo">
       <header className="sticky top-0 z-30 border-b border-linha/80 bg-fundo/95 backdrop-blur supports-[backdrop-filter]:bg-fundo/85" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
-        <div className="flex items-center gap-3 px-4 py-3">
+        <div className="flex items-center gap-3 px-4 pb-2 pt-3">
           <Marca />
           <div className="min-w-0 flex-1">
             <p className="text-[17px] font-extrabold leading-tight tracking-[-0.02em]">Olho Vivo {ds.municipio.nome}</p>
@@ -45,6 +90,7 @@ export function Shell({ aba, ds, children }: { aba: Aba; ds: Pick<Dataset, 'orig
             <BookOpen size={16} aria-hidden /> <span className="sr-only min-[360px]:not-sr-only">Termos</span>
           </button>
         </div>
+        <FaixaDoAno aba={aba} params={params} ds={ds} />
         {ds.origem === 'exemplo' && (
           <p className="bg-atencao-fundo px-4 py-1.5 text-[12.5px] font-medium leading-snug text-[#7A3E06]">
             Dados de exemplo: empresas, CNPJs e valores fictícios. Os números oficiais entram ao ligar a API da prefeitura.
@@ -87,7 +133,7 @@ export function Shell({ aba, ds, children }: { aba: Aba; ds: Pick<Dataset, 'orig
             </div>
           ))}
         </dl>
-        <p className="mt-5 text-[13px] text-suave">Dados atualizados em {dataLonga(ds.resumo.atualizadoEm)}.</p>
+        <p className="mt-5 text-[13px] text-suave">Dados de {ds.resumo.ano} atualizados em {quandoAtualizou(ds)}.</p>
       </Sheet>
     </div>
   );
