@@ -18,12 +18,13 @@ import argparse, datetime as dt, json, re, sys, time, unicodedata
 from pathlib import Path
 
 URL = 'https://sistema.sinsoft.com.br/portal.camara.nonoai-rs/WebPessoal.aspx'
+VERSAO = 2  # sobe quando a leitura do detalhe muda: os meses lidos com versão menor são relidos
 GRADE = 'table[id$="ASPxGridView1_DXMainTable"]'
 LINHAS = f'{GRADE} tr[id*="DXDataRow"]'
 
 PARTES = [  # a primeira que casar vale; nomes que revelam a vida pessoal (maternidade, doença…) caem em "outros"
     ('outros', r'MATERNIDADE|DOENCA|FAMILIA|NATALIDADE|FUNERAL|ANIVERSARIO|PENSAO'),
-    ('gratificacoes', r'FUNCAO GRATIF|\bF\.?G\.?\b|\bFG ?\d|GRATIFICA'),
+    ('gratificacoes', r'FUNCAO GRATIF|\bF\.?G\.?\b|\bFG ?\d|GRATIFICA|\bGRAT\b'),
     ('salario', r'^(VENCIMENTO|SUBSIDIO|SALARIO|PROVENTO|REMUNERACAO|CARGO EM COMISS|C\.?C\.? ?\d|CC\b)'),
     ('adicionais', r'ANUENIO|TRIENIO|QUINQUENIO|INSALUBRIDADE|PERICULOSIDADE|ADICIONAL|ASSIDUIDADE|QUEBRA DE CAIXA|AVANCO'),
     ('extras', r'HORA[S]? EXTRA|CONVOCA|PLANTAO|SOBREAVISO|SESSAO EXTRA'),
@@ -176,7 +177,8 @@ OUTRAS = set()  # nomes de rubricas que caíram em "outros" (só os nomes, para 
 
 def nome_rubrica(desc):
     """'FUNÇAO GRATIFICADA' → 'Função gratificada'; 'GRATIFICAÇÃO MEMBRO CONSELHO FUNPREV' → 'Gratificação membro conselho FUNPREV'."""
-    ps = re.sub(r'\s+', ' ', desc).strip().lower().replace('funçao', 'função').replace('funcao', 'função').split(' ')
+    s0 = re.sub(r'^grat\.\s*', 'gratificação ', re.sub(r'\s+', ' ', desc).strip().lower())
+    ps = s0.replace('funçao', 'função').replace('funcao', 'função').split(' ')
     ps = [w.upper() if re.sub(r'\d', '', w.upper()) in SIGLAS else w for w in ps]
     s = ' '.join(ps)
     return s[:1].upper() + s[1:]
@@ -242,7 +244,7 @@ def para_bruto(pessoas, ano, mes):
                     'rescisao': '', 'bruto': bruto, 'descontos': legais, 'partes': partes, 'fg': fg})
     for g in fora.values():
         g['total'] = round(g['total'], 2)
-    return {'referencia': f'{ano}-{mes:02d}', 'pessoas': out, 'fora': fora, 'detalhe': all(x.get('rubricas') for x in pessoas)}
+    return {'referencia': f'{ano}-{mes:02d}', 'pessoas': out, 'fora': fora, 'detalhe': all(x.get('rubricas') for x in pessoas), 'versao': VERSAO}
 
 
 # ----------------------------------------------------------------------------- execução
@@ -271,7 +273,8 @@ def main():
             arq = Path(a.dir) / str(ano) / 'folha' / f'{mes:02d}.json'
             atual = json.loads(arq.read_text(encoding='utf-8')) if arq.exists() else {}
             recente = ano == hoje.year and mes >= hoje.month - 2
-            if (atual.get('camara') or {}).get('detalhe') and not recente:
+            cam = atual.get('camara') or {}
+            if cam.get('detalhe') and cam.get('versao', 1) >= VERSAO and not recente:
                 continue
             if (time.time() - t0) / 60 > a.limite_min:
                 print(f'  … limite de {a.limite_min:.0f} min: {alvo} e os anteriores ficam para a próxima vez')
@@ -296,8 +299,11 @@ def main():
         nav.close()
     # pendências (meses ainda sem o detalhe): o workflow roda de novo enquanto este arquivo existir
     pend = Path(a.dir) / 'folha-pendente.txt'
-    faltam = [x for x in fila if not ((json.loads((Path(a.dir) / x[3:] / 'folha' / f'{x[:2]}.json').read_text(encoding='utf-8')).get('camara') or {}).get('detalhe')
-                                  if (Path(a.dir) / x[3:] / 'folha' / f'{x[:2]}.json').exists() else False)]
+    def lido(x):
+        arq = Path(a.dir) / x[3:] / 'folha' / f'{x[:2]}.json'
+        cam = (json.loads(arq.read_text(encoding='utf-8')).get('camara') or {}) if arq.exists() else {}
+        return bool(cam.get('detalhe')) and cam.get('versao', 1) >= VERSAO
+    faltam = [x for x in fila if not lido(x)]
     if faltam:
         pend.write_text('Câmara, meses sem o detalhe: ' + ' '.join(faltam) + '\n', encoding='utf-8')
         print(f'faltam {len(faltam)} mês(es) da Câmara: {" ".join(faltam)}')
