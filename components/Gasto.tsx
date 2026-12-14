@@ -1,5 +1,5 @@
 'use client';
-import { Check, ExternalLink, FileJson, Share2, Store } from 'lucide-react';
+import { Check, ExternalLink, FileDown, FileJson, Share2, Store } from 'lucide-react';
 import type { Alerta, Compra, DadosCompras, Dataset, FotoCredito, Gasto, ItemCompra } from '@/lib/types';
 import { useState } from 'react';
 import { conciliar, quantidade } from '@/lib/itens';
@@ -219,7 +219,40 @@ export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alert
   );
 }
 
-export function AcoesGasto({ g, ds }: { g: Gasto; ds: Pick<Dataset, 'links' | 'municipio' | 'qualidade'> }) {
+let comprasDaPagina: { base: string; dados: Promise<DadosCompras | null> } | null = null;
+
+/** Baixa uma cópia do gasto em PDF (montada no celular; a biblioteca só carrega no toque). */
+function BotaoPdf({ g, ds }: { g: Gasto; ds: Pick<Dataset, 'links' | 'municipio' | 'qualidade' | 'alertas' | 'base' | 'resumo'> }) {
+  const { linkDoGasto } = useNav();
+  const [estado, setEstado] = useState<'pronto' | 'gerando' | 'erro'>('pronto');
+  const gerar = async () => {
+    setEstado('gerando');
+    try {
+      let compra: Compra | null = null;
+      if (g.compraId) {
+        const base = ds.base ?? '';
+        if (comprasDaPagina?.base !== base) {
+          comprasDaPagina = { base, dados: fetch(`${base}compras.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null) };
+        }
+        compra = (await comprasDaPagina.dados)?.compras?.[g.compraId] ?? null;
+      }
+      const { baixarPdfDoGasto } = await import('./pdfGasto');
+      await baixarPdfDoGasto({ g, ds, alertas: ds.alertas ?? [], compra, link: linkDoGasto(g.id) });
+      setEstado('pronto');
+    } catch {
+      setEstado('erro');
+    }
+  };
+  return (
+    <button type="button" onClick={gerar} disabled={estado === 'gerando'} aria-live="polite"
+      className="flex h-12 w-full items-center justify-center gap-1.5 rounded-xl border border-linha bg-white text-[14.5px] font-bold text-marca active:bg-slate-50 disabled:opacity-60">
+      <FileDown size={18} aria-hidden />
+      {estado === 'gerando' ? 'Gerando o PDF…' : estado === 'erro' ? 'Não deu certo. Tocar para tentar de novo' : 'Baixar cópia em PDF'}
+    </button>
+  );
+}
+
+export function AcoesGasto({ g, ds }: { g: Gasto; ds: Pick<Dataset, 'links' | 'municipio' | 'qualidade' | 'alertas' | 'base' | 'resumo'> }) {
   const { linkDoGasto } = useNav();
   const texto = textoWhatsApp(g, linkDoGasto(g.id), ds.municipio.nome, ds.qualidade?.datas === 'aproximadas');
   return (
@@ -234,6 +267,7 @@ export function AcoesGasto({ g, ds }: { g: Gasto; ds: Pick<Dataset, 'links' | 'm
           <ExternalLink size={17} aria-hidden /> Documento oficial
         </a>
       </div>
+      <BotaoPdf g={g} ds={ds} />
       {ds.links.apiEmpenho && (
         <a href={`${ds.links.apiEmpenho}?ano=${g.ano}&numero=${g.numero}`} target="_blank" rel="noopener noreferrer"
           className="flex items-center justify-center gap-1.5 py-1 text-[13px] font-semibold text-suave">

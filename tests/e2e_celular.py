@@ -76,7 +76,7 @@ with sync_playwright() as p:
     nav = p.chromium.launch(executable_path=CHROME if os.path.exists(CHROME) else None, args=['--no-sandbox'])
 
     def nova(largura, js=True):
-        ctx = nav.new_context(viewport={'width': largura, 'height': 760}, device_scale_factor=2, is_mobile=True, has_touch=True, java_script_enabled=js, locale='pt-BR')
+        ctx = nav.new_context(viewport={'width': largura, 'height': 760}, device_scale_factor=2, is_mobile=True, has_touch=True, java_script_enabled=js, locale='pt-BR', accept_downloads=True)
         pg = ctx.new_page()
         pg.erros = []
         pg.on('pageerror', lambda e: pg.erros.append(f'pageerror: {e}'))
@@ -180,6 +180,18 @@ with sync_playwright() as p:
             conferir(dialogo.get_by_text('Fotos ilustrativas do tipo de produto').is_visible(), 'sem aviso/crédito das fotos')
     else:
         print('  (sem itens de compras nos dados: pulando o teste da foto ilustrativa)')
+
+    # Cópia do gasto em PDF (montada no celular)
+    pg.goto(URL + '/gastos/', wait_until='networkidle')
+    pg.locator('main li.linha-lista button').first.click()
+    expect(dialogo).to_be_visible()
+    with pg.expect_download(timeout=20000) as baixa:
+        dialogo.get_by_role('button', name='Baixar cópia em PDF').click()
+    arq = baixa.value.path()
+    conferir(baixa.value.suggested_filename.startswith('empenho-') and baixa.value.suggested_filename.endswith('.pdf'), f'nome do PDF: {baixa.value.suggested_filename}')
+    conferir(open(arq, 'rb').read(5) == b'%PDF-' and os.path.getsize(arq) > 2000, 'o PDF do gasto não é um PDF válido')
+    pg.go_back()
+    expect(dialogo).to_have_count(0, timeout=3000)
 
     # Empresas: detalhe, gasto dentro, botão Voltar interno
     pg.goto(URL + '/empresas/', wait_until='networkidle')
