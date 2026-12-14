@@ -11,8 +11,11 @@ on:
       modo:
         description: 'teste ou completo'
         default: completo
+      anos:
+        description: 'anos a coletar (vazio = o atual), ex.: 2026 2025 2024'
+        default: ''
       so:
-        description: 'fontes (vazio = todas): api,contratos,diarias,pessoal,licitacoes,credores'
+        description: 'fontes (vazio = todas): fornecedores,deptos,movimento,licitacoes,contratos,diarias,pessoal'
         default: ''
 
 permissions:
@@ -35,11 +38,16 @@ jobs:
           pip install -q beautifulsoup4
           sudo apt-get install -y -qq poppler-utils >/dev/null
           MODO="${{ github.event.inputs.modo || 'teste' }}"
-          ARGS="--ano $(TZ=America/Sao_Paulo date +%Y) --minutos 170"
-          [ "$MODO" = teste ] && ARGS="$ARGS --teste"
-          [ -n "${{ github.event.inputs.so }}" ] && ARGS="$ARGS --so ${{ github.event.inputs.so }}"
-          python3 -u scripts/coletar_sinsoft.py $ARGS 2>&1 | tee coleta.log
-          for f in ingest/cache/sinsoft/*/pessoal/*.pdf; do [ -f "$f" ] && echo "== $f" && pdftotext -layout "$f" - | head -80; done || true
+          ATUAL=$(TZ=America/Sao_Paulo date +%Y)
+          SO="${{ github.event.inputs.so }}"
+          if [ "$MODO" = teste ]; then
+            python3 -u scripts/coletar_sinsoft.py --ano $ATUAL --teste ${SO:+--so $SO} 2>&1 | tee coleta.log
+            python3 -u scripts/coletar_sinsoft.py --ano $((ATUAL-1)) --teste --so fornecedores,deptos,diarias 2>&1 | tee -a coleta.log
+          else
+            ANOS="${{ github.event.inputs.anos }}"; [ -z "$ANOS" ] && ANOS=$ATUAL
+            for ANO in $ANOS; do python3 -u scripts/coletar_sinsoft.py --ano $ANO ${SO:+--so $SO} 2>&1 | tee -a coleta.log; done
+          fi
+
       - name: Guardar
         if: always()
         run: |

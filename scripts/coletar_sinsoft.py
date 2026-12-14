@@ -1,32 +1,38 @@
 #!/usr/bin/env python3
-"""Coleta os dados públicos de Nonoai/RS no Portal da Transparência (Sinsoft) e na API de dados abertos.
+"""Coleta os dados públicos de Nonoai/RS no Portal da Transparência (Sinsoft).
 
 Uso:
-  python3 scripts/coletar_sinsoft.py --ano 2026                 # coleta tudo (incremental)
-  python3 scripts/coletar_sinsoft.py --ano 2026 --teste         # só algumas linhas de cada fonte, com diagnóstico
-  python3 scripts/coletar_sinsoft.py --ano 2026 --max-credores 50
+  python3 scripts/coletar_sinsoft.py --ano 2026            # coleta o ano (troca o ano no cabeçalho do portal)
+  python3 scripts/coletar_sinsoft.py --ano 2026 --teste    # poucas linhas de cada fonte, com diagnóstico
+  python3 scripts/coletar_sinsoft.py --ano 2025 --so movimento,licitacoes
 
 Grava em ingest/cache/sinsoft/<ano>/:
-  fornecedores.json   lista de credores do ano (código, nome, empenhado, liquidado, pago)
-  credores/<código>.json   lançamentos de cada credor (empenho, liquidação, pagamento) e secretarias
-  licitacoes.json     licitações/dispensas do ano, com itens homologados, vencedores e empenhos ligados
-  contratos.json      contratos e aditivos (com CNPJ)
-  diarias.json        diárias (sem o nome do servidor; nomes de pacientes omitidos)
-  api-<ano>.json      pagamentos efetuados (API de dados abertos), ano e anterior
+  meta.json          até quando vão os dados ("Base de dados atualizada até …") e quando foi a coleta
+  fornecedores.json  credores do ano (código, nome, empenhado, liquidado, pago)
+  deptos.json        secretarias/departamentos (código → nome)
+  movimento.json     cada empenho, liquidação e pagamento do ano, com função, secretaria, rubrica e
+                     projeto/atividade ("Despesa por função" → ficha de cada função, exportada em CSV)
+  licitacoes.json    licitações e dispensas do ano, com itens homologados, vencedores e empenhos ligados
+  diarias.json       diárias (sem o nome do servidor; nomes de pacientes omitidos)
+  pessoal/*.pdf      folha publicada (Informações dos Servidores) do mês de referência
+e em ingest/cache/sinsoft/contratos.json os contratos e aditivos (todos os anos, com CNPJ).
 
-O portal é ASP.NET (DevExpress). As grades são lidas por postback com a "linha focada" (DXFocusedRowInput)
-e as listas completas pelo botão de exportar TXT/CSV. Um credor só é baixado de novo quando os totais mudam.
+O portal é ASP.NET com grades DevExpress sem callbacks: os detalhes vêm por postback com a "linha focada"
+(DXFocusedRowInput) e as listas completas pelos botões de exportar TXT/CSV. Grades com várias páginas são
+paginadas por postback (__EVENTTARGET = grade).
 
 Privacidade: CPF de pessoa física nunca é gravado completo (fica ***.123.456-**); nomes de pacientes em
 motivos de diária e objetos são trocados por "(nome omitido)"; o nome do servidor da diária não é gravado.
 """
-import argparse, csv, http.cookiejar, io, json, os, re, ssl, sys, time, urllib.parse, urllib.request
+import argparse, csv, datetime as dt, http.cookiejar, io, json, re, ssl, subprocess, sys, time, unicodedata, urllib.parse, urllib.request
+from pathlib import Path
 from bs4 import BeautifulSoup
 
 BASE = 'https://sistema.sinsoft.com.br/portal.nonoai-rs/'
-API = 'https://solucoes.sinsoft.com.br/api/pagamentos-efetuados/porAno/{ano}?banco=NONOAI&numero=1'
 UA = 'Mozilla/5.0 (X11; Linux x86_64) OlhoVivoNonoai/1.0 (+https://github.com/gabrielseibel/olho-vivo-nonoai)'
 PRE = 'ctl00$MainContent$ASPxPageControl1$'
+ANO_SEL = 'ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_Ano'
+MES_SEL = 'ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_mes'
 
 # ----------------------------------------------------------------------------- utilidades
 CPF = re.compile(r'(?<!\d)(\d{3})\.?(\d{3})\.?(\d{3})-?(\d{2})(?!\d)')
@@ -37,8 +43,7 @@ def mascarar_cpf(t):
     """Mascara CPFs (11 dígitos) e deixa CNPJs (14) como estão."""
     if not t:
         return t
-    partes = []
-    pos = 0
+    partes, pos = [], 0
     for m in CNPJ.finditer(t):
         partes.append(CPF.sub(lambda c: f'***.{c.group(2)}.{c.group(3)}-**', t[pos:m.start()]))
         partes.append(m.group(0))
@@ -69,8 +74,12 @@ def ocultar_pacientes(t):
     return PACIENTES.sub(lambda m: f'{m.group(1)}{m.group(2)}(nome omitido)', t)
 
 
+def limpo(t):
+    return ocultar_pacientes(mascarar_cpf(espacos(t)))
+
+
 def num(v):
-    """'1.234,56' | '1234,56' | '1234.56' | 'None' -> float"""
+    """'1.234,56' | '1234,56' | 'R$1.234,56' | '1234.56' | 'None' -> float"""
     if v is None:
         return 0.0
     if isinstance(v, (int, float)):
@@ -101,17 +110,22 @@ def espacos(t):
     return re.sub(r'\s+', ' ', (t or '').replace('\xa0', ' ')).strip()
 
 
+def sem_acento(t):
+    return ''.join(c for c in unicodedata.normalize('NFD', t or '') if unicodedata.category(c) != 'Mn')
+
+
 # ----------------------------------------------------------------------------- sessão HTTP
 class Portal:
-    def __init__(self, intervalo=0.4, log=print):
+    def __init__(self, intervalo=0.3, log=print):
         self.jar = http.cookiejar.CookieJar()
         self.op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(self.jar),
                                               urllib.request.HTTPSHandler(context=ssl.create_default_context()))
         self.intervalo = intervalo
         self.log = log
         self.n = 0
+        self.fmt_pagina = None
 
-    def req(self, pag, dados=None, tentativas=3, timeout=120):
+    def req(self, pag, dados=None, tentativas=3, timeout=300):
         url = pag if pag.startswith('http') else BASE + pag
         corpo = urllib.parse.urlencode(dados).encode() if dados is not None else None
         h = {'User-Agent': UA, 'Referer': url}
@@ -122,19 +136,21 @@ class Portal:
                 time.sleep(self.intervalo)
                 with self.op.open(urllib.request.Request(url, corpo, h), timeout=timeout) as r:
                     self.n += 1
-                    return r.read(), r.headers.get('Content-Type', ''), r.headers.get('Content-Disposition', '')
+                    cd = r.headers.get('Content-Disposition', '')
+                    try:
+                        cd = cd.encode('latin-1').decode('utf-8')
+                    except UnicodeError:
+                        pass
+                    return r.read(), r.headers.get('Content-Type', ''), cd
             except Exception as e:  # noqa: BLE001
                 if t == tentativas - 1:
                     raise
                 self.log(f'    ↻ {pag[:50]}: {repr(e)[:120]} (nova tentativa)')
-                time.sleep(5 * (t + 1))
+                time.sleep(4 * (t + 1))
 
-    def html(self, pag, dados=None):
-        b, ct, _ = self.req(pag, dados)
+    def html(self, pag, dados=None, **k):
+        b, ct, _ = self.req(pag, dados, **k)
         return b.decode('utf-8', 'replace')
-
-    def iniciar(self):
-        self.req('Inicio.aspx')
 
 
 def campos(html):
@@ -150,6 +166,8 @@ def campos(html):
             d[n] = o.get('value', '') if o else ''
         else:
             d[n] = el.get('value', '')
+    d['__EVENTTARGET'] = ''
+    d['__EVENTARGUMENT'] = ''
     return d
 
 
@@ -167,6 +185,40 @@ def clique(html, botao, focado=None, grade=None, extra=None, imagem=True):
     return d
 
 
+def id_da_grade(uid):
+    return uid.replace('ctl00$', '').replace('$', '_')
+
+
+def estado_grade(html, uid):
+    """(página, páginas, primeira linha visível) da grade, lido do script de criação do cliente DevExpress."""
+    gid = id_da_grade(uid)
+    m = re.search(r"window\['" + re.escape(gid) + r"'\] = dxo;.*?dxo\.pageIndex=(-?\d+);.*?dxo\.pageCount=(\d+);.*?dxo\.visibleStartIndex=(\d+);", html, re.S)
+    return tuple(int(x) for x in m.groups()) if m else (0, 1, 0)
+
+
+PAGINACAO = ['12|PAGERONCLICK3|PN{n}', '12|PAGERONCLICK3|PN{n};', 'PAGERONCLICK|PN{n}', 'GB|20;12|PAGERONCLICK3|PN{n};', 'PN{n}']
+
+
+def ir_para_pagina(p, pag, html, uid, n):
+    """Muda a página da grade por postback (o formato do argumento é descoberto na primeira vez)."""
+    if estado_grade(html, uid)[0] == n:
+        return html
+    for fmt in ([p.fmt_pagina] if p.fmt_pagina else PAGINACAO):
+        d = campos(html)
+        d['__EVENTTARGET'] = uid
+        d['__EVENTARGUMENT'] = fmt.format(n=n)
+        try:
+            h = p.html(pag, d, tentativas=1)
+        except Exception:  # noqa: BLE001
+            continue
+        if estado_grade(h, uid)[0] == n:
+            if not p.fmt_pagina:
+                p.log(f'    paginação por postback: "{fmt}"')
+            p.fmt_pagina = fmt
+            return h
+    raise RuntimeError(f'não consegui ir para a página {n + 1} da grade {uid[-30:]}')
+
+
 def linhas_grade(html, sufixo_id):
     """Linhas de uma ASPxGridView (inclui a linha focada), como listas de textos por coluna."""
     s = BeautifulSoup(html, 'html.parser') if isinstance(html, str) else html
@@ -179,209 +231,260 @@ def linhas_grade(html, sufixo_id):
     return out, (pager.get_text(' ', strip=True) if pager else None)
 
 
-def ler_csv_exportado(b):
-    """Arquivos 'txt/csv' do portal: latin-1 ou utf-8, ';', com cabeçalho de 2-4 linhas antes da tabela."""
+def ler_csv(b):
+    """Arquivos 'txt/csv' do portal: utf-8 ou latin-1, ';', com cabeçalho antes da tabela."""
     try:
         t = b.decode('utf-8')
     except UnicodeDecodeError:
         t = b.decode('latin-1')
-    linhas = list(csv.reader(io.StringIO(t), delimiter=';', quotechar='"'))
-    return linhas
+    t = t.replace('\r\n', '\n').replace('\r', '\n')
+    return list(csv.reader(io.StringIO(t), delimiter=';', quotechar='"'))
 
 
-def tabela(linhas, primeira_coluna):
-    """Acha a linha de cabeçalho (cuja 1ª coluna é `primeira_coluna`) e devolve dicts."""
+def tabela(linhas, primeira_coluna, exigir=()):
+    """Acha o cabeçalho (1ª coluna = `primeira_coluna`, com as colunas `exigir`) e devolve
+    (cabeçalho, linhas como dicts). Repetições de nome viram NOME, NOME#2…; nomes sem acento, maiúsculos."""
+    alvo = sem_acento(primeira_coluna).upper()
     for i, l in enumerate(linhas):
-        if l and l[0].strip().upper() == primeira_coluna.upper():
-            cab = [c.strip() for c in l]
-            out = []
-            for r in linhas[i + 1:]:
-                if not any(c.strip() for c in r):
-                    continue
-                out.append({(cab[j] or f'_{j}'): espacos(r[j]) if j < len(r) else '' for j in range(len(cab))})
-            return cab, out
+        if not l or sem_acento(l[0]).strip().upper() != alvo:
+            continue
+        cab0 = [sem_acento(c).strip().upper() for c in l]
+        if not all(sem_acento(x).upper() in cab0 for x in exigir):
+            continue
+        vistos, cab = {}, []
+        for c in cab0:
+            if c:
+                vistos[c] = vistos.get(c, 0) + 1
+                cab.append(c if vistos[c] == 1 else f'{c}#{vistos[c]}')
+            else:
+                cab.append('')
+        out = []
+        for r in linhas[i + 1:]:
+            if not any(c.strip() for c in r) or (not r[0].strip() and any('R$' in c or ' of ' in c for c in r)):
+                continue
+            out.append({cab[j]: espacos(r[j]) if j < len(r) else '' for j in range(len(cab)) if cab[j]})
+        return cab, out
     return None, []
 
 
-# ----------------------------------------------------------------------------- fontes
-def coletar_fornecedores(p, pasta):
-    html = p.html('Emp_Empresas.aspx')
-    b, ct, cd = p.req('Emp_Empresas.aspx', clique(html, PRE + 'ImageButton6'))
+def exportar(p, pag, html, botao, extra=None):
+    b, ct, cd = p.req(pag, clique(html, botao, extra=extra))
     if 'html' in ct:
-        raise RuntimeError('exportação de fornecedores não devolveu arquivo')
-    _, rows = tabela(ler_csv_exportado(b), 'NOME')
-    forn = [{'indice': i, 'codigo': r['CODIGO'], 'nome': r['NOME'], 'empenhado': num(r['EMPENHADO']), 'liquidado': num(r['LIQUIDADO']),
-             'pago': num(r['PAGO']), 'restos': num(r['PGTO RESTOS'])} for i, r in enumerate(rows) if r.get('CODIGO')]
-    periodo = re.search(r'de (\d{2}/\d{2}/\d{4}) at\S* (\d{2}/\d{2}/\d{4})', b.decode('latin-1'))
-    meta = {'ate': data_iso(periodo.group(2)) if periodo else None}
-    gravar(pasta / 'fornecedores.json', {'meta': meta, 'fornecedores': forn})
-    return html, forn, meta
+        raise RuntimeError(f'o botão {botao[-14:]} não devolveu arquivo')
+    return b, cd
 
 
-COLS3 = ['rubrica', 'rubricaDesc', 'proj', 'projDesc', 'vinculo', 'carPeculiar', 'empenho', 'data', 'empenhado', 'liquidado', 'pago', 'restos', 'historico']
+# ----------------------------------------------------------------------------- ano
+def trocar_ano(p, ano):
+    """Muda o período do portal (cabeçalho "PERÍODO") para dezembro do ano pedido. Vale para a sessão."""
+    h = p.html('Inicio.aspx')
+    d = campos(h)
+    d[ANO_SEL] = str(ano)
+    d[MES_SEL] = '12'
+    d['__EVENTTARGET'] = ANO_SEL
+    h2 = p.html('Inicio.aspx', d)
+    s = BeautifulSoup(h2, 'html.parser')
+    sel = s.find('select', attrs={'name': ANO_SEL})
+    opc = sel.find('option', selected=True) if sel else None
+    escolhido = opc.get('value') if opc else None
+    if str(escolhido) != str(ano):
+        raise RuntimeError(f'o portal ficou em {escolhido} (pedido {ano})')
+    return h2
 
 
-def linhas_lancamentos(html):
-    rows, pager = linhas_grade(html, 'ASPxGridView3')
+def base_ate(html):
+    m = re.search(r'Base de dados atualizada at\S*\s*(\d{2}/\d{2}/\d{4})', html)
+    return data_iso(m.group(1)) if m else None
+
+
+def periodo(b):
+    t = b.decode('latin-1', 'replace')
+    m = re.search(r'(\d{2}/\d{2}/\d{4})\s*(?:at\S*|e)\s*(\d{2}/\d{2}/\d{4})', t)
+    return (data_iso(m.group(1)), data_iso(m.group(2))) if m else (None, None)
+
+
+# ----------------------------------------------------------------------------- fontes
+def coletar_fornecedores(p, ano):
+    html = p.html('Emp_Empresas.aspx')
+    b, cd = exportar(p, 'Emp_Empresas.aspx', html, PRE + 'ImageButton6')
+    ini, fim = periodo(b)
+    if ini and ini[:4] != str(ano):
+        raise RuntimeError(f'lista de credores de outro período: {ini} a {fim}')
+    _, rows = tabela(ler_csv(b), 'NOME', ('CODIGO',))
+    return [{'codigo': r['CODIGO'], 'nome': limpo(r['NOME']), 'empenhado': num(r.get('EMPENHADO')), 'liquidado': num(r.get('LIQUIDADO')),
+             'pago': num(r.get('PAGO')), 'restos': num(r.get('PGTO RESTOS'))} for r in rows if r.get('CODIGO')], (ini, fim)
+
+
+def coletar_deptos(p):
+    pag = 'Emp_Desp_OrgaoDeptoSubdepto.aspx'
+    html = p.html(pag)
+    b, cd = exportar(p, pag, html, PRE + 'ImageButton16')
+    _, rows = tabela(ler_csv(b), 'INDICE', ('DEPTO',))
+    return [{'codigo': r['INDICE'], 'nome': r['DEPTO'], 'empenhado': num(r.get('EMPENHADO')), 'liquidado': num(r.get('LIQUIDADO')), 'pago': num(r.get('PAGO'))}
+            for r in rows if r.get('INDICE')]
+
+
+MOV_COLS = {'ORGAO': 'orgao', 'RUBRICA': 'rubrica', 'DESCRICAO': 'rubricaDesc', 'P.ATIV': 'proj', 'DESCRICAO#2': 'projDesc',
+            'FORNECEDOR': 'fornecedor', 'EMPENHO': 'empenho', 'DATA': 'data', 'VINCULO': 'vinculo',
+            'EMPENHADO': 'empenhado', 'LIQUIDADO': 'liquidado', 'PAGO': 'pago'}
+
+
+def ler_movimento(b):
+    linhas = ler_csv(b)
+    cab, rows = tabela(linhas, 'ORGAO', ('RUBRICA', 'EMPENHO'))
+    if not cab:
+        cab, rows = tabela(linhas, 'RUBRICA', ('EMPENHO',))
     out = []
-    for r in rows or []:
-        if len(r) < 13:
+    for r in rows:
+        x = {v: r.get(k, '') for k, v in MOV_COLS.items()}
+        if not re.sub(r'\D', '', x['empenho']):
             continue
-        d = dict(zip(COLS3, r[:13]))
-        out.append({
-            'rubrica': d['rubrica'], 'rubricaDesc': d['rubricaDesc'], 'proj': d['proj'], 'projDesc': d['projDesc'],
-            'vinculo': d['vinculo'], 'empenho': int(re.sub(r'\D', '', d['empenho']) or 0), 'data': data_iso(d['data']),
-            'empenhado': num(d['empenhado']), 'liquidado': num(d['liquidado']), 'pago': num(d['pago']), 'restos': num(d['restos']),
-            'historico': ocultar_pacientes(mascarar_cpf(d['historico'])),
-        })
-    return out, pager
+        out.append({**x, 'empenho': int(re.sub(r'\D', '', x['empenho'])), 'data': data_iso(x['data']), 'fornecedor': limpo(x['fornecedor']),
+                    'empenhado': num(x['empenhado']), 'liquidado': num(x['liquidado']), 'pago': num(x['pago'])})
+    return cab, out
 
 
-def coletar_credor(p, html_base, f, log):
-    """Detalhe do credor na posição f['indice'] da lista: secretarias e lançamentos."""
+def coletar_movimento(p, ano, log, teste=False):
+    """Despesa por função → ficha (todos os lançamentos) de cada função, exportada em CSV."""
+    pag = 'Emp_DespFuncao.aspx'
+    html = p.html(pag)
+    b, cd = exportar(p, pag, html, PRE + 'ImageButton20')
+    _, funcoes = tabela(ler_csv(b), 'FUNCAO', ('DESCRICAO',))
+    funcoes = [f for f in funcoes if re.fullmatch(r'\d+', f.get('FUNCAO', ''))]
     g1 = PRE + 'ASPxGridView1'
-    d = clique(html_base, g1 + '$cell0_7$TC$ImageButton18', focado=f['indice'], grade=g1)
-    det = p.html('Emp_Empresas.aspx', d)
-    # secretarias (grade 2) pelo arquivo exportado: o nome do arquivo confirma o credor
-    b, ct, cd = p.req('Emp_Empresas.aspx', clique(det, PRE + 'ImageButton10'))
-    nome_arq = urllib.parse.unquote(re.search(r'filename="?([^";]*)', cd).group(1)) if 'filename' in cd else ''
-    _, org = tabela(ler_csv_exportado(b), 'Orgão - Departamento/Sub Departamento') if 'html' not in ct else (None, [])
-    orgaos = [{'orgao': r['Orgão - Departamento/Sub Departamento'], 'empenhado': num(r['Empenhado']), 'liquidado': num(r['Liquidado']),
-               'pago': num(r['Pago']), 'restos': num(r['Pgto Restos'])} for r in org if r.get('Orgão - Departamento/Sub Departamento')]
-    lanc, pager = linhas_lancamentos(det)
-    confere = bool(nome_arq) and espacos(nome_arq.rsplit('_', 1)[0]).upper()[:30] == espacos(f['nome']).upper()[:30]
-    aviso = None
-    if pager:
-        aviso = f'grade de lançamentos paginada: {pager}'
-    # credor com mais de uma secretaria: clicar em cada uma para saber de qual é cada empenho
-    por_orgao = {}
-    if len(orgaos) > 1:
-        g2rows, _ = linhas_grade(det, 'ASPxGridView2')
-        for k in range(len(orgaos)):
-            try:
-                h3 = p.html('Emp_Empresas.aspx', clique(det, PRE + f'ASPxGridView2$cell{k}_6$TC$ImageButton19', focado=k, grade=PRE + 'ASPxGridView2'))
-                l3, _ = linhas_lancamentos(h3)
-                for x in l3:
-                    if x['empenho']:
-                        por_orgao.setdefault(str(x['empenho']), orgaos[k]['orgao'])
-            except Exception as e:  # noqa: BLE001
-                log(f'    ⚠ secretaria {k} do credor {f["codigo"]}: {e}')
-    return {
-        'codigo': f['codigo'], 'nome': f['nome'],
-        'assinatura': [f['empenhado'], f['liquidado'], f['pago'], f['restos']],
-        'confere': confere, 'arquivo': nome_arq, 'aviso': aviso,
-        'orgaos': orgaos, 'empenhoOrgao': por_orgao, 'lancamentos': lanc,
-    }
+    linhas_html, _ = linhas_grade(html, 'ASPxGridView1')
+    ordem = [r[0] for r in (linhas_html or [])]
+    movimento, resumo = [], []
+    for f in funcoes:
+        cod, emp = f['FUNCAO'], num(f.get('EMPENHADO'))
+        if emp == 0 and num(f.get('LIQUIDADO')) == 0 and num(f.get('PAGO')) == 0:
+            continue
+        if cod not in ordem:
+            log(f'    ⚠ função {cod} não está na grade da página')
+            continue
+        k = ordem.index(cod)
+        h = p.html(pag, clique(html, g1 + f'$cell{k}_6$TC$btnDetalhes', focado=k, grade=g1))
+        _, pg = linhas_grade(h, 'ASPxGridViewMovimento')
+        b, cd = exportar(p, pag, h, PRE + 'ImageButton10')
+        cab, mov = ler_movimento(b)
+        soma = round(sum(x['empenhado'] for x in mov), 2)
+        info = {'funcao': cod, 'nome': f.get('DESCRICAO'), 'empenhado': emp, 'linhas': len(mov), 'somaEmpenhado': soma, 'grade': pg}
+        resumo.append(info)
+        if abs(soma - emp) > 1:
+            log(f'    ⚠ função {cod} {f.get("DESCRICAO")}: soma {soma:,.2f} ≠ total {emp:,.2f} ({len(mov)} linhas; grade: {pg}; colunas: {cab})')
+        for x in mov:
+            x['funcao'] = cod
+        movimento.extend(mov)
+        if teste:
+            log(f'    função {cod} {f.get("DESCRICAO")}: {len(mov)} lançamentos (grade: {pg}); colunas: {cab}')
+            log('      ', json.dumps(mov[:3], ensure_ascii=False)[:900])
+            if len(resumo) >= 2:
+                break
+    return movimento, resumo
 
 
-def coletar_licitacoes(p, pasta, ano, limite=None, log=print):
-    html = p.html('Licitacoes.aspx')
-    b, ct, cd = p.req('Licitacoes.aspx', clique(html, PRE + 'ImageButton16'))
-    linhas = ler_csv_exportado(b)
-    _, rows = tabela(linhas, 'CODIGO')
+def coletar_licitacoes(p, ano, log, limite=None):
+    pag = 'Licitacoes.aspx'
+    html = p.html(pag)
+    b, cd = exportar(p, pag, html, PRE + 'ImageButton16')
+    _, rows = tabela(ler_csv(b), 'CODIGO', ('OBJETIVO',))
+    rows = [r for r in rows if re.sub(r'\D', '', r.get('CODIGO', ''))]
+    g1 = PRE + 'ASPxGridView1'
+    pagina_atual, base = 0, html
+    _, paginas, _ = estado_grade(html, g1)
+    vis0, _ = linhas_grade(html, 'ASPxGridView1')
+    por_pagina = len(vis0 or []) or 20
     lics = []
-    g1 = PRE + 'ASPxGridView1'
     for i, r in enumerate(rows):
-        if limite is not None and i >= limite:
+        if limite is not None and len(lics) >= limite:
             break
+        anoc = re.sub(r'\D', '', r.get('ANO', ''))
         lic = {
-            'indice': i, 'codigo': int(re.sub(r'\D', '', r.get('CODIGO', '')) or 0), 'ano': 2000 + int(re.sub(r'\D', '', r.get('ANO', '')) or 0) if len(re.sub(r'\D', '', r.get('ANO', ''))) <= 2 else int(re.sub(r'\D', '', r.get('ANO', ''))),
-            'situacao': r.get('SITUACAO'), 'abertura': data_iso(r.get('DATA_ABERTURA')), 'objetivo': ocultar_pacientes(mascarar_cpf(r.get('OBJETIVO', ''))),
+            'codigo': int(re.sub(r'\D', '', r['CODIGO']) or 0), 'ano': (2000 + int(anoc)) if len(anoc) <= 2 and anoc else int(anoc or ano),
+            'situacao': r.get('SITUACAO'), 'abertura': data_iso(r.get('DATA_ABERTURA')), 'objetivo': limpo(r.get('OBJETIVO')),
             'modalidade': r.get('MODALIDADE'), 'vencedores': [], 'itens': [], 'empenhos': [],
         }
         try:
-            h = p.html('Licitacoes.aspx', clique(html, g1 + '$cell0_8$TC$btnLicita', focado=i, grade=g1))
+            pg = i // por_pagina
+            if pg != pagina_atual:
+                base = ir_para_pagina(p, pag, html, g1, pg)
+                pagina_atual = pg
+            k = i  # índice visível (global) = posição na lista exportada (mesma ordem)
+            vis, _ = linhas_grade(base, 'ASPxGridView1')
+            j = i - pg * por_pagina
+            if vis and j < len(vis) and vis[j] and vis[j][0].lstrip('0') != r['CODIGO'].lstrip('0'):
+                log(f'    ⚠ licitação {r["CODIGO"]}: a grade mostra {vis[j][0]} nessa posição')
+            h = p.html(pag, clique(base, g1 + f'$cell{k}_8$TC$btnLicita', focado=k, grade=g1))
             ven, _ = linhas_grade(h, 'ASPxGridView2')
-            lic['vencedores'] = [{'data': data_iso(v[0]), 'vencedor': v[1], 'documento': documento(v[2]), 'valor': num(v[3])} for v in (ven or []) if len(v) >= 4 and v[1]]
-            itens, pg = linhas_grade(h, 'ASPxGridViewItens')
-            if not itens:
-                h2 = p.html('Licitacoes.aspx', clique(h, PRE + 'ASPxButton12', imagem=False))
-                itens, pg = linhas_grade(h2, 'ASPxGridViewItens')
-            lic['itens'] = [{'item': x[0], 'descricao': ocultar_pacientes(mascarar_cpf(x[1])), 'quantidade': num(x[2]) or None, 'unidade': x[3] or None,
-                             'vencedor': x[4] or None, 'documento': documento(x[5]), 'homologacao': data_iso(x[6]), 'valor': num(x[7]) or None}
+            lic['vencedores'] = [{'data': data_iso(v[0]), 'vencedor': limpo(v[1]), 'documento': documento(v[2]), 'valor': num(v[3])} for v in (ven or []) if len(v) >= 4 and v[1]]
+            itens, pgi = linhas_grade(h, 'ASPxGridViewItens')
+            if pgi and re.search(r'of (\d+)', pgi) and int(re.search(r'of (\d+)', pgi).group(1)) > 1:
+                lic['avisoItens'] = pgi
+            lic['itens'] = [{'item': x[0], 'descricao': limpo(x[1]), 'quantidade': num(x[2]) or None, 'unidade': x[3] or None,
+                             'vencedor': limpo(x[4]) or None, 'documento': documento(x[5]), 'homologacao': data_iso(x[6]), 'valor': num(x[7]) or None}
                             for x in (itens or []) if len(x) >= 8 and x[1]]
-            if pg:
-                lic['avisoItens'] = pg
-            h = p.html('Licitacoes.aspx', clique(html, g1 + '$cell0_10$TC$ASPxButton17', focado=i, grade=g1, imagem=False))
-            mov, pg = linhas_grade(h, 'ASPxGridViewMovimento')
-            lic['empenhos'] = [{'orgao': x[0], 'rubrica': x[1], 'rubricaDesc': x[2], 'proj': x[3], 'projDesc': x[4], 'fornecedor': x[5],
-                                'empenho': int(re.sub(r'\D', '', x[6]) or 0), 'vinculo': x[7], 'data': data_iso(x[9]), 'empenhado': num(x[10])}
-                               for x in (mov or []) if len(x) >= 11]
-            if pg:
-                lic['avisoEmpenhos'] = pg
+            h = p.html(pag, clique(base, g1 + f'$cell{k}_10$TC$ASPxButton17', focado=k, grade=g1, imagem=False))
+            mov, pgm = linhas_grade(h, 'ASPxGridViewMovimento')
+            lic['empenhos'] = sorted({int(re.sub(r'\D', '', x[6])) for x in (mov or []) if len(x) >= 11 and re.sub(r'\D', '', x[6])})
+            if pgm and re.search(r'of (\d+)', pgm) and int(re.search(r'of (\d+)', pgm).group(1)) > 1:
+                lic['avisoEmpenhos'] = pgm
         except Exception as e:  # noqa: BLE001
             log(f'    ⚠ licitação {lic["codigo"]}/{lic["ano"]}: {e}')
         lics.append(lic)
-        if (i + 1) % 10 == 0:
+        if (i + 1) % 20 == 0:
             log(f'    {i + 1}/{len(rows)} licitações')
-    gravar(pasta / 'licitacoes.json', {'licitacoes': lics})
     return lics
 
 
-def coletar_contratos(p, pasta):
+def coletar_contratos(p):
     html = p.html('Contratosweb.aspx')
-    b, ct, cd = p.req('Contratosweb.aspx', clique(html, 'ctl00$MainContent$ImageButton16'))
-    _, rows = tabela(ler_csv_exportado(b), 'TERMO')
-    out = []
-    for r in rows:
-        out.append({
-            'termo': r.get('TERMO'), 'numero': r.get('Nº'), 'assinatura': data_iso(r.get('ASSINATURA')), 'inicio': data_iso(r.get('Inicio')),
-            'fim': data_iso(r.get('Final')), 'modalidade': r.get('MODALIDADE'), 'edital': r.get('EDITAL'),
-            'objeto': ocultar_pacientes(mascarar_cpf(r.get('OBJETO', ''))), 'contratado': r.get('DESCRICAO'),
-            'cnpj': documento(r.get('CNPJ')), 'cpf': documento(r.get('CPF')), 'valor': num(r.get('VALOR')),
-            'contratoId': r.get('CONTRATOID'), 'aditivoId': r.get('ADITIVOID'),
-        })
-    gravar(pasta / 'contratos.json', {'contratos': out})
-    return out
+    b, cd = exportar(p, 'Contratosweb.aspx', html, 'ctl00$MainContent$ImageButton16')
+    _, rows = tabela(ler_csv(b), 'TERMO', ('OBJETO',))
+    return [{
+        'termo': r.get('TERMO'), 'numero': r.get('Nº') or r.get('NO'), 'assinatura': data_iso(r.get('ASSINATURA')), 'inicio': data_iso(r.get('INICIO')),
+        'fim': data_iso(r.get('FINAL')), 'modalidade': r.get('MODALIDADE'), 'edital': r.get('EDITAL'), 'objeto': limpo(r.get('OBJETO')),
+        'contratado': limpo(r.get('DESCRICAO')), 'cnpj': documento(r.get('CNPJ')), 'cpf': documento(r.get('CPF')), 'valor': num(r.get('VALOR')),
+        'contratoId': r.get('CONTRATOID'), 'aditivoId': r.get('ADITIVOID'),
+    } for r in rows if r.get('TERMO')]
 
 
-def coletar_diarias(p, pasta):
+def coletar_diarias(p, ano):
     html = p.html('Diarias.aspx')
-    b, ct, cd = p.req('Diarias.aspx', clique(html, 'ctl00$MainContent$ImageButton16'))
-    _, rows = tabela(ler_csv_exportado(b), 'IDENTIFICAÇÃO')
+    b, cd = exportar(p, 'Diarias.aspx', html, 'ctl00$MainContent$ImageButton16')
+    _, rows = tabela(ler_csv(b), 'IDENTIFICACAO', ('MOTIVO',))
+    out = [{
+        'cargo': r.get('CARGO / BENEFICIADO'), 'dataInicial': data_iso(r.get('DATA INICIAL')), 'dataFinal': data_iso(r.get('DATA FINAL')),
+        'motivo': limpo(r.get('MOTIVO')), 'quantidade': num(r.get('NUM. DIARIAS')), 'destino': espacos(r.get('DESTINO')), 'valor': num(r.get('VALOR')),
+    } for r in rows if r.get('DATA INICIAL')]
+    return [d for d in out if (d['dataInicial'] or '')[:4] == str(ano)], len(out)
+
+
+def coletar_pessoal(p, pasta, ano, mes, log):
+    """Arquivos da página Informações dos Servidores do mês (PDFs). Se o mês não tiver, tenta os anteriores."""
+    caminhos = []
+    for _ in range(4):
+        html = p.html('WebPessoal.aspx')
+        d = campos(html)
+        d['ctl00$MainContent$Dp_mes'] = str(mes)
+        d['ctl00$MainContent$Dp_Ano'] = str(ano)
+        d['ctl00$MainContent$Confirma'] = 'Confirma'
+        h = p.html('WebPessoal.aspx', d)
+        caminhos = sorted(set(re.findall(r'PESSOAL/\d{4}/[A-ZÇ]+/[\w\-.]+\.pdf', h, re.I)))
+        if caminhos:
+            break
+        log(f'    sem arquivos de pessoal em {mes:02d}/{ano}; tentando o mês anterior')
+        mes, ano = (mes - 1, ano) if mes > 1 else (12, ano - 1)
     out = []
-    for r in rows:
-        out.append({
-            'cargo': r.get('CARGO / BENEFICIADO'), 'dataInicial': data_iso(r.get('DATA INICIAL')), 'dataFinal': data_iso(r.get('DATA FINAL')),
-            'motivo': ocultar_pacientes(mascarar_cpf(r.get('MOTIVO', ''))), 'quantidade': num(r.get('NUM. DIARIAS')),
-            'destino': r.get('DESTINO'), 'valor': num(r.get('VALOR')),
-        })
-    gravar(pasta / 'diarias.json', {'diarias': out})
-    return out
-
-
-def coletar_api(p, pasta, ano):
-    corpo = json.dumps({'banco': {'banco': 'NONOAI', 'numero': 1}}).encode()
-    req = urllib.request.Request(API.format(ano=ano), corpo, {'User-Agent': UA, 'Content-Type': 'application/json', 'Accept': 'application/json'})
-    with p.op.open(req, timeout=300) as r:
-        dados = json.loads(r.read())
-    lista = dados if isinstance(dados, list) else next((v for v in dados.values() if isinstance(v, list)), [])
-    out = [[int(re.sub(r'\D', '', str(x.get('empenho'))) or 0), espacos(x.get('credor')), (x.get('data_liquidacao') or '')[:10] if x.get('data_liquidacao') not in (None, 'None') else None,
-            (x.get('data_pagamento') or '')[:10] if x.get('data_pagamento') not in (None, 'None') else None,
-            num(x.get('empenhado')), num(x.get('liquidado')), num(x.get('pago'))] for x in lista]
-    gravar(pasta / f'api-{ano}.json', {'colunas': ['empenho', 'credor', 'dataLiquidacao', 'dataPagamento', 'empenhado', 'liquidado', 'pago'], 'linhas': out})
-    return out
-
-
-def coletar_planilha_pessoal(p, pasta, ano, mes):
-    html = p.html('WebPessoal.aspx')
-    d = campos(html)
-    d['ctl00$MainContent$Dp_mes'] = str(mes)
-    d['ctl00$MainContent$Dp_Ano'] = str(ano)
-    d['ctl00$MainContent$Confirma'] = 'Confirma'
-    h = p.html('WebPessoal.aspx', d)
-    rows, _ = linhas_grade(h, 'ASPxGridView1')
-    arquivos = [r for r in (rows or []) if r and r[0]]
-    out = []
-    for k, r in enumerate(arquivos):
-        b, ct, cd = p.req('WebPessoal.aspx', clique(h, f'ctl00$MainContent$ASPxGridView1$cell{k}_0$TC$ASPxButton2', focado=k,
-                                                     grade='ctl00$MainContent$ASPxGridView1', imagem=False))
-        nome = re.sub(r'[^\w.\-]', '_', r[0])
-        if b[:4] == b'%PDF':
-            (pasta / 'pessoal').mkdir(parents=True, exist_ok=True)
-            (pasta / 'pessoal' / nome).write_bytes(b)
-        out.append({'arquivo': r[0], 'tamanho': r[1] if len(r) > 1 else None, 'modificado': r[2] if len(r) > 2 else None, 'pdf': b[:4] == b'%PDF', 'bytes': len(b)})
-    return out
+    (pasta / 'pessoal').mkdir(parents=True, exist_ok=True)
+    for c in caminhos:
+        b, ct, cd = p.req(urllib.parse.quote(c))
+        nome = c.rsplit('/', 1)[-1]
+        if b[:4] != b'%PDF':
+            log(f'    ⚠ {c}: não é PDF ({ct})')
+            continue
+        (pasta / 'pessoal' / nome).write_bytes(b)
+        out.append({'arquivo': nome, 'caminho': c, 'bytes': len(b)})
+    return {'referencia': f'{ano}-{mes:02d}', 'arquivos': out}
 
 
 # ----------------------------------------------------------------------------- execução
@@ -392,24 +495,37 @@ def gravar(caminho, obj):
     tmp.replace(caminho)
 
 
+def compactar_movimento(mov):
+    """Dicionários para nomes repetidos: o arquivo fica bem menor."""
+    forn, rub, proj = {}, {}, {}
+    linhas = []
+    for x in mov:
+        fi = forn.setdefault(x['fornecedor'], len(forn))
+        rub.setdefault(x['rubrica'], x['rubricaDesc'])
+        proj.setdefault(x['proj'], x['projDesc'])
+        linhas.append([x['funcao'], x['orgao'], x['rubrica'], x['proj'], fi, x['empenho'], x['data'], x['vinculo'],
+                       round(x['empenhado'], 2), round(x['liquidado'], 2), round(x['pago'], 2)])
+    return {'colunas': ['funcao', 'orgao', 'rubrica', 'proj', 'fornecedor', 'empenho', 'data', 'vinculo', 'empenhado', 'liquidado', 'pago'],
+            'fornecedores': list(forn), 'rubricas': rub, 'projetos': proj, 'linhas': linhas}
+
+
 def main():
-    from pathlib import Path
     ap = argparse.ArgumentParser()
-    ap.add_argument('--ano', type=int, default=int(time.strftime('%Y')))
+    hoje = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3)))
+    ap.add_argument('--ano', type=int, default=hoje.year)
     ap.add_argument('--saida', default='ingest/cache/sinsoft')
     ap.add_argument('--teste', action='store_true')
-    ap.add_argument('--max-credores', type=int, default=None)
-    ap.add_argument('--minutos', type=float, default=150, help='tempo máximo para os credores (o resto fica para a próxima)')
-    ap.add_argument('--so', default='', help='lista: fornecedores,credores,licitacoes,contratos,diarias,api,pessoal')
+    ap.add_argument('--so', default='', help='lista: fornecedores,deptos,movimento,licitacoes,contratos,diarias,pessoal')
+    ap.add_argument('--mes-pessoal', type=int, default=None, help='mês da folha (padrão: o mais recente; anos anteriores: 11)')
     a = ap.parse_args()
-    pasta = Path(a.saida) / str(a.ano)
+    raiz = Path(a.saida)
+    pasta = raiz / str(a.ano)
     pasta.mkdir(parents=True, exist_ok=True)
     so = set(filter(None, a.so.split(',')))
     quer = lambda k: not so or k in so  # noqa: E731
     t0 = time.time()
     log = lambda *x: print(*x, flush=True)  # noqa: E731
     p = Portal(log=log)
-    p.iniciar()
     erros = []
 
     def etapa(nome, fn):
@@ -423,71 +539,75 @@ def main():
             log(f'  ✖ {nome}: {e}')
             return None
 
-    if quer('api'):
-        for an in (a.ano, a.ano - 1):
-            r = etapa(f'API pagamentos {an}', lambda an=an: coletar_api(p, pasta if an == a.ano else Path(a.saida) / str(an), an))
-            if r is not None:
-                log(f'    {len(r)} registros')
-    if quer('contratos'):
-        r = etapa('contratos', lambda: coletar_contratos(p, pasta))
-        if r and a.teste:
-            log('    amostra:', json.dumps(r[:2], ensure_ascii=False)[:600])
-    if quer('diarias'):
-        r = etapa('diárias', lambda: coletar_diarias(p, pasta))
-        if r and a.teste:
-            log('    amostra:', json.dumps(r[:3], ensure_ascii=False)[:900])
-    if quer('pessoal'):
-        mes_ref = int(time.strftime('%m')) - 1 or 12
-        r = etapa('planilha de pessoal', lambda: coletar_planilha_pessoal(p, pasta, a.ano if mes_ref != 12 or time.strftime('%m') == '12' else a.ano - 1, mes_ref))
-        if r is not None:
-            log('    ', r)
+    h = etapa(f'portal no ano {a.ano}', lambda: trocar_ano(p, a.ano))
+    if h is None:
+        return 1
+    arq_meta = pasta / 'meta.json'
+    meta = json.loads(arq_meta.read_text(encoding='utf-8')) if arq_meta.exists() else {}
+    meta.update({'ano': a.ano, 'ate': base_ate(h), 'coletadoEm': hoje.isoformat(timespec='seconds'), 'fonte': BASE})
+    log(f'    base de dados do portal atualizada até {meta["ate"]}')
+
+    if quer('fornecedores'):
+        r = etapa('credores', lambda: coletar_fornecedores(p, a.ano))
+        if r:
+            gravar(pasta / 'fornecedores.json', {'fornecedores': r[0], 'periodo': r[1]})
+            log(f'    {len(r[0])} credores de {r[1][0]} a {r[1][1]}, empenhado {sum(x["empenhado"] for x in r[0]):,.2f}')
+    if quer('deptos'):
+        r = etapa('secretarias', lambda: coletar_deptos(p))
+        if r:
+            gravar(pasta / 'deptos.json', {'deptos': r})
+            log(f'    {len(r)} secretarias/departamentos, empenhado {sum(x["empenhado"] for x in r):,.2f}')
+    if quer('movimento'):
+        r = etapa('lançamentos por função', lambda: coletar_movimento(p, a.ano, log, teste=a.teste))
+        if r:
+            mov, resumo = r
+            log(f'    {len(mov)} lançamentos; empenhado {sum(x["empenhado"] for x in mov):,.2f}; {len({x["empenho"] for x in mov})} empenhos')
+            if not a.teste:
+                gravar(pasta / 'movimento.json', {**compactar_movimento(mov), 'funcoes': resumo})
     if quer('licitacoes'):
-        r = etapa('licitações', lambda: coletar_licitacoes(p, pasta, a.ano, limite=3 if a.teste else None, log=log))
-        if r and a.teste:
-            for l in r:
-                log('    amostra:', json.dumps({**l, 'itens': l['itens'][:3], 'empenhos': l['empenhos'][:3]}, ensure_ascii=False)[:1500])
-    if quer('credores') or quer('fornecedores'):
-        res = etapa('lista de credores', lambda: coletar_fornecedores(p, pasta))
-        if res and quer('credores'):
-            html, forn, meta = res
-            log(f'    {len(forn)} credores, dados até {meta.get("ate")}')
-            (pasta / 'credores').mkdir(exist_ok=True)
+        r = etapa('licitações', lambda: coletar_licitacoes(p, a.ano, log, limite=3 if a.teste else None))
+        if r is not None:
             if a.teste:
-                alvo = [forn[i] for i in sorted({0, 3, 4, len(forn) // 2, len(forn) - 1}) if i < len(forn)]
-                alvo += sorted(forn, key=lambda f: -f['empenhado'])[:2]
-            else:
-                alvo = forn
-            feitos = pulados = 0
-            for f in alvo:
-                if a.max_credores is not None and feitos >= a.max_credores:
-                    break
-                if time.time() - t0 > a.minutos * 60:
-                    log(f'    ⏱ tempo esgotado: {len(alvo) - feitos - pulados} credores ficam para a próxima coleta')
-                    break
-                arq = pasta / 'credores' / f'{f["codigo"]}.json'
-                if not a.teste and arq.exists():
-                    try:
-                        velho = json.loads(arq.read_text(encoding='utf-8'))
-                        if velho.get('assinatura') == [f['empenhado'], f['liquidado'], f['pago'], f['restos']] and velho.get('confere'):
-                            pulados += 1
-                            continue
-                    except Exception:  # noqa: BLE001
-                        pass
+                for l in r:
+                    log('    amostra:', json.dumps({**l, 'itens': l['itens'][:2]}, ensure_ascii=False)[:900])
                 try:
-                    c = coletar_credor(p, html, f, log)
+                    html = p.html('Licitacoes.aspx')
+                    h2 = ir_para_pagina(p, 'Licitacoes.aspx', html, PRE + 'ASPxGridView1', 1)
+                    log('    página 2 da grade de licitações:', estado_grade(h2, PRE + 'ASPxGridView1'), (linhas_grade(h2, 'ASPxGridView1')[0] or [[]])[0][:6])
                 except Exception as e:  # noqa: BLE001
-                    log(f'    ⚠ credor {f["codigo"]} {f["nome"][:30]}: {e}')
-                    continue
-                if not c['confere']:
-                    log(f'    ⚠ credor {f["codigo"]}: o portal devolveu "{c["arquivo"]}" (esperado "{f["nome"]}")')
-                gravar(arq, c)
-                feitos += 1
-                if a.teste:
-                    log(f'    [{f["indice"]}] {f["nome"][:40]} confere={c["confere"]} órgãos={len(c["orgaos"])} lançamentos={len(c["lancamentos"])} aviso={c["aviso"]}')
-                    log('      ', json.dumps({**c, 'lancamentos': c['lancamentos'][:4]}, ensure_ascii=False)[:1400])
-                elif feitos % 50 == 0:
-                    log(f'    {feitos} credores baixados, {pulados} sem mudança ({p.n} requisições, {time.time() - t0:.0f} s)')
-            log(f'    credores: {feitos} baixados, {pulados} sem mudança')
+                    log('    ⚠ paginação:', e)
+            else:
+                gravar(pasta / 'licitacoes.json', {'licitacoes': r})
+            log(f'    {len(r)} licitações; {sum(len(l["itens"]) for l in r)} itens; {sum(len(l["empenhos"]) for l in r)} empenhos ligados')
+    if quer('diarias'):
+        r = etapa('diárias', lambda: coletar_diarias(p, a.ano))
+        if r is not None:
+            gravar(pasta / 'diarias.json', {'diarias': r[0]})
+            log(f'    {len(r[0])} diárias do ano (de {r[1]} na lista)' + (f'; amostra: {json.dumps(r[0][:1], ensure_ascii=False)[:300]}' if a.teste else ''))
+    if quer('contratos'):
+        r = etapa('contratos', lambda: coletar_contratos(p))
+        if r is not None:
+            gravar(raiz / 'contratos.json', {'contratos': r})
+            log(f'    {len(r)} contratos e aditivos, {len({c["cnpj"] for c in r if c["cnpj"]})} CNPJs')
+    if quer('pessoal'):
+        corrente = a.ano == hoje.year
+        mes = a.mes_pessoal or (hoje.month if corrente else 11)
+        r = etapa('folha (arquivos)', lambda: coletar_pessoal(p, pasta, a.ano, mes, log))
+        if r:
+            meta['pessoal'] = r
+            log(f'    folha {r["referencia"]}: {[x["arquivo"] for x in r["arquivos"]]}')
+            if a.teste:
+                for x in r['arquivos']:
+                    try:
+                        t = subprocess.run(['pdftotext', '-layout', str(pasta / 'pessoal' / x['arquivo']), '-'], capture_output=True, text=True).stdout
+                        ls = t.splitlines()
+                        log(f'    == {x["arquivo"]}: {len(ls)} linhas')
+                        for l in ls[:30]:
+                            log('     |', mascarar_cpf(l)[:200])
+                    except Exception as e:  # noqa: BLE001
+                        log('    pdftotext:', e)
+    if not a.teste:
+        gravar(arq_meta, meta)
     log(f'fim: {p.n} requisições em {time.time() - t0:.0f} s; erros: {erros or "nenhum"}')
     return 1 if erros and not a.teste else 0
 
