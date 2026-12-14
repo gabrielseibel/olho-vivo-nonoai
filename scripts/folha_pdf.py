@@ -1,19 +1,21 @@
 #!/usr/bin/env python3
 """Lê a folha publicada em PDF no portal de Nonoai ("Relação de servidores e remuneração", Sinsoft)
-e grava ingest/cache/sinsoft/<ano>/pessoal.json no formato que ingest/pessoal.ts entende.
+e grava ingest/cache/sinsoft/<ano>/folha/<mm>.json (um arquivo por mês) no formato que ingest/pessoal.ts entende.
 
-  python3 scripts/folha_pdf.py --ano 2025
+  python3 scripts/folha_pdf.py --anos 2026,2025,2024
 
 O PDF traz, por matrícula: nome, cargo, horas, admissão, padrão (valor da tabela), vencimento, outros
-(adicionais, gratificações, horas extras…) e descontos legais. Os descontos nunca são lidos.
-Salário bruto do mês = vencimento + outros.
+(adicionais, gratificações, horas extras…) e "descontos legais" (previdência e imposto de renda).
+Salário bruto do mês = vencimento + outros. Os descontos legais vão junto, por pessoa; o PDF não traz
+os descontos pessoais (empréstimos etc.), e nada disso é procurado em outro lugar.
 
 Vínculo (o PDF não diz o regime):
   - cargo em comissão: o padrão é exatamente um dos valores CC da tabela salarial do mesmo mês (PLANILHA_*.pdf);
   - prefeito, vice e secretários: agentes políticos;
   - cargos "EST"/"ESTATUTÁRIO" ou com padrão da tabela de carreira: efetivos (concurso);
   - "CLT", conselho tutelar e o resto: outros vínculos.
-Aposentados e pensionistas não entram na lista nominal, só no total.
+Aposentados e pensionistas entram na lista, com o vínculo "Aposentado" ou "Pensionista" (o PDF não diz o cargo de origem).
+Estagiários e aprendizes ficam só no total. A matrícula não é gravada.
 A área (setor) é deduzida do cargo (professor → Educação, enfermeiro → Saúde…), porque o PDF não traz a lotação.
 """
 import argparse, datetime as dt, json, re, subprocess, sys, unicodedata
@@ -91,7 +93,14 @@ def vinculo(cargo, padrao, cc, carreira):
     return 'Não informado no PDF', None
 
 
-def ler_folha(pdf, cc, carreira, camara=False):
+NOTA = ('Em Nonoai a folha sai em PDF sem o tipo de vínculo, sem a secretaria e sem dizer quem recebe função gratificada (FG). '
+        'Aqui, cargo em comissão (CC) é quem tem o salário-base igual a um dos valores de CC da tabela salarial do mês; efetivo é o cargo '
+        'de carreira ("EST", "estatutário" ou valor da tabela de carreira); o setor foi deduzido pelo cargo. "Outros valores do mês" '
+        'juntam adicionais, gratificações (inclusive FG), horas extras e férias. Descontos legais são a previdência e o imposto de renda, '
+        'como o PDF publica. A Câmara de Vereadores tem folha própria, no botão acima.')
+
+
+def ler_folha(pdf, cc, carreira):
     t = texto(pdf)
     m = re.search(r'Periodo:\s*(\d{2})/(\d{4})', t)
     referencia = f'{m.group(2)}-{m.group(1)}' if m else None
@@ -102,89 +111,84 @@ def ler_folha(pdf, cc, carreira, camara=False):
         if not x:
             continue
         lidas += 1
-        _mat, nome, cargo, _horas, admissao, padrao, venc, outros, _descontos, obs = x.groups()  # descontos: não usados
+        _mat, nome, cargo, _horas, admissao, padrao, venc, outros, descontos, _obs = x.groups()
         nome, cargo = re.sub(r'\s+', ' ', nome).strip(), re.sub(r'\s+', ' ', cargo).strip()
-        venc_v, outros_v, padrao_v = num(venc), num(outros), num(padrao)
+        venc_v, outros_v, padrao_v, desc_v = num(venc), num(outros), num(padrao), num(descontos)
         bruto = round(venc_v + outros_v, 2)
         c = sem_acento(cargo.upper())
-        if re.search(r'APOSENTAD|PENSIONIST', c):
-            fora['aposentadosPensionistas']['n'] += 1
-            fora['aposentadosPensionistas']['total'] += bruto
-            continue
         if re.search(r'ESTAGI|APRENDIZ', c):
             fora['estagiariosAprendizes']['n'] += 1
             fora['estagiariosAprendizes']['total'] += bruto
             continue
         if bruto <= 0:
             continue
-        regime, nivel = vinculo(cargo, padrao_v, cc, carreira)
-        cargo_limpo = re.sub(r'\s*-?\s*(LEI\s*)?\d{3,4}/\d{2,4}$', '', cargo).strip(' -')
-        if camara and re.search(r'VEREADOR|PRESIDENTE', c):
-            regime, nivel = 'Agente político', None
-            cargo_limpo = 'Vereadores' if re.fullmatch(r'VEREADOR(ES|A)?', c) else cargo_limpo
         partes = {'salario': round(venc_v, 2)}
         if outros_v:
             partes['outros'] = round(outros_v, 2)
+        if re.search(r'APOSENTAD|PENSIONIST', c):
+            pens = 'PENSION' in c
+            pessoas.append({
+                'nome': nome, 'funcao': 'Pensionista' if pens else 'Aposentado(a)', 'lotacao': 'APOSENTADOS E PENSIONISTAS',
+                'regime': 'Pensionista' if pens else 'Aposentado', 'admissao': admissao, 'rescisao': '', 'bruto': bruto,
+                'descontos': round(desc_v, 2), 'partes': partes, 'fg': [],
+            })
+            continue
+        regime, nivel = vinculo(cargo, padrao_v, cc, carreira)
+        cargo_limpo = re.sub(r'\s*-?\s*(LEI\s*)?\d{3,4}/\d{2,4}$', '', cargo).strip(' -')
         pessoas.append({
-            'nome': nome, 'funcao': f'{nivel} - {cargo_limpo}' if nivel else cargo_limpo,
-            'lotacao': 'PODER LEGISLATIVO/Câmara Municipal de Vereadores' if camara else area(cargo).upper(),
-            'regime': regime, 'admissao': admissao, 'rescisao': '', 'bruto': bruto, 'partes': partes, 'fg': [],
+            'nome': nome, 'funcao': f'{nivel} - {cargo_limpo}' if nivel else cargo_limpo, 'lotacao': area(cargo).upper(),
+            'regime': regime, 'admissao': admissao, 'rescisao': '', 'bruto': bruto, 'descontos': round(desc_v, 2),
+            'partes': partes, 'fg': [],
         })
     for g in fora.values():
         g['total'] = round(g['total'], 2)
     return referencia, pessoas, fora, lidas
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument('--ano', type=int, required=True)
-    ap.add_argument('--dir', default='ingest/cache/sinsoft')
-    ap.add_argument('--orgao', default='prefeitura', choices=['prefeitura', 'camara'])
-    a = ap.parse_args()
-    camara = a.orgao == 'camara'
-    pasta = Path(a.dir) / str(a.ano) / ('camara' if camara else '') / 'pessoal'
-    mes_ano = lambda p: (re.search(r'_(\d{2})_(\d{4})\.pdf$', p.name) or re.search(r'()()$', '')).groups()  # noqa: E731
-    folhas = [p for p in pasta.glob('*.pdf') if not p.name.upper().startswith('PLANILHA') and re.search(r'_\d{2}_\d{4}\.pdf$', p.name)]
-    folhas = [p for p in folhas if camara or p.name.startswith('FOLHA_EXECUTIVO')]
-    folhas.sort(key=lambda p: (mes_ano(p)[1], mes_ano(p)[0]), reverse=True)
-    if not folhas:
-        print(f'sem PDF de folha em {pasta}')
-        return 1
-    pdf = folhas[0]
-    mm = mes_ano(pdf)[0]
-    planilha = pasta / f'PLANILHA_{mm}_{a.ano}.pdf'
-    if camara and not planilha.exists():
-        planilha = Path(a.dir) / str(a.ano) / 'pessoal' / f'PLANILHA_{mm}_{a.ano}.pdf'
-    cc, carreira = tabela_salarial(planilha)
-    referencia, pessoas, fora, lidas = ler_folha(pdf, cc, carreira, camara=camara)
-    if len(pessoas) < (5 if camara else 50):
-        print(f'✖ só {len(pessoas)} pessoas lidas de {lidas} linhas em {pdf.name}: formato mudou?')
+def ler_mes(pasta, saida_dir, ano, mm, forcar=False):
+    pdf = pasta / f'FOLHA_EXECUTIVO_{mm}_{ano}.pdf'
+    saida = saida_dir / f'{mm}.json'
+    if not pdf.exists():
+        return None
+    if saida.exists() and not forcar and saida.stat().st_mtime >= pdf.stat().st_mtime:
+        try:
+            if json.loads(saida.read_text(encoding='utf-8')).get('pessoas'):
+                return 'igual'
+        except Exception:  # noqa: BLE001
+            pass
+    cc, carreira = tabela_salarial(pasta / f'PLANILHA_{mm}_{ano}.pdf')
+    referencia, pessoas, fora, lidas = ler_folha(pdf, cc, carreira)
+    if len(pessoas) < 50:
+        print(f'  ✖ {ano}-{mm}: só {len(pessoas)} pessoas lidas de {lidas} linhas: formato mudou?')
         print(texto(pdf)[:2500])
-        return 1
-    saida = Path(a.dir) / str(a.ano) / 'pessoal.json'
+        return 'erro'
     atual = json.loads(saida.read_text(encoding='utf-8')) if saida.exists() else {}
-    if camara:
-        if not atual.get('pessoas'):
-            print('✖ grave a folha da prefeitura antes da Câmara')
-            return 1
-        atual['camara'] = {'referencia': referencia, 'pessoas': pessoas, 'fora': fora}
-        saida.write_text(json.dumps(atual, ensure_ascii=False, indent=0), encoding='utf-8')
-        from collections import Counter
-        print(f'✔ {saida} (Câmara): folha {referencia}, {len(pessoas)} pessoas ({lidas} linhas em {pdf.name}); vínculos:', dict(Counter(p['regime'] for p in pessoas)))
-        return 0
+    saida_dir.mkdir(parents=True, exist_ok=True)
     saida.write_text(json.dumps({
         'referencia': referencia, 'pessoas': pessoas, 'fora': fora,
         'coletadoEm': dt.datetime.now(dt.timezone(dt.timedelta(hours=-3))).isoformat(timespec='seconds'),
-        'fonte': 'https://sistema.sinsoft.com.br/portal.nonoai-rs/WebPessoal.aspx', 'camara': atual.get('camara'),
-        'nota': ('Em Nonoai a folha sai em PDF sem o tipo de vínculo e sem a secretaria. Aqui, cargo em comissão (CC) '
-                 'é quem tem o salário-base igual a um dos valores de CC da tabela salarial do mês; efetivo é o cargo de carreira '
-                 '("EST", "estatutário" ou valor da tabela de carreira); o setor foi deduzido pelo cargo. "Outros valores do mês" '
-                 'juntam adicionais, gratificações, horas extras e férias. A Câmara de Vereadores tem folha própria, no botão acima.'),
+        'fonte': 'https://sistema.sinsoft.com.br/portal.nonoai-rs/WebPessoal.aspx', 'nota': NOTA,
+        'camara': atual.get('camara'),
     }, ensure_ascii=False, indent=0), encoding='utf-8')
     from collections import Counter
-    print(f'✔ {saida}: folha {referencia}, {len(pessoas)} pessoas na lista ({lidas} linhas no PDF), fora da lista: {fora}')
-    print('  vínculos:', dict(Counter(p['regime'] for p in pessoas)), '| CC na tabela:', cc)
-    return 0
+    print(f'  ✔ {ano}-{mm}: {len(pessoas)} pessoas ({lidas} linhas no PDF); vínculos: {dict(Counter(p["regime"] for p in pessoas))}')
+    return 'ok'
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--anos', required=True)
+    ap.add_argument('--dir', default='ingest/cache/sinsoft')
+    ap.add_argument('--forcar', action='store_true')
+    a = ap.parse_args()
+    erros = 0
+    for ano in [int(x) for x in a.anos.split(',') if x]:
+        pasta = Path(a.dir) / str(ano) / 'pessoal'
+        meses = sorted({m.group(1) for p in pasta.glob('FOLHA_EXECUTIVO_*.pdf') if (m := re.search(r'_(\d{2})_\d{4}\.pdf$', p.name))})
+        r = [ler_mes(pasta, Path(a.dir) / str(ano) / 'folha', ano, mm, a.forcar) for mm in meses]
+        erros += r.count('erro')
+        print(f'{ano}: {len(meses)} mês(es) com PDF; lidos agora {r.count("ok")}, já lidos {r.count("igual")}, com erro {r.count("erro")}')
+    return 1 if erros else 0
 
 
 if __name__ == '__main__':
