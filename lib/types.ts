@@ -1,0 +1,242 @@
+// Formato que o frontend consome. Gerado por ingest/export.ts
+// (a partir dos dados oficiais ou dos fixtures de exemplo).
+
+export type Categoria =
+  | 'obras' | 'saude' | 'educacao' | 'eventos'
+  | 'combustivel' | 'diarias' | 'folha' | 'outros';
+
+export type TipoCredor = 'PJ' | 'PF' | 'ORGAO' | 'FOLHA';
+export type StatusGasto = 'reservado' | 'entregue' | 'pago';
+export type Severidade = 'info' | 'atencao';
+export type Regra =
+  | 'sem_licitacao_alto_valor' | 'compras_seguidas' | 'empresa_recente'
+  | 'aditivos_valor' | 'preco_unitario' | 'concentracao';
+
+export interface Gasto {
+  id: string;                 // "2026-1234" (ano-número)
+  ano: number;
+  numero: number;
+  data: string;               // AAAA-MM-DD
+  quemRecebeu: string;
+  documento: string | null;   // CNPJ formatado, CPF mascarado ou null (folha)
+  fornecedorId: number | null;
+  tipoCredor: TipoCredor;
+  descricao: string;          // descrição limpa
+  descricaoOriginal?: string; // como veio do sistema (omitido no arquivo compacto)
+  secretaria: string;
+  categoria: Categoria;
+  modalidade: string | null;  // "Pregão Eletrônico", "Dispensa"...
+  semLicitacao: boolean;
+  licitacao: string | null;   // "Pregão Eletrônico nº 4/2026"
+  reservado: number;          // empenhado
+  entregue: number;           // liquidado
+  transferido: number;        // pago
+  status: StatusGasto;
+  fonteRecurso: string;
+  alertas: number[];
+  compraId?: string | null;   // licitação/dispensa ligada (itens em Dataset.compras)
+}
+
+/** [descrição, quantidade, unidade, valor unitário, valor total, foto ilustrativa?] — como vêm da API de licitações. */
+export type ItemCompra = [string, number | null, string | null, number | null, number | null, (string | null)?];
+
+/** Crédito de uma foto ilustrativa (Wikimedia Commons). */
+export interface FotoCredito { nome: string; titulo: string; autor: string; licenca: string; licencaUrl: string; pagina: string }
+
+export interface Compra {
+  rotulo: string;             // "Dispensa por pequeno valor nº 1312/2026"
+  itens: ItemCompra[];
+}
+
+export interface Fornecedor {
+  id: number;
+  nome: string;
+  documento: string | null;
+  tipo: TipoCredor;
+  abertura: string | null;    // data de abertura do CNPJ
+  atividade: string | null;   // CNAE principal
+  cidade: string | null;
+  total: number;              // reservado no ano
+  transferido: number;
+  qtd: number;
+  semLicitacao: number;       // valor sem licitação
+  primeira: string;
+  ultima: string;
+  categorias: Categoria[];
+  posicao: number;
+  alertas: number[];
+}
+
+export interface Alerta {
+  id: number;
+  regra: Regra;
+  severidade: Severidade;
+  titulo: string;
+  resumo: string;
+  explicacao: string;
+  valor: number | null;
+  fornecedorId: number | null;
+  gastoIds: string[];
+  data: string;
+}
+
+export interface PrecoCompra {
+  data: string;
+  valor: number;
+  licitacao: string;
+  fornecedor: string | null;
+  acimaDaMediana: number;     // % (positivo = acima)
+}
+
+export interface PrecoItem {
+  item: string;               // "Óleo diesel S10"
+  unidade: string;            // "litro"
+  mediana: number;
+  compras: PrecoCompra[];
+}
+
+export interface Diaria {
+  id: string;
+  data: string;
+  cargo: string;
+  secretaria: string;
+  destino: string;
+  motivo: string;
+  quantidade: number;
+  valor: number;
+}
+
+export interface Aditivo {
+  contrato: string;
+  objeto: string;
+  fornecedorId: number | null;
+  fornecedor: string;
+  valorInicial: number;
+  acrescimos: number;
+  pct: number;
+  qtd: number;
+  alertaId: number | null;
+}
+
+export interface Resumo {
+  ano: number;
+  atualizadoEm: string;
+  ultimoGasto: string;
+  populacao: number;
+  total: number;
+  entregue: number;
+  transferido: number;
+  qtd: number;
+  porHabitante: number;
+  anterior: { ano: number; mesmoPeriodo: number; variacaoPct: number; total: number; mensal: boolean };
+  mes: { mes: number; total: number; anteriorMesmoMes: number };
+  porMes: { mes: number; atual: number; anterior: number }[];
+  porCategoria: { categoria: Categoria; valor: number; pct: number; qtd: number }[];
+  semLicitacao: { valor: number; qtd: number; pct: number };
+}
+
+export interface Radar {
+  /** peças e manutenção da frota (calculado na exportação, para a aba abrir sem o extrato) */
+  frotaTotal?: number;
+  diarias: {
+    total: number;
+    qtd: number;
+    porSecretaria: { secretaria: string; valor: number; qtd: number }[];
+    porDestino: { destino: string; valor: number; qtd: number }[];
+    lista: Diaria[];
+  };
+  combustivel: {
+    total: number;
+    porMes: { mes: number; valor: number }[];
+    fornecedores: { fornecedorId: number | null; nome: string; valor: number; pct: number }[];
+  };
+  precos: PrecoItem[];
+  aditivos: Aditivo[];
+  concentracao: { categoria: Categoria; fornecedorId: number; nome: string; pct: number; valor: number }[];
+}
+
+/** O que os dados disponíveis permitem afirmar (o app adapta textos e telas a isto). */
+export interface Qualidade {
+  datas: 'exatas' | 'aproximadas';   // aproximadas = estimadas pela numeração dos empenhos
+  erroMedianoDias: number | null;
+  erroP90Dias?: number | null;      // 9 em cada 10 datas testadas ficaram a até N dias da real
+  pagamentos: boolean;               // há liquidação/pagamento (TCE-RS)
+  secretarias: boolean;
+  modalidades: 'completas' | 'parciais';
+  fontes: string[];
+}
+
+// ---- servidores e salários (Portal da Transparência: Relação de Servidores/Remunerações) ----
+export type Vinculo = 'concursado' | 'contratado' | 'cc' | 'politico' | 'outro';
+export type ParteSalario = 'salario' | 'adicionais' | 'extras' | 'gratificacoes' | 'outros';
+
+export interface VinculoServidor {
+  funcao: string;
+  setor: string;              // "Educação, Cultura e Turismo"
+  lotacao: string | null;     // complemento técnico da lotação no sistema
+  vinculo: Vinculo;
+  regime: string;             // como o portal escreve ("Efetivo", "Contrato Temporário"…)
+  cc: string | null;          // "CC4"
+  admissao: string | null;    // ISO
+  rescisao: string | null;    // ISO
+  bruto: number;
+  partes: Partial<Record<ParteSalario, number>>;
+  fg: string[];               // nomes das funções gratificadas/gratificações recebidas
+}
+
+export interface Servidor {
+  id: number;
+  posicao: number;
+  nome: string;
+  total: number;              // soma dos vínculos no mês
+  vinculos: VinculoServidor[];
+}
+
+export interface FolhaOrgao {
+  referencia: string;         // "2026-11"
+  servidores: Servidor[];
+  fora: { aposentadosPensionistas: { n: number; total: number }; estagiariosAprendizes: { n: number; total: number } };
+}
+
+/** Folha da Prefeitura (campos de topo) e, quando publicada, da Câmara de Vereadores. */
+export interface Pessoal extends FolhaOrgao {
+  coletadoEm: string;
+  fonte: string;
+  camara?: FolhaOrgao | null;
+}
+
+export interface PessoalResumo {
+  referencia: string;
+  n: number;
+  total: number;
+  camara?: { referencia: string; n: number; total: number } | null;
+}
+
+/** Arquivo carregado só quando a pessoa abre um gasto com itens. */
+export interface DadosCompras { compras: Record<string, Compra>; fotos: Record<string, FotoCredito> }
+
+export interface Dataset {
+  geradoEm: string;
+  origem: 'exemplo' | 'oficial';
+  qualidade: Qualidade;
+  municipio: { nome: string; uf: string; ibge: string; populacao: number; fontePopulacao: string };
+  limitesDispensa: { ano: number; obras: number; compras: number; fonte: string };
+  links: { portal: string; despesas: string; licitacoes: string; dadosAbertos: string; apiEmpenho: string; servidores?: string };
+  resumo: Resumo;
+  gastos: Gasto[];
+  fornecedores: Fornecedor[];
+  alertas: Alerta[];
+  radar: Radar;
+  /** só na exportação: vão para arquivos separados (compras.json, pessoal.json) */
+  compras?: Record<string, Compra>;
+  pessoal?: Pessoal | null;
+  fotos?: Record<string, FotoCredito>;
+  pessoalResumo?: PessoalResumo | null;
+  /** no resumo.json (primeira tela): quantas empresas há no total, já que só vêm as 5 maiores */
+  totalFornecedores?: number;
+  resumoFornecedores?: { n: number; total: number; semLicitacao: number; comAvisos: number };
+  /** true enquanto só o resumo carregou */
+  parcial?: boolean;
+  /** endereço base dos arquivos estáticos (preenchido ao carregar), terminando em / */
+  base?: string;
+}

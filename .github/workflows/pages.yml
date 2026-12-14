@@ -1,0 +1,83 @@
+name: Publicar no GitHub Pages
+
+on:
+  workflow_dispatch:   # (provisório: liga push e agenda quando a coleta de Nonoai estiver pronta)
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      # Busca os dados oficiais todo dia, ao rodar manualmente, ou num push com "[sincronizar]" na mensagem.
+      # Para desligar: variável do repositório SINCRONIZAR = false. Se falhar, o site sai com o último snapshot bom.
+      # Folha de pagamento (Relação de Servidores/Remunerações do portal). Só recoleta quando sai folha nova
+      # ou a última coleta tem mais de 6 dias. Se falhar, fica a coleta anterior.
+      - name: Buscar servidores e salários
+        if: vars.SINCRONIZAR != 'false' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[sincronizar]'))
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          pip install -q beautifulsoup4
+          python3 -u scripts/servidores.py
+
+      - name: Buscar dados oficiais
+        id: sync
+        if: vars.SINCRONIZAR != 'false' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[sincronizar]'))
+        continue-on-error: true
+        timeout-minutes: 35
+        run: npm run ingest -- --ano $(TZ=America/Sao_Paulo date +%Y)
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          TCE_EMPENHOS_CSV_URL: ${{ vars.TCE_EMPENHOS_CSV_URL }}
+
+      - name: Guardar o snapshot no repositório
+        if: steps.sync.outcome == 'success'
+        run: |
+          git config user.name "olho-vivo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/dados ingest/cache/
+          git diff --cached --quiet || (git commit -m "dados: $(TZ=America/Sao_Paulo date +%F)" && git push)
+
+      # Testes de unidade (regras de dados, privacidade, fotos, formato dos arquivos). Se falhar, não publica:
+      # o site continua com a versão anterior.
+      - name: Testes
+        run: npm test
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Build do site
+        run: npm run build
+        env:
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          NEXT_PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

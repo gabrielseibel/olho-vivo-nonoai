@@ -1,0 +1,51 @@
+name: Coletar dados (Sinsoft)
+
+# Coleta do Portal da Transparência de Nonoai (Sinsoft) e da API de dados abertos.
+# Roda sozinha num push que mexe no coletor (modo teste) ou manualmente (coleta completa, incremental).
+on:
+  push:
+    branches: [main]
+    paths: [scripts/coletar_sinsoft.py, .github/workflows/coleta.yml]
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'teste ou completo'
+        default: completo
+      so:
+        description: 'fontes (vazio = todas): api,contratos,diarias,pessoal,licitacoes,credores'
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - name: Coletar
+        timeout-minutes: 190
+        continue-on-error: true
+        run: |
+          pip install -q beautifulsoup4
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          MODO="${{ github.event.inputs.modo || 'teste' }}"
+          ARGS="--ano $(TZ=America/Sao_Paulo date +%Y) --minutos 170"
+          [ "$MODO" = teste ] && ARGS="$ARGS --teste"
+          [ -n "${{ github.event.inputs.so }}" ] && ARGS="$ARGS --so ${{ github.event.inputs.so }}"
+          python3 -u scripts/coletar_sinsoft.py $ARGS 2>&1 | tee coleta.log
+          for f in ingest/cache/sinsoft/*/pessoal/*.pdf; do [ -f "$f" ] && echo "== $f" && pdftotext -layout "$f" - | head -80; done || true
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "olho-vivo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p ingest/cache && cp coleta.log ingest/cache/ultima-coleta.log 2>/dev/null || true
+          git add ingest/cache
+          git commit -qm "coleta: $(TZ=America/Sao_Paulo date '+%F %H:%M')" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done

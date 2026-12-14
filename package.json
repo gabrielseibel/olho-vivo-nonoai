@@ -1,0 +1,46 @@
+{
+  "name": "olho-vivo-nonoai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Gastos públicos da Prefeitura de Nonoai/RS traduzidos para o cidadão, mobile-first.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "lint": "tsc --noEmit",
+    "mock": "tsx ingest/build-mock.ts",
+    "fixtures": "tsx ingest/fixtures/generate.ts",
+    "ingest": "tsx ingest/run.ts",
+    "test:sql": "tsx scripts/validate-sql.ts",
+    "preview": "tsx scripts/build-preview.ts",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "test:e2e": "python3 tests/e2e_celular.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "5.3.1",
+    "lucide-react": "1.91.0",
+    "next": "15.5.29",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.3",
+    "@types/node": "22.15.30",
+    "@types/pg": "8.15.4",
+    "@types/react": "19.1.12",
+    "@types/react-dom": "19.1.9",
+    "autoprefixer": "10.4.21",
+    "csv-parse": "7.0.3",
+    "esbuild": "0.28.2",
+    "pg": "8.16.3",
+    "postcss": "8.5.6",
+    "tailwindcss": "3.4.19",
+    "tsx": "4.23.16",
+    "typescript": "5.9.2",
+    "undici": "6.29.2"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}

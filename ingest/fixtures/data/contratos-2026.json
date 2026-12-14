@@ -1,0 +1,88 @@
+[
+ {
+  "ano": 2026,
+  "numero": "12/2026",
+  "cnpj": "60158185000193",
+  "objeto": "PAVIMENTAÇÃO ASFÁLTICA EM CBUQ NA ESTRADA DA LINHA 04 E ACESSOS",
+  "valorInicial": 1480000,
+  "dataAssinatura": "2026-03-25",
+  "numeroLicitacao": 9,
+  "aditivos": [
+   {
+    "numero": 1,
+    "data": "2026-07-14",
+    "tipo": "valor",
+    "valor": 212000,
+    "justificativa": "Acréscimo de 1.150 m² de pavimentação no acesso à comunidade"
+   },
+   {
+    "numero": 2,
+    "data": "2026-10-09",
+    "tipo": "valor_prazo",
+    "valor": 168500,
+    "justificativa": "Acréscimo de drenagem pluvial e prorrogação do prazo por 60 dias"
+   }
+  ]
+ },
+ {
+  "ano": 2026,
+  "numero": "15/2026",
+  "cnpj": "25710234000154",
+  "objeto": "EXECUÇÃO DE CALÇAMENTO COM PEDRAS IRREGULARES EM 17 COMUNIDADES DO INTERIOR",
+  "valorInicial": 1118000,
+  "dataAssinatura": "2026-05-06",
+  "numeroLicitacao": 14,
+  "aditivos": [
+   {
+    "numero": 1,
+    "data": "2026-08-18",
+    "tipo": "valor",
+    "valor": 96000,
+    "justificativa": "Inclusão de trecho na comunidade de São Roque"
+   },
+   {
+    "numero": 2,
+    "data": "2026-10-29",
+    "tipo": "valor",
+    "valor": 88400,
+    "justificativa": "Acréscimo de meio-fio e sarjetas"
+   }
+  ]
+ },
+ {
+  "ano": 2026,
+  "numero": "21/2026",
+  "cnpj": "89311716000111",
+  "objeto": "REFORMA E MODERNIZAÇÃO DA CAPELA ECUMÊNICA MUNICIPAL",
+  "valorInicial": 185400,
+  "dataAssinatura": "2026-06-08",
+  "numeroLicitacao": 18,
+  "aditivos": [
+   {
+    "numero": 1,
+    "data": "2026-08-27",
+    "tipo": "valor",
+    "valor": 27300,
+    "justificativa": "Substituição do telhado danificado identificado durante a obra"
+   }
+  ]
+ },
+ {
+  "ano": 2026,
+  "numero": "8/2026",
+  "cnpj": "83901347000136",
+  "objeto": "TRANSPORTE ESCOLAR - ROTAS 1 A 6",
+  "valorInicial": 1639000,
+  "dataAssinatura": "2026-02-09",
+  "numeroLicitacao": 4,
+  "aditivos": [
+   {
+    "numero": 1,
+    "data": "2026-07-01",
+    "tipo": "prazo",
+    "valor": 0,
+    "justificativa": "Ajuste de itinerário da rota 4 sem alteração de valor"
+   }
+  ]
+ }
+]

@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; }
+  body { @apply bg-fundo text-tinta font-sans antialiased; font-feature-settings: 'tnum' 0; }
+  :focus-visible { outline: 3px solid #0E3B57; outline-offset: 2px; border-radius: 6px; }
+  input[type='search']::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
+}
+
+@layer utilities {
+  .num { font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+  .sem-barra { scrollbar-width: none; }
+  .sem-barra::-webkit-scrollbar { display: none; }
+  .pb-nav { padding-bottom: calc(112px + env(safe-area-inset-bottom)); }
+  /* listas longas: o navegador só desenha as linhas que estão na tela */
+  .linha-lista { content-visibility: auto; contain-intrinsic-size: auto 92px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

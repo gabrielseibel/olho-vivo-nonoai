@@ -1,0 +1,101 @@
+[
+ {
+  "entidade": 1,
+  "ano": 2025,
+  "numeroLicitacao": 7,
+  "abertura": "2025-02-03",
+  "homologacao": "2025-02-17",
+  "prazoInicial": "2025-01-26",
+  "prazoFinal": "2025-02-03",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 3,
+  "situacao": "Encerrada",
+  "valorEstimado": 1015200,
+  "valorHomologado": 940000,
+  "objetivo": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA MUNICIPAL",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "ÓLEO DIESEL S10",
+    "quantidade": 115000,
+    "unidade": "LT",
+    "valorUnitarioEstimado": 5.98,
+    "valorTotalEstimado": 687700
+   },
+   {
+    "codigo": 2,
+    "descricao": "GASOLINA COMUM",
+    "quantidade": 42000,
+    "unidade": "LT",
+    "valorUnitarioEstimado": 6.29,
+    "valorTotalEstimado": 264180
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2025,
+  "numeroLicitacao": 12,
+  "abertura": "2025-03-10",
+  "homologacao": "2025-03-24",
+  "prazoInicial": "2025-03-02",
+  "prazoFinal": "2025-03-10",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 6,
+  "situacao": "Encerrada",
+  "valorEstimado": 434160,
+  "valorHomologado": 402000,
+  "objetivo": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE HORAS-MÁQUINA",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "HORA MÁQUINA RETROESCAVADEIRA COM OPERADOR",
+    "quantidade": 1100,
+    "unidade": "HR",
+    "valorUnitarioEstimado": 198,
+    "valorTotalEstimado": 217800
+   },
+   {
+    "codigo": 2,
+    "descricao": "HORA MÁQUINA ESCAVADEIRA HIDRÁULICA COM OPERADOR",
+    "quantidade": 600,
+    "unidade": "HR",
+    "valorUnitarioEstimado": 322,
+    "valorTotalEstimado": 193200
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2025,
+  "numeroLicitacao": 9,
+  "abertura": "2025-02-20",
+  "homologacao": "2025-03-06",
+  "prazoInicial": "2025-02-12",
+  "prazoFinal": "2025-02-20",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 4,
+  "situacao": "Encerrada",
+  "valorEstimado": 637200,
+  "valorHomologado": 590000,
+  "objetivo": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE BRITA E PEDRA IRREGULAR",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "BRITA Nº 1",
+    "quantidade": 3000,
+    "unidade": "M3",
+    "valorUnitarioEstimado": 109,
+    "valorTotalEstimado": 327000
+   },
+   {
+    "codigo": 2,
+    "descricao": "PEDRA IRREGULAR DE BASALTO PARA CALÇAMENTO",
+    "quantidade": 5800,
+    "unidade": "M2",
+    "valorUnitarioEstimado": 36.2,
+    "valorTotalEstimado": 209960
+   }
+  ]
+ }
+]

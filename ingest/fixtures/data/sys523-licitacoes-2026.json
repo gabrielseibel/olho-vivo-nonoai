@@ -1,0 +1,999 @@
+[
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 1,
+  "abertura": "2026-01-06",
+  "homologacao": "2026-01-09",
+  "prazoInicial": "2025-12-29",
+  "prazoFinal": "2026-01-06",
+  "modalidade": "Inexigibilidade",
+  "numeroModalidade": 1,
+  "situacao": "Encerrada",
+  "valorEstimado": 90720,
+  "valorHomologado": 84000,
+  "objetivo": "CONTRATAÇÃO DE ASSESSORIA JURÍDICA ESPECIALIZADA EM DIREITO PÚBLICO MUNICIPAL",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "CONTRATAÇÃO DE ASSESSORIA JURÍDICA ESPECIALIZADA EM DIREITO PÚBLICO MUNICIPAL",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 84000,
+    "valorTotalEstimado": 84000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 2,
+  "abertura": "2026-01-08",
+  "homologacao": "2026-01-14",
+  "prazoInicial": "2025-12-31",
+  "prazoFinal": "2026-01-08",
+  "modalidade": "Inexigibilidade",
+  "numeroModalidade": 2,
+  "situacao": "Encerrada",
+  "valorEstimado": 984960,
+  "valorHomologado": 912000,
+  "objetivo": "CREDENCIAMENTO DE PESSOA JURÍDICA PARA PRESTAÇÃO DE PLANTÕES MÉDICOS NA UNIDADE BÁSICA DE SAÚDE",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "CREDENCIAMENTO DE PESSOA JURÍDICA PARA PRESTAÇÃO DE PLANTÕES MÉDICOS NA UNIDADE BÁSICA DE SAÚDE",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 912000,
+    "valorTotalEstimado": 912000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 3,
+  "abertura": "2026-01-20",
+  "homologacao": "2026-02-03",
+  "prazoInicial": "2026-01-12",
+  "prazoFinal": "2026-01-20",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 1,
+  "situacao": "Encerrada",
+  "valorEstimado": 1024380,
+  "valorHomologado": 948500,
+  "objetivo": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MEDICAMENTOS DA FARMÁCIA BÁSICA MUNICIPAL",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "DIPIRONA SÓDICA 500MG COMPRIMIDO",
+    "quantidade": 60000,
+    "unidade": "CP",
+    "valorUnitarioEstimado": 0.11,
+    "valorTotalEstimado": 6600
+   },
+   {
+    "codigo": 2,
+    "descricao": "LOSARTANA POTÁSSICA 50MG",
+    "quantidade": 90000,
+    "unidade": "CP",
+    "valorUnitarioEstimado": 0.07,
+    "valorTotalEstimado": 6300
+   },
+   {
+    "codigo": 3,
+    "descricao": "METFORMINA 850MG",
+    "quantidade": 80000,
+    "unidade": "CP",
+    "valorUnitarioEstimado": 0.09,
+    "valorTotalEstimado": 7200
+   },
+   {
+    "codigo": 4,
+    "descricao": "AMOXICILINA 500MG CÁPSULA",
+    "quantidade": 30000,
+    "unidade": "CP",
+    "valorUnitarioEstimado": 0.29,
+    "valorTotalEstimado": 8700
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 4,
+  "abertura": "2026-01-22",
+  "homologacao": "2026-02-06",
+  "prazoInicial": "2026-01-14",
+  "prazoFinal": "2026-01-22",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 2,
+  "situacao": "Encerrada",
+  "valorEstimado": 1770120,
+  "valorHomologado": 1639000,
+  "objetivo": "CONTRATAÇÃO DE TRANSPORTE ESCOLAR PARA ALUNOS DA REDE MUNICIPAL E ESTADUAL - ROTAS 1 A 6",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "CONTRATAÇÃO DE TRANSPORTE ESCOLAR PARA ALUNOS DA REDE MUNICIPAL E ESTADUAL - ROTAS 1 A 6",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 1639000,
+    "valorTotalEstimado": 1639000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 6,
+  "abertura": "2026-01-28",
+  "homologacao": "2026-02-12",
+  "prazoInicial": "2026-01-20",
+  "prazoFinal": "2026-01-28",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 3,
+  "situacao": "Encerrada",
+  "valorEstimado": 1117800,
+  "valorHomologado": 1035000,
+  "objetivo": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA MUNICIPAL",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "ÓLEO DIESEL S10",
+    "quantidade": 120000,
+    "unidade": "LT",
+    "valorUnitarioEstimado": 6.19,
+    "valorTotalEstimado": 742800
+   },
+   {
+    "codigo": 2,
+    "descricao": "GASOLINA COMUM",
+    "quantidade": 45000,
+    "unidade": "LT",
+    "valorUnitarioEstimado": 6.49,
+    "valorTotalEstimado": 292050
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 7,
+  "abertura": "2026-02-02",
+  "homologacao": "2026-02-19",
+  "prazoInicial": "2026-01-25",
+  "prazoFinal": "2026-02-02",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 4,
+  "situacao": "Encerrada",
+  "valorEstimado": 336960,
+  "valorHomologado": 312000,
+  "objetivo": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "ARROZ PARBOILIZADO TIPO 1 PCT 5KG",
+    "quantidade": 900,
+    "unidade": "PCT",
+    "valorUnitarioEstimado": 24.9,
+    "valorTotalEstimado": 22410
+   },
+   {
+    "codigo": 2,
+    "descricao": "FEIJÃO PRETO TIPO 1 KG",
+    "quantidade": 1600,
+    "unidade": "KG",
+    "valorUnitarioEstimado": 7.8,
+    "valorTotalEstimado": 12480
+   },
+   {
+    "codigo": 3,
+    "descricao": "CARNE BOVINA MOÍDA KG",
+    "quantidade": 2400,
+    "unidade": "KG",
+    "valorUnitarioEstimado": 36.5,
+    "valorTotalEstimado": 87600
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 8,
+  "abertura": "2026-02-05",
+  "homologacao": "2026-02-20",
+  "prazoInicial": "2026-01-28",
+  "prazoFinal": "2026-02-05",
+  "modalidade": "Dispensa Exceto Pequeno Valor",
+  "numeroModalidade": 1,
+  "situacao": "Encerrada",
+  "valorEstimado": 66096,
+  "valorHomologado": 61200,
+  "objetivo": "CHAMADA PÚBLICA PARA AQUISIÇÃO DE GÊNEROS DA AGRICULTURA FAMILIAR PARA A ALIMENTAÇÃO ESCOLAR (PNAE)",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "CHAMADA PÚBLICA PARA AQUISIÇÃO DE GÊNEROS DA AGRICULTURA FAMILIAR PARA A ALIMENTAÇÃO ESCOLAR (PNAE)",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 61200,
+    "valorTotalEstimado": 61200
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 9,
+  "abertura": "2026-02-24",
+  "homologacao": "2026-03-18",
+  "prazoInicial": "2026-02-16",
+  "prazoFinal": "2026-02-24",
+  "modalidade": "Concorrência Eletrônica",
+  "numeroModalidade": 1,
+  "situacao": "Encerrada",
+  "valorEstimado": 1598400,
+  "valorHomologado": 1480000,
+  "objetivo": "EXECUÇÃO DE PAVIMENTAÇÃO ASFÁLTICA EM CBUQ NA ESTRADA DA LINHA 04 E ACESSOS, COM DRENAGEM E SINALIZAÇÃO",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "EXECUÇÃO DE PAVIMENTAÇÃO ASFÁLTICA EM CBUQ NA ESTRADA DA LINHA 04 E ACESSOS, COM DRENAGEM E SINALIZAÇÃO",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 1480000,
+    "valorTotalEstimado": 1480000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 10,
+  "abertura": "2026-02-26",
+  "homologacao": "2026-03-10",
+  "prazoInicial": "2026-02-18",
+  "prazoFinal": "2026-02-26",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 5,
+  "situacao": "Encerrada",
+  "valorEstimado": 693360,
+  "valorHomologado": 642000,
+  "objetivo": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE BRITA E PEDRA IRREGULAR PARA MANUTENÇÃO DE ESTRADAS E CALÇAMENTOS",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "BRITA Nº 1",
+    "quantidade": 3200,
+    "unidade": "M3",
+    "valorUnitarioEstimado": 118,
+    "valorTotalEstimado": 377600
+   },
+   {
+    "codigo": 2,
+    "descricao": "PEDRA IRREGULAR DE BASALTO PARA CALÇAMENTO",
+    "quantidade": 6000,
+    "unidade": "M2",
+    "valorUnitarioEstimado": 38.5,
+    "valorTotalEstimado": 231000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 11,
+  "abertura": "2026-03-03",
+  "homologacao": "2026-03-17",
+  "prazoInicial": "2026-02-23",
+  "prazoFinal": "2026-03-03",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 6,
+  "situacao": "Encerrada",
+  "valorEstimado": 505440,
+  "valorHomologado": 468000,
+  "objetivo": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE HORAS-MÁQUINA DE RETROESCAVADEIRA E ESCAVADEIRA HIDRÁULICA",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "HORA MÁQUINA RETROESCAVADEIRA COM OPERADOR",
+    "quantidade": 1200,
+    "unidade": "HR",
+    "valorUnitarioEstimado": 215,
+    "valorTotalEstimado": 258000
+   },
+   {
+    "codigo": 2,
+    "descricao": "HORA MÁQUINA ESCAVADEIRA HIDRÁULICA COM OPERADOR",
+    "quantidade": 620,
+    "unidade": "HR",
+    "valorUnitarioEstimado": 340,
+    "valorTotalEstimado": 210800
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 12,
+  "abertura": "2026-01-12",
+  "homologacao": "2026-01-27",
+  "prazoInicial": "2026-01-04",
+  "prazoFinal": "2026-01-12",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 7,
+  "situacao": "Encerrada",
+  "valorEstimado": 127872,
+  "valorHomologado": 118400,
+  "objetivo": "AQUISIÇÃO DE MATERIAL ESCOLAR E DIDÁTICO PARA AS ESCOLAS MUNICIPAIS",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "AQUISIÇÃO DE MATERIAL ESCOLAR E DIDÁTICO PARA AS ESCOLAS MUNICIPAIS",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 118400,
+    "valorTotalEstimado": 118400
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 14,
+  "abertura": "2026-04-07",
+  "homologacao": "2026-04-30",
+  "prazoInicial": "2026-03-30",
+  "prazoFinal": "2026-04-07",
+  "modalidade": "Concorrência Eletrônica",
+  "numeroModalidade": 2,
+  "situacao": "Encerrada",
+  "valorEstimado": 1207440,
+  "valorHomologado": 1118000,
+  "objetivo": "EXECUÇÃO DE CALÇAMENTO COM PEDRAS BASÁLTICAS IRREGULARES EM ESTRADAS DE 17 COMUNIDADES DO INTERIOR",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "EXECUÇÃO DE CALÇAMENTO COM PEDRAS BASÁLTICAS IRREGULARES EM ESTRADAS DE 17 COMUNIDADES DO INTERIOR",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 1118000,
+    "valorTotalEstimado": 1118000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 15,
+  "abertura": "2026-03-09",
+  "homologacao": "2026-03-24",
+  "prazoInicial": "2026-03-01",
+  "prazoFinal": "2026-03-09",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 8,
+  "situacao": "Encerrada",
+  "valorEstimado": 93852,
+  "valorHomologado": 86900,
+  "objetivo": "AQUISIÇÃO DE UNIFORMES ESCOLARES",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "AQUISIÇÃO DE UNIFORMES ESCOLARES",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 86900,
+    "valorTotalEstimado": 86900
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 18,
+  "abertura": "2026-05-12",
+  "homologacao": "2026-06-02",
+  "prazoInicial": "2026-05-04",
+  "prazoFinal": "2026-05-12",
+  "modalidade": "Concorrência Eletrônica",
+  "numeroModalidade": 3,
+  "situacao": "Encerrada",
+  "valorEstimado": 200232,
+  "valorHomologado": 185400,
+  "objetivo": "REFORMA E MODERNIZAÇÃO DA CAPELA ECUMÊNICA MUNICIPAL",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "REFORMA E MODERNIZAÇÃO DA CAPELA ECUMÊNICA MUNICIPAL",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 185400,
+    "valorTotalEstimado": 185400
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 5,
+  "abertura": "2025-12-02",
+  "homologacao": "2026-01-05",
+  "prazoInicial": "2025-11-24",
+  "prazoFinal": "2025-12-02",
+  "modalidade": "Concorrência Eletrônica",
+  "numeroModalidade": 4,
+  "situacao": "Encerrada",
+  "valorEstimado": 777600,
+  "valorHomologado": 720000,
+  "objetivo": "COLETA, TRANSPORTE E DESTINAÇÃO FINAL DE RESÍDUOS SÓLIDOS URBANOS",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "COLETA, TRANSPORTE E DESTINAÇÃO FINAL DE RESÍDUOS SÓLIDOS URBANOS",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 720000,
+    "valorTotalEstimado": 720000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 13,
+  "abertura": "2026-02-10",
+  "homologacao": "2026-02-25",
+  "prazoInicial": "2026-02-02",
+  "prazoFinal": "2026-02-10",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 9,
+  "situacao": "Encerrada",
+  "valorEstimado": 442800,
+  "valorHomologado": 410000,
+  "objetivo": "REGISTRO DE PREÇOS PARA PEÇAS E SERVIÇOS DE MANUTENÇÃO DA FROTA MUNICIPAL",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "REGISTRO DE PREÇOS PARA PEÇAS E SERVIÇOS DE MANUTENÇÃO DA FROTA MUNICIPAL",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 410000,
+    "valorTotalEstimado": 410000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 16,
+  "abertura": "2026-01-05",
+  "homologacao": "2026-01-19",
+  "prazoInicial": "2025-12-28",
+  "prazoFinal": "2026-01-05",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 10,
+  "situacao": "Encerrada",
+  "valorEstimado": 285120,
+  "valorHomologado": 264000,
+  "objetivo": "LOCAÇÃO DE SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "LOCAÇÃO DE SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 264000,
+    "valorTotalEstimado": 264000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 17,
+  "abertura": "2026-02-16",
+  "homologacao": "2026-03-02",
+  "prazoInicial": "2026-02-08",
+  "prazoFinal": "2026-02-16",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 11,
+  "situacao": "Encerrada",
+  "valorEstimado": 80784,
+  "valorHomologado": 74800,
+  "objetivo": "AQUISIÇÃO DE MATERIAL DE EXPEDIENTE E SUPRIMENTOS DE INFORMÁTICA",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "AQUISIÇÃO DE MATERIAL DE EXPEDIENTE E SUPRIMENTOS DE INFORMÁTICA",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 74800,
+    "valorTotalEstimado": 74800
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 19,
+  "abertura": "2026-04-14",
+  "homologacao": "2026-04-28",
+  "prazoInicial": "2026-04-06",
+  "prazoFinal": "2026-04-14",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 12,
+  "situacao": "Encerrada",
+  "valorEstimado": 246240,
+  "valorHomologado": 228000,
+  "objetivo": "AQUISIÇÃO DE CALCÁRIO E SEMENTES PARA O PROGRAMA MUNICIPAL DE INCENTIVO À AGRICULTURA",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "AQUISIÇÃO DE CALCÁRIO E SEMENTES PARA O PROGRAMA MUNICIPAL DE INCENTIVO À AGRICULTURA",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 228000,
+    "valorTotalEstimado": 228000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 20,
+  "abertura": "2026-01-15",
+  "homologacao": "2026-01-30",
+  "prazoInicial": "2026-01-07",
+  "prazoFinal": "2026-01-15",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 13,
+  "situacao": "Encerrada",
+  "valorEstimado": 362880,
+  "valorHomologado": 336000,
+  "objetivo": "TRANSPORTE DE PACIENTES PARA CONSULTAS E EXAMES ESPECIALIZADOS",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "TRANSPORTE DE PACIENTES PARA CONSULTAS E EXAMES ESPECIALIZADOS",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 336000,
+    "valorTotalEstimado": 336000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 21,
+  "abertura": "2026-07-21",
+  "homologacao": "2026-08-10",
+  "prazoInicial": "2026-07-13",
+  "prazoFinal": "2026-07-21",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 14,
+  "situacao": "Encerrada",
+  "valorEstimado": 434160,
+  "valorHomologado": 402000,
+  "objetivo": "REGISTRO DE PREÇOS COMPLEMENTAR PARA AQUISIÇÃO DE COMBUSTÍVEIS - 2º SEMESTRE",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "ÓLEO DIESEL S10",
+    "quantidade": 48000,
+    "unidade": "LT",
+    "valorUnitarioEstimado": 6.05,
+    "valorTotalEstimado": 290400
+   },
+   {
+    "codigo": 2,
+    "descricao": "GASOLINA COMUM",
+    "quantidade": 18000,
+    "unidade": "LT",
+    "valorUnitarioEstimado": 6.39,
+    "valorTotalEstimado": 115020
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 24,
+  "abertura": "2026-09-11",
+  "homologacao": "2026-09-15",
+  "prazoInicial": "2026-09-03",
+  "prazoFinal": "2026-09-11",
+  "modalidade": "Dispensa Exceto Pequeno Valor",
+  "numeroModalidade": 2,
+  "situacao": "Encerrada",
+  "valorEstimado": 64713.6,
+  "valorHomologado": 59920,
+  "objetivo": "AQUISIÇÃO EMERGENCIAL DE ÓLEO DIESEL S10 PARA A FROTA DE MÁQUINAS - ESGOTAMENTO DA ATA VIGENTE",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "ÓLEO DIESEL S10",
+    "quantidade": 8000,
+    "unidade": "LT",
+    "valorUnitarioEstimado": 7.49,
+    "valorTotalEstimado": 59920
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 26,
+  "abertura": "2026-10-06",
+  "homologacao": "2026-10-20",
+  "prazoInicial": "2026-09-28",
+  "prazoFinal": "2026-10-06",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 15,
+  "situacao": "Encerrada",
+  "valorEstimado": 49896,
+  "valorHomologado": 46200,
+  "objetivo": "LOCAÇÃO DE ESTRUTURA DE PALCO, TENDAS E GERADOR PARA EVENTOS DO CALENDÁRIO MUNICIPAL",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "LOCAÇÃO DE ESTRUTURA DE PALCO, TENDAS E GERADOR PARA EVENTOS DO CALENDÁRIO MUNICIPAL",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 46200,
+    "valorTotalEstimado": 46200
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 27,
+  "abertura": "2026-09-29",
+  "homologacao": "2026-10-02",
+  "prazoInicial": "2026-09-21",
+  "prazoFinal": "2026-09-29",
+  "modalidade": "Dispensa Exceto Pequeno Valor",
+  "numeroModalidade": 3,
+  "situacao": "Encerrada",
+  "valorEstimado": 63612,
+  "valorHomologado": 58900,
+  "objetivo": "AQUISIÇÃO DE CESTAS BÁSICAS PARA FAMÍLIAS EM SITUAÇÃO DE VULNERABILIDADE SOCIAL",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "AQUISIÇÃO DE CESTAS BÁSICAS PARA FAMÍLIAS EM SITUAÇÃO DE VULNERABILIDADE SOCIAL",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 58900,
+    "valorTotalEstimado": 58900
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 30,
+  "abertura": "2026-11-05",
+  "homologacao": "2026-11-09",
+  "prazoInicial": "2026-10-28",
+  "prazoFinal": "2026-11-05",
+  "modalidade": "Dispensa Pequeno Valor",
+  "numeroModalidade": 4,
+  "situacao": "Encerrada",
+  "valorEstimado": 13392,
+  "valorHomologado": 12400,
+  "objetivo": "AQUISIÇÃO DE CESTAS BÁSICAS - COMPLEMENTAÇÃO",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "AQUISIÇÃO DE CESTAS BÁSICAS - COMPLEMENTAÇÃO",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 12400,
+    "valorTotalEstimado": 12400
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 31,
+  "abertura": "2026-11-17",
+  "homologacao": "2026-11-18",
+  "prazoInicial": "2026-11-09",
+  "prazoFinal": "2026-11-17",
+  "modalidade": "Dispensa Pequeno Valor",
+  "numeroModalidade": 5,
+  "situacao": "Encerrada",
+  "valorEstimado": 19872,
+  "valorHomologado": 18400,
+  "objetivo": "LOCAÇÃO DE SONORIZAÇÃO E ILUMINAÇÃO PARA O ENCONTRO MUNICIPAL DE CORAIS",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "LOCAÇÃO DE SONORIZAÇÃO E ILUMINAÇÃO PARA O ENCONTRO MUNICIPAL DE CORAIS",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 18400,
+    "valorTotalEstimado": 18400
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 32,
+  "abertura": "2026-11-24",
+  "homologacao": "2026-11-25",
+  "prazoInicial": "2026-11-16",
+  "prazoFinal": "2026-11-24",
+  "modalidade": "Dispensa Pequeno Valor",
+  "numeroModalidade": 6,
+  "situacao": "Encerrada",
+  "valorEstimado": 19386,
+  "valorHomologado": 17950,
+  "objetivo": "LOCAÇÃO DE SONORIZAÇÃO E ILUMINAÇÃO PARA O NATAL ILUMINADO",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "LOCAÇÃO DE SONORIZAÇÃO E ILUMINAÇÃO PARA O NATAL ILUMINADO",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 17950,
+    "valorTotalEstimado": 17950
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 33,
+  "abertura": "2026-12-01",
+  "homologacao": "2026-12-02",
+  "prazoInicial": "2026-11-23",
+  "prazoFinal": "2026-12-01",
+  "modalidade": "Dispensa Pequeno Valor",
+  "numeroModalidade": 7,
+  "situacao": "Encerrada",
+  "valorEstimado": 20844,
+  "valorHomologado": 19300,
+  "objetivo": "LOCAÇÃO DE SONORIZAÇÃO E ILUMINAÇÃO PARA O FESTIVAL LITERÁRIO (FLAG)",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "LOCAÇÃO DE SONORIZAÇÃO E ILUMINAÇÃO PARA O FESTIVAL LITERÁRIO (FLAG)",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 19300,
+    "valorTotalEstimado": 19300
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 34,
+  "abertura": "2026-12-08",
+  "homologacao": "2026-12-09",
+  "prazoInicial": "2026-11-30",
+  "prazoFinal": "2026-12-08",
+  "modalidade": "Dispensa Pequeno Valor",
+  "numeroModalidade": 8,
+  "situacao": "Encerrada",
+  "valorEstimado": 18144,
+  "valorHomologado": 16800,
+  "objetivo": "LOCAÇÃO DE SONORIZAÇÃO E ILUMINAÇÃO PARA O ANIVERSÁRIO DO MUNICÍPIO",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "LOCAÇÃO DE SONORIZAÇÃO E ILUMINAÇÃO PARA O ANIVERSÁRIO DO MUNICÍPIO",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 16800,
+    "valorTotalEstimado": 16800
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 29,
+  "abertura": "2026-11-03",
+  "homologacao": "2026-11-05",
+  "prazoInicial": "2026-10-26",
+  "prazoFinal": "2026-11-03",
+  "modalidade": "Dispensa Pequeno Valor",
+  "numeroModalidade": 9,
+  "situacao": "Encerrada",
+  "valorEstimado": 41688,
+  "valorHomologado": 38600,
+  "objetivo": "AQUISIÇÃO DE DECORAÇÃO NATALINA COM ILUMINAÇÃO DE LED PARA PRAÇAS E PRÉDIOS PÚBLICOS",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "AQUISIÇÃO DE DECORAÇÃO NATALINA COM ILUMINAÇÃO DE LED PARA PRAÇAS E PRÉDIOS PÚBLICOS",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 38600,
+    "valorTotalEstimado": 38600
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 35,
+  "abertura": "2026-11-10",
+  "homologacao": "2026-11-16",
+  "prazoInicial": "2026-11-02",
+  "prazoFinal": "2026-11-10",
+  "modalidade": "Inexigibilidade",
+  "numeroModalidade": 3,
+  "situacao": "Encerrada",
+  "valorEstimado": 105840,
+  "valorHomologado": 98000,
+  "objetivo": "CONTRATAÇÃO DE SHOW ARTÍSTICO PARA A COMEMORAÇÃO DO ANIVERSÁRIO DO MUNICÍPIO EM 15 DE DEZEMBRO",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "CONTRATAÇÃO DE SHOW ARTÍSTICO PARA A COMEMORAÇÃO DO ANIVERSÁRIO DO MUNICÍPIO EM 15 DE DEZEMBRO",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 98000,
+    "valorTotalEstimado": 98000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 22,
+  "abertura": "2026-05-19",
+  "homologacao": "2026-06-03",
+  "prazoInicial": "2026-05-11",
+  "prazoFinal": "2026-05-19",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 16,
+  "situacao": "Encerrada",
+  "valorEstimado": 739800,
+  "valorHomologado": 685000,
+  "objetivo": "AQUISIÇÃO DE CAMINHÃO BASCULANTE 0 KM PARA A SECRETARIA DE OBRAS (EMENDA PARLAMENTAR)",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "AQUISIÇÃO DE CAMINHÃO BASCULANTE 0 KM PARA A SECRETARIA DE OBRAS (EMENDA PARLAMENTAR)",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 685000,
+    "valorTotalEstimado": 685000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 23,
+  "abertura": "2026-06-09",
+  "homologacao": "2026-06-24",
+  "prazoInicial": "2026-06-01",
+  "prazoFinal": "2026-06-09",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 17,
+  "situacao": "Encerrada",
+  "valorEstimado": 312120,
+  "valorHomologado": 289000,
+  "objetivo": "AQUISIÇÃO DE AMBULÂNCIA TIPO A - SIMPLES REMOÇÃO",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "AQUISIÇÃO DE AMBULÂNCIA TIPO A - SIMPLES REMOÇÃO",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 289000,
+    "valorTotalEstimado": 289000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 25,
+  "abertura": "2026-07-07",
+  "homologacao": "2026-07-22",
+  "prazoInicial": "2026-06-29",
+  "prazoFinal": "2026-07-07",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 18,
+  "situacao": "Encerrada",
+  "valorEstimado": 645840,
+  "valorHomologado": 598000,
+  "objetivo": "AQUISIÇÃO DE RETROESCAVADEIRA 4X4 0 HORA",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "AQUISIÇÃO DE RETROESCAVADEIRA 4X4 0 HORA",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 598000,
+    "valorTotalEstimado": 598000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 36,
+  "abertura": "2026-03-16",
+  "homologacao": "2026-03-31",
+  "prazoInicial": "2026-03-08",
+  "prazoFinal": "2026-03-16",
+  "modalidade": "Pregão Eletrônico",
+  "numeroModalidade": 19,
+  "situacao": "Encerrada",
+  "valorEstimado": 442800,
+  "valorHomologado": 410000,
+  "objetivo": "AQUISIÇÃO DE MICRO-ÔNIBUS ESCOLAR COM ACESSIBILIDADE",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "AQUISIÇÃO DE MICRO-ÔNIBUS ESCOLAR COM ACESSIBILIDADE",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 410000,
+    "valorTotalEstimado": 410000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 37,
+  "abertura": "2026-06-16",
+  "homologacao": "2026-07-08",
+  "prazoInicial": "2026-06-08",
+  "prazoFinal": "2026-06-16",
+  "modalidade": "Concorrência Eletrônica",
+  "numeroModalidade": 5,
+  "situacao": "Encerrada",
+  "valorEstimado": 1250640,
+  "valorHomologado": 1158000,
+  "objetivo": "AMPLIAÇÃO DE ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL - QUATRO SALAS DE AULA E SANITÁRIOS",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "AMPLIAÇÃO DE ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL - QUATRO SALAS DE AULA E SANITÁRIOS",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 1158000,
+    "valorTotalEstimado": 1158000
+   }
+  ]
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroLicitacao": 28,
+  "abertura": "2026-10-14",
+  "homologacao": "2026-10-15",
+  "prazoInicial": "2026-10-06",
+  "prazoFinal": "2026-10-14",
+  "modalidade": "Dispensa Pequeno Valor",
+  "numeroModalidade": 10,
+  "situacao": "Encerrada",
+  "valorEstimado": 15822,
+  "valorHomologado": 14650,
+  "objetivo": "MANUTENÇÃO CORRETIVA DA AMBULÂNCIA DA SECRETARIA DE SAÚDE",
+  "listaItensxLicitacoes": [
+   {
+    "codigo": 1,
+    "descricao": "MANUTENÇÃO CORRETIVA DA AMBULÂNCIA DA SECRETARIA DE SAÚDE",
+    "quantidade": 1,
+    "unidade": "SV",
+    "valorUnitarioEstimado": 14650,
+    "valorTotalEstimado": 14650
+   }
+  ]
+ }
+]

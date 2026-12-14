@@ -1,0 +1,558 @@
+[
+ {
+  "id": null,
+  "re": "^(servicos?|prestacao|obra|conserto|instalacao|deslocamento|mao de obra|reforma|restauracao|limpeza de|ajuste|afericao|laudo|exames?|consultas?|internacao|curso|apresentacao|show|sonorizacao|transporte|dedetizacao|funilaria|prensagem|geometria|balanceamento|lubrificacao|auxilio|pagamento|cintilografia|espirometria|confeccao|manutencao|recapagem|retifica|solda|pintura de|recuperacao|horas?|locacao de (mao|maquina|caminhao|retro|escavadeira|trator|veiculo)|frete|assessoria|consultoria|elaboracao|execucao|fornecimento de mao|treinamento|oficina|palestra|capacitacao|monitoramento|hospedagem|diaria|inscricao|taxa|licenca|assinatura|plano|seguro|tratamento|procedimento|cirurgia|sessao|atendimento|exame|troca|aluguel de (salao|banheiro|palco|tenda|som)|locacao de banheiro|transmissao|decoracao|verificacao)\\b"
+ },
+ {
+  "id": "odonto",
+  "nome": "Material odontológico",
+  "re": "\\b(resina composta|ionomero|odontol|curativo alveolar|broca carbide|brocas? diamantada|anestesico|sugador|amalgama|obturador|forrador|fio dental|escova dental|creme dental)",
+  "busca": "dental instruments tray"
+ },
+ {
+  "id": "gas",
+  "nome": "Gás em cilindro",
+  "re": "^gas\\b|\\bglp\\b|\\bbotijao|\\bacetileno|\\bregulador de gas|\\bmistura .*solda|\\bargonio|\\bco2\\b",
+  "busca": "gas cylinders"
+ },
+ {
+  "id": "informatica",
+  "nome": "Peças de informática",
+  "re": "\\b(hdd?|ssd|memoria ram|pendrive|pen drive|mouse|teclado|nobreak|estabilizador)\\b",
+  "busca": "hard disk drive"
+ },
+ {
+  "id": "carrinho-mao",
+  "nome": "Carrinho de mão",
+  "re": "carrinho de mao",
+  "busca": "wheelbarrow"
+ },
+ {
+  "id": "conexao-pvc",
+  "nome": "Conexões de PVC",
+  "re": "\\b(luvas?|joelhos?|te|tes|bucha de reducao|bucha reducao|curvas?|cap|adaptador|uniao|registro|plug|niple|reducao)\\b.*(\\d ?mm|pvc|sold|sol\\.|esgoto|hidraul|rosc|\\d/\\d|\\d ?x ?\\d|\\d{2}$)|\\bjoelhos?\\b",
+  "busca": "PVC pipe fittings"
+ },
+ {
+  "id": "cano-pvc",
+  "nome": "Canos de PVC",
+  "re": "\\b(canos?|tubos?)\\b.*(pvc|esgoto|sold|\\d ?mm|dn ?\\d)|\\bcanos?\\b",
+  "busca": "PVC pipes stack"
+ },
+ {
+  "id": "tubo-concreto",
+  "nome": "Tubos de concreto",
+  "re": "\\btubos? de concreto",
+  "busca": "concrete culvert pipes"
+ },
+ {
+  "id": "mangueira",
+  "nome": "Mangueira",
+  "re": "\\bmangueiras?\\b|\\bmanga (preta|poli|p/|\\d)",
+  "busca": "black polyethylene irrigation pipe coil"
+ },
+ {
+  "id": "luva-epi",
+  "nome": "Luvas de proteção",
+  "re": "\\bluvas? (nitril|de procedimento|de latex|latex|em vinil|vinil|de raspa|raspa|de vaqueta|pigmentada|de borracha|tatica)",
+  "busca": "work gloves"
+ },
+ {
+  "id": "parafuso",
+  "nome": "Parafusos",
+  "re": "\\bparafusos?\\b",
+  "busca": "screws bolts hardware"
+ },
+ {
+  "id": "porca",
+  "nome": "Porcas e arruelas",
+  "re": "\\b(porcas?|arruelas?)\\b",
+  "busca": "nuts and washers"
+ },
+ {
+  "id": "bucha-parede",
+  "nome": "Buchas de fixação",
+  "re": "\\bbuchas? (para tijolo|n[ou]?|n°|nº|\\d|expansiva|de nylon|plastica)",
+  "busca": "wall plugs anchors"
+ },
+ {
+  "id": "prego",
+  "nome": "Pregos",
+  "re": "\\bpregos?\\b",
+  "busca": "nails pile"
+ },
+ {
+  "id": "broca",
+  "nome": "Brocas",
+  "re": "\\bbrocas?\\b(?!.*(carbide|diamantada|odont))",
+  "busca": "drill bits set"
+ },
+ {
+  "id": "disco-freio",
+  "nome": "Disco de freio",
+  "re": "\\bdiscos? de freio|\\bpastilhas? de freio|\\blonas? de freio",
+  "busca": "brake disc"
+ },
+ {
+  "id": "disco-corte",
+  "nome": "Disco de corte",
+  "re": "\\bdiscos?\\b",
+  "busca": "cutting disc angle grinder"
+ },
+ {
+  "id": "lixa",
+  "nome": "Lixas",
+  "re": "\\blixas?\\b",
+  "busca": "sandpaper sheets"
+ },
+ {
+  "id": "tinta",
+  "nome": "Tinta",
+  "re": "\\b(tintas?|esmalte|verniz|fundo preparador|selador|massa acrilica|textura|zarcao)\\b(?!.*(epson|impressora|carimbo))|\\bextra esm",
+  "busca": "paint cans"
+ },
+ {
+  "id": "rolo-pintura",
+  "nome": "Rolo de pintura",
+  "re": "\\brolos? (de la|la|de espuma|de pele|medio|microfibra|espuma|\\d)|^rolos?$|\\bmini rolo|\\bsuporte para rolo|\\bcabo para rolo|\\bbandeja para pintura",
+  "busca": "paint roller"
+ },
+ {
+  "id": "pincel",
+  "nome": "Pincéis",
+  "re": "^(?!cola).*\\b(pinceis|pincel|trinchas?|broxas?)\\b",
+  "busca": "paint brushes"
+ },
+ {
+  "id": "solvente",
+  "nome": "Solvente",
+  "re": "\\b(solvente|aguarras|thinner|removedor)\\b",
+  "busca": "paint thinner can"
+ },
+ {
+  "id": "fita",
+  "nome": "Fitas",
+  "re": "\\bfitas? (isolante|crepe|veda|zebrada|adesiva|silver|dupla|de demarcacao)|\\bfita\\b",
+  "busca": "electrical tape rolls"
+ },
+ {
+  "id": "cola",
+  "nome": "Cola",
+  "re": "\\b(colas?|adesivo plastico|silicone)\\b",
+  "busca": "glue tube"
+ },
+ {
+  "id": "luminaria",
+  "nome": "Luminária",
+  "re": "\\b(globo de vidro|lustres?|luminarias?|arandelas?|plafon|spot)\\b",
+  "busca": "ceiling light fixture"
+ },
+ {
+  "id": "lampada",
+  "nome": "Lâmpadas",
+  "re": "\\blampadas?\\b",
+  "busca": "LED light bulb"
+ },
+ {
+  "id": "refletor",
+  "nome": "Refletor",
+  "re": "\\brefletor",
+  "busca": "LED floodlight"
+ },
+ {
+  "id": "tela-arame",
+  "nome": "Tela e arame",
+  "re": "\\btela (fachanet|viveiro|soldad|soldavel|alambrado|de arame|galvanizada)|\\barames?\\b|\\bmourao",
+  "busca": "wire mesh fence roll"
+ },
+ {
+  "id": "cabo-eletrico",
+  "nome": "Fios e cabos elétricos",
+  "re": "^(fios?|cabos?) (cabo|pp|flex|\\d|eletric|multip|de cobre|paralelo)|\\bmetro fio|\\bfio (cabo|\\d|flex|eletric)",
+  "busca": "electrical cable coil"
+ },
+ {
+  "id": "cabo-hdmi",
+  "nome": "Cabo de vídeo/rede",
+  "re": "\\bcabos? (hdmi|de rede|rede|usb|vga|utp)|\\bconector rj",
+  "busca": "HDMI cable"
+ },
+ {
+  "id": "disjuntor",
+  "nome": "Disjuntor",
+  "re": "\\bdisjuntor",
+  "busca": "circuit breakers panel"
+ },
+ {
+  "id": "tomada",
+  "nome": "Tomada e interruptor",
+  "re": "\\b(tomadas?|interruptor|modulo tomada|plugues?|espelho \\dx\\d|caixa de sobrepor|caixa de passagem)\\b",
+  "busca": "electrical outlet socket"
+ },
+ {
+  "id": "bateria",
+  "nome": "Bateria",
+  "re": "^baterias?\\b|\\bbateria \\d+ ?a",
+  "busca": "car battery"
+ },
+ {
+  "id": "filtro",
+  "nome": "Filtro de veículo",
+  "re": "\\b(filtros?|elemento (filtrante|de ar|de filtro))\\b(?!.*pistola)",
+  "busca": "oil filter automotive"
+ },
+ {
+  "id": "oleo",
+  "nome": "Óleo lubrificante",
+  "re": "\\b(oleo|lubrificante|graxa)\\b(?!.*(soja|diesel|odont))",
+  "busca": "motor oil bottles"
+ },
+ {
+  "id": "combustivel",
+  "nome": "Combustível",
+  "re": "\\b(diesel|gasolina|etanol)\\b",
+  "busca": "fuel pump nozzle"
+ },
+ {
+  "id": "arla",
+  "nome": "Arla 32",
+  "re": "\\barla\\b",
+  "busca": "AdBlue"
+ },
+ {
+  "id": "pneu",
+  "nome": "Pneus",
+  "re": "^pneus?\\b|\\bpneu \\d|\\bcamaras? de ar",
+  "busca": "truck tires"
+ },
+ {
+  "id": "abracadeira",
+  "nome": "Abraçadeiras",
+  "re": "\\babracadeira",
+  "busca": "hose clamps"
+ },
+ {
+  "id": "lona",
+  "nome": "Lona",
+  "re": "\\blonas?\\b(?!.*impress)",
+  "busca": "black plastic tarpaulin"
+ },
+ {
+  "id": "cimento",
+  "nome": "Cimento",
+  "re": "^(?!misturador).*\\b(cimento|argamassa|cal hidratada|rejunte)\\b(?!.*(obturador|forrador|ionomero|odont))",
+  "busca": "cement bags"
+ },
+ {
+  "id": "areia-brita",
+  "nome": "Areia e brita",
+  "re": "\\b(areia|brita|pedra britada|saibro|cascalho|po de brita|rachao)\\b",
+  "busca": "crushed stone gravel pile"
+ },
+ {
+  "id": "tijolo",
+  "nome": "Tijolos e blocos",
+  "re": "\\b(tijolos?|blocos? de concreto|blocos? estrutura|paver|pavers|bloquete)\\b",
+  "busca": "bricks stack"
+ },
+ {
+  "id": "telha",
+  "nome": "Telhas",
+  "re": "\\b(telhas?|fibrocimento|cumeeira)\\b",
+  "busca": "roof tiles"
+ },
+ {
+  "id": "asfalto",
+  "nome": "Asfalto",
+  "re": "\\b(asfalt|cbuq|emulsao)",
+  "busca": "asphalt road paving"
+ },
+ {
+  "id": "madeira",
+  "nome": "Madeira",
+  "re": "\\b(tabuas?|caibros?|vigas?|ripas?|compensado|sarrafo|pranchas?|eucalipto)\\b",
+  "busca": "lumber planks stack"
+ },
+ {
+  "id": "porta",
+  "nome": "Porta",
+  "re": "^portas? (semi|de madeira|de aluminio|\\d)",
+  "busca": "wooden door"
+ },
+ {
+  "id": "fechadura",
+  "nome": "Fechadura",
+  "re": "\\b(fechaduras?|macanetas?|dobradicas?)\\b",
+  "busca": "door lock handle"
+ },
+ {
+  "id": "cadeado",
+  "nome": "Cadeado",
+  "re": "\\bcadeados?\\b",
+  "busca": "padlock"
+ },
+ {
+  "id": "torneira",
+  "nome": "Torneira",
+  "re": "\\b(torneiras?|chuveiro|sifao|engate flexivel|valvula de descarga|caixa de descarga|assento sanitario|vaso sanitario)\\b",
+  "busca": "faucet tap"
+ },
+ {
+  "id": "espelho",
+  "nome": "Espelho",
+  "re": "^espelhos? (lapidado|\\d)",
+  "busca": "wall mirror"
+ },
+ {
+  "id": "trofeu",
+  "nome": "Troféus e medalhas",
+  "re": "\\b(trofeus?|medalhas?)\\b",
+  "busca": "trophy cups"
+ },
+ {
+  "id": "uniforme",
+  "nome": "Uniforme esportivo",
+  "re": "\\b(camisetas?|camisas?|conjunto esportivo|uniformes?|calcoes|calcao|coletes?|agasalhos?|jaquetas?|bones?|meioes)\\b(?!.*refletiv)",
+  "busca": "football jerseys"
+ },
+ {
+  "id": "bola",
+  "nome": "Bola",
+  "re": "^bolas?\\b(?! decorativa)|\\bbolas? de (futsal|volei|futebol|basquete|handebol)",
+  "busca": "football ball grass"
+ },
+ {
+  "id": "mesa",
+  "nome": "Mesa",
+  "re": "^mesas?\\b",
+  "busca": "wooden table"
+ },
+ {
+  "id": "cadeira",
+  "nome": "Cadeira",
+  "re": "^cadeiras?\\b|\\blongarina",
+  "busca": "office chair"
+ },
+ {
+  "id": "toalha",
+  "nome": "Toalhas",
+  "re": "\\btoalhas?\\b",
+  "busca": "towels stack"
+ },
+ {
+  "id": "calendario",
+  "nome": "Calendário",
+  "re": "\\bcalendarios?\\b",
+  "busca": "desk calendar"
+ },
+ {
+  "id": "papel",
+  "nome": "Papel",
+  "re": "\\b(papel (a4|sulfite|oficio)|resmas?)\\b",
+  "busca": "ream of paper"
+ },
+ {
+  "id": "caderno",
+  "nome": "Cadernos",
+  "re": "\\bcadernos?\\b",
+  "busca": "school notebooks"
+ },
+ {
+  "id": "toner",
+  "nome": "Toner",
+  "re": "\\b(toner|cartuchos?|refil de tinta)\\b",
+  "busca": "toner cartridge"
+ },
+ {
+  "id": "computador",
+  "nome": "Computador",
+  "re": "\\b(computador|notebook|desktop|microcomputador|all in one|tablet)\\b",
+  "busca": "laptop computer"
+ },
+ {
+  "id": "monitor",
+  "nome": "Monitor e TV",
+  "re": "\\b(monitor|televisor|smart ?tv|tv \\d)\\b(?!.*pipoca)",
+  "busca": "computer monitor"
+ },
+ {
+  "id": "impressora",
+  "nome": "Impressora",
+  "re": "\\bimpressora",
+  "busca": "office printer"
+ },
+ {
+  "id": "roteador",
+  "nome": "Equipamento de rede",
+  "re": "\\b(roteador|switch|access point|repetidor)\\b",
+  "busca": "wifi router"
+ },
+ {
+  "id": "camera",
+  "nome": "Câmera",
+  "re": "^cameras?\\b|\\bcamera (ip|de seguranca|bullet|dome)",
+  "busca": "security camera"
+ },
+ {
+  "id": "oxigenio",
+  "nome": "Oxigênio",
+  "re": "\\boxigenio\\b",
+  "busca": "oxygen cylinders"
+ },
+ {
+  "id": "limpeza",
+  "nome": "Produtos de limpeza",
+  "re": "\\b(detergente|desinfetante|agua sanitaria|sabao|alcool (em gel|\\d|liquido)|papel higienico|papel toalha|sacos? (de|para) lixo|limpador|lustra|cera liquida|esponja|pano de chao|multiuso)\\b",
+  "busca": "cleaning products bottles"
+ },
+ {
+  "id": "vassoura",
+  "nome": "Vassoura e rodo",
+  "re": "^(vassouras?|rodos?|pa de lixo)\\b",
+  "busca": "broom"
+ },
+ {
+  "id": "lixeira",
+  "nome": "Lixeira",
+  "re": "\\b(lixeiras?|conjunto de lixeiras|conteiner)\\b",
+  "busca": "recycling bins"
+ },
+ {
+  "id": "ferramenta",
+  "nome": "Ferramentas manuais",
+  "re": "\\b(enxadas?|enxadao|foices?|marretas?|martelos?|formao|chaves? de (fenda|boca|roda)|alicates?|serrotes?|picaretas?|ancinhos?|cavadeira|trena|nivel de bolha|espatula|desempenadeira|colher de pedreiro)\\b|^pas?\\b",
+  "busca": "hand tools"
+ },
+ {
+  "id": "rocadeira",
+  "nome": "Roçadeira e motosserra",
+  "re": "\\b(rocadeira|motosserra|fio de nylon|carretel)\\b",
+  "busca": "brush cutter"
+ },
+ {
+  "id": "corrente",
+  "nome": "Corrente",
+  "re": "^correntes?\\b",
+  "busca": "steel chain"
+ },
+ {
+  "id": "corda",
+  "nome": "Corda",
+  "re": "^cordas?\\b|\\bcorda de",
+  "busca": "rope coil"
+ },
+ {
+  "id": "extintor",
+  "nome": "Extintor",
+  "re": "\\bextintor",
+  "busca": "fire extinguisher"
+ },
+ {
+  "id": "epi",
+  "nome": "Equipamento de proteção",
+  "re": "\\b(capacetes?|botinas?|oculos de protecao|protetor auricular|colete refletivo|perneira|mascara pff)\\b",
+  "busca": "personal protective equipment"
+ },
+ {
+  "id": "inflavel",
+  "nome": "Brinquedo inflável",
+  "re": "\\b(toboga|inflav|cama elastica|piscina de bolinha|pula pula|brinquedo de quadra|escorregador)",
+  "busca": "inflatable bounce slide"
+ },
+ {
+  "id": "pipoca",
+  "nome": "Pipoca",
+  "re": "\\bpipoca",
+  "busca": "popcorn machine"
+ },
+ {
+  "id": "algodao-doce",
+  "nome": "Algodão-doce",
+  "re": "algodao doce",
+  "busca": "cotton candy"
+ },
+ {
+  "id": "chimarrao",
+  "nome": "Chimarrão",
+  "re": "\\b(cuias?|chimarrao|erva.mate|bomba de chimarrao)\\b",
+  "busca": "chimarrão cuia"
+ },
+ {
+  "id": "alimento",
+  "nome": "Alimentos",
+  "re": "^(arroz|feijao|carne|leite|frango|bananas?|macas?|laranjas?|paes|pao|acucar|cafe|farinha|oleo de soja|biscoitos?|bolachas?|ovos?|queijo|iogurte|suco|frutas?|verduras?|tomates?|batatas?|cebolas?|alfaces?|mandioca|macarrao|margarina|sal refinado|achocolatado|polpa)\\b",
+  "busca": "groceries vegetables fruits"
+ },
+ {
+  "id": "refeicao",
+  "nome": "Refeições e lanches",
+  "re": "\\b(refeicoes|refeicao|marmitex|marmitas?|lanches?|almoco|jantar|coffee break|buffet|kit lanche|salgados?|bolos?|cucas?|churrasco)\\b",
+  "busca": "plate of food meal"
+ },
+ {
+  "id": "medicamento",
+  "nome": "Medicamentos",
+  "re": "\\b(comprimidos?|capsulas?|ampolas?|medicamentos?|xarope|pomada|soro fisiologico)\\b",
+  "busca": "medicine pills blister"
+ },
+ {
+  "id": "sinalizacao",
+  "nome": "Placa de sinalização",
+  "re": "placas? de sinalizacao|\\bcones? de sinalizacao|\\bcavalete de sinalizacao",
+  "busca": "road traffic signs"
+ },
+ {
+  "id": "pneu-ferramenta-veiculo",
+  "nome": "Peças de veículo",
+  "re": "\\b(amortecedor|pastilha|rolamento|retentor|correia|embreagem|junta|vela de ignicao|radiador|bomba d.?agua|terminal de direcao|pivo|coxim|cruzeta|mola|platô|plato|homocinetica|parachoque|para.?brisa|retrovisor|farol|lanterna traseira)\\b",
+  "busca": "car parts"
+ },
+ {
+  "id": "cozinha",
+  "nome": "Utensílios de cozinha",
+  "re": "^(pratos?|talheres|conjunto de talheres|panelas?|chaleira|formas? de|copos?|xicaras?|garrafas? termica|jarras?|bacias?|travessas?|canecas?)\\b",
+  "busca": "kitchen utensils"
+ },
+ {
+  "id": "movel",
+  "nome": "Móveis",
+  "re": "^(armarios?|prateleiras?|estantes?|arquivo de aco|gaveteiros?|balcao|roupeiro|rack)\\b",
+  "busca": "office cabinet shelves"
+ },
+ {
+  "id": "metal",
+  "nome": "Ferro e aço",
+  "re": "^(chapas?|barra chata|cantoneiras?|perfil|metalon|vergalhao|vergalhoes|trelica|ferro|tubo galvanizado|tubo industrial|estrutura metalica)\\b",
+  "busca": "steel rebar bundle"
+ },
+ {
+  "id": "som",
+  "nome": "Som",
+  "re": "\\b(caixa de som|caixas? acustica|microfones?|mesa de som|amplificador)\\b",
+  "busca": "loudspeaker"
+ },
+ {
+  "id": "livro",
+  "nome": "Livros",
+  "re": "\\b(livros?|apostilas?)\\b",
+  "busca": "stack of books"
+ },
+ {
+  "id": "adubo",
+  "nome": "Adubo",
+  "re": "\\b(adubo|fertilizante|calcario|ureia|substrato)\\b",
+  "busca": "fertilizer bags"
+ },
+ {
+  "id": "semente",
+  "nome": "Sementes",
+  "re": "\\bsementes?\\b|\\bmudas?\\b",
+  "busca": "grass seeds"
+ },
+ {
+  "id": "brinquedo",
+  "nome": "Brinquedos e jogos",
+  "re": "\\b(brinquedos? (pedagogic|educativ)|jogos? (pedagogic|educativ|de domino|de xadrez|de dama)|quebra.cabeca|bonecas?|baralho|domino|xadrez|overball|bambole)\\b",
+  "busca": "educational toys"
+ }
+]

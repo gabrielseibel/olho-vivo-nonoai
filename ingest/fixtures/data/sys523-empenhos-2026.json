@@ -1,0 +1,4241 @@
+[
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 1,
+  "valor": 133490.98,
+  "cpfCnpj": "45331811000104",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "EMPENHO REF. RATEIO DE CONSULTAS E EXAMES ESPECIALIZADOS - CONSÓRCIO INTERMUNICIPAL - JANEIRO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 2,
+  "valor": 22000,
+  "cpfCnpj": "92799763000167",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DOS SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA - JANEIRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 3,
+  "valor": 720000,
+  "cpfCnpj": "19448557000115",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO GLOBAL - COLETA, TRANSPORTE E DESTINAÇÃO FINAL DE RESÍDUOS SÓLIDOS URBANOS - EXERCÍCIO 2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 4,
+  "valor": 221002.29,
+  "cpfCnpj": "86624241000124",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "CONTRATUALIZAÇÃO HOSPITALAR - ATENDIMENTOS DE URGÊNCIA E INTERNAÇÕES DE MUNÍCIPES - JANEIRO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 5,
+  "valor": 75720.53,
+  "cpfCnpj": "18462741000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FORNECIMENTO DE ENERGIA ELÉTRICA PARA PRÉDIOS PÚBLICOS E ILUMINAÇÃO PÚBLICA - JANEIRO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 6,
+  "valor": 75937.81,
+  "cpfCnpj": "46246308000118",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. plantões médicos na UBS central conforme credenciamento - janeiro"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 7,
+  "valor": 7000,
+  "cpfCnpj": "21514938000104",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ASSESSORIA JURÍDICA ESPECIALIZADA - JANEIRO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 8,
+  "valor": 3536.99,
+  "cpfCnpj": "56863105000126",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "SERVIÇOS DE TELEFONIA FIXA E INTERNET - JANEIRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 9,
+  "valor": 120,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 10,
+  "valor": 14450.22,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE ÓLEO DIESEL S10 - SALDO DA ATA DE REGISTRO DE PREÇOS 2025"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 11,
+  "valor": 29313.35,
+  "cpfCnpj": "95307836000143",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "TRANSPORTE DE PACIENTES PARA CONSULTAS E EXAMES EM ERECHIM, PASSO FUNDO E PORTO ALEGRE - JANEIRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 12,
+  "valor": 180,
+  "cpfCnpj": "37561393441",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA TRATAMENTO ONCOLÓGICO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 13,
+  "valor": 10572.15,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. aquisição de Óleo Díesel  S10 para Secretaria da Saúde."
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 14,
+  "valor": 90,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 15,
+  "valor": 180,
+  "cpfCnpj": "25755071227",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 16,
+  "valor": 260,
+  "cpfCnpj": "83743639187",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA CAXIAS DO SUL - VISITA TÉCNICA E CAPACITAÇÃO EM GESTÃO DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 17,
+  "valor": 1125848.94,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES MUNICIPAIS - COMPETÊNCIA 01/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 18,
+  "valor": 322691.48,
+  "cpfCnpj": "",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES DA SAÚDE - COMPETÊNCIA 01/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 19,
+  "valor": 215406.17,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ENCARGOS PATRONAIS SOBRE A FOLHA - COMPETÊNCIA 01/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 20,
+  "valor": 390,
+  "cpfCnpj": "37561393441",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - TRANSPORTE DE PACIENTE PARA CONSULTA ESPECIALIZADA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 21,
+  "valor": 390,
+  "cpfCnpj": "89453839619",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - ENTREGA DE DOCUMENTOS E AUDIÊNCIA NO TCE-RS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 22,
+  "valor": 120,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - REUNIÃO NA ASSOCIAÇÃO REGIONAL DE MUNICÍPIOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 23,
+  "valor": 72600,
+  "cpfCnpj": "57549650000103",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Educação",
+  "descricao": "AQUISIÇÃO DE MATERIAL ESCOLAR E DIDÁTICO PARA AS ESCOLAS MUNICIPAIS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 24,
+  "valor": 130,
+  "cpfCnpj": "31921223444",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA CAXIAS DO SUL - VISITA TÉCNICA E CAPACITAÇÃO EM GESTÃO DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 25,
+  "valor": 9225.1,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 26,
+  "valor": 12804.97,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE ÓLEO DIESEL S10 - SALDO DA ATA DE REGISTRO DE PREÇOS 2025"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 27,
+  "valor": 120,
+  "cpfCnpj": "58088371920",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 28,
+  "valor": 146004.15,
+  "cpfCnpj": "45331811000104",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "EMPENHO REF. RATEIO DE CONSULTAS E EXAMES ESPECIALIZADOS - CONSÓRCIO INTERMUNICIPAL - FEVEREIRO/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 29,
+  "valor": 36056.47,
+  "cpfCnpj": "49613182000166",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "AQUISIÇÃO DE MEDICAMENTOS CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 30,
+  "valor": 148835.65,
+  "cpfCnpj": "83901347000136",
+  "fonteRecurso": "Transferências do FUNDEB - 70%",
+  "descricao": "TRANSPORTE ESCOLAR DOS ALUNOS DA REDE PÚBLICA - ROTAS 1 A 6 - FEVEREIRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 31,
+  "valor": 390,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - REUNIÃO NA SECRETARIA ESTADUAL DA SAÚDE"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 32,
+  "valor": 212985.86,
+  "cpfCnpj": "86624241000124",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "CONTRATUALIZAÇÃO HOSPITALAR - ATENDIMENTOS DE URGÊNCIA E INTERNAÇÕES DE MUNÍCIPES - FEVEREIRO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 33,
+  "valor": 75419.6,
+  "cpfCnpj": "18462741000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FORNECIMENTO DE ENERGIA ELÉTRICA PARA PRÉDIOS PÚBLICOS E ILUMINAÇÃO PÚBLICA - FEVEREIRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 34,
+  "valor": 22000,
+  "cpfCnpj": "92799763000167",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DOS SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA - FEVEREIRO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 35,
+  "valor": 60,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 36,
+  "valor": 10200,
+  "cpfCnpj": "95307267000136",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE HORTIFRUTIGRANJEIROS DA AGRICULTURA FAMILIAR - PNAE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 37,
+  "valor": 7000,
+  "cpfCnpj": "21514938000104",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ASSESSORIA JURÍDICA ESPECIALIZADA - FEVEREIRO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 38,
+  "valor": 390,
+  "cpfCnpj": "83743639187",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - REUNIÃO NA SECRETARIA ESTADUAL DA SAÚDE"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 39,
+  "valor": 75902.33,
+  "cpfCnpj": "46246308000118",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. plantões médicos na UBS central conforme credenciamento - fevereiro"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 40,
+  "valor": 3684.26,
+  "cpfCnpj": "56863105000126",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "SERVIÇOS DE TELEFONIA FIXA E INTERNET - FEVEREIRO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 41,
+  "valor": 28181.11,
+  "cpfCnpj": "95307836000143",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "TRANSPORTE DE PACIENTES PARA CONSULTAS E EXAMES EM ERECHIM, PASSO FUNDO E PORTO ALEGRE - FEVEREIRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 42,
+  "valor": 120,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - REUNIÃO NA ASSOCIAÇÃO REGIONAL DE MUNICÍPIOS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 43,
+  "valor": 180,
+  "cpfCnpj": "61517029762",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - CAPACITAÇÃO REGIONAL DE PROFESSORES"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 44,
+  "valor": 12198.02,
+  "cpfCnpj": "73138376000132",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 45,
+  "valor": 19170.47,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 46,
+  "valor": 9914.46,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. aquisição de Óleo Díesel  S10 para Secretaria da Saúde."
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 47,
+  "valor": 180,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 48,
+  "valor": 780,
+  "cpfCnpj": "58088371920",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA PORTO ALEGRE - ENTREGA DE DOCUMENTOS E AUDIÊNCIA NO TCE-RS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 49,
+  "valor": 1127457.34,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES MUNICIPAIS - COMPETÊNCIA 02/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 50,
+  "valor": 330205.62,
+  "cpfCnpj": "",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES DA SAÚDE - COMPETÊNCIA 02/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 51,
+  "valor": 28108.57,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 52,
+  "valor": 120,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 53,
+  "valor": 216049.31,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ENCARGOS PATRONAIS SOBRE A FOLHA - COMPETÊNCIA 02/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 54,
+  "valor": 780,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA PORTO ALEGRE - TRANSPORTE DE PACIENTE PARA CONSULTA ESPECIALIZADA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 55,
+  "valor": 26133.89,
+  "cpfCnpj": "83599208000105",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "AQUISIÇÃO DE MATERIAL HOSPITALAR E INSUMOS PARA A UBS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 56,
+  "valor": 18109.85,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PNEUS PARA O CAMINHÃO DA COLETA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 57,
+  "valor": 120,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - REUNIÃO NA ASSOCIAÇÃO REGIONAL DE MUNICÍPIOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 58,
+  "valor": 12677.99,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 59,
+  "valor": 18953.26,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA MUNICIPAL CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 60,
+  "valor": 145960.49,
+  "cpfCnpj": "45331811000104",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "EMPENHO REF. RATEIO DE CONSULTAS E EXAMES ESPECIALIZADOS - CONSÓRCIO INTERMUNICIPAL - MARÇO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 61,
+  "valor": 780,
+  "cpfCnpj": "75377779594",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA PORTO ALEGRE - REUNIÃO NA SECRETARIA ESTADUAL DA SAÚDE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 62,
+  "valor": 147681.31,
+  "cpfCnpj": "83901347000136",
+  "fonteRecurso": "Transferências do FUNDEB - 70%",
+  "descricao": "TRANSPORTE ESCOLAR DOS ALUNOS DA REDE PÚBLICA - ROTAS 1 A 6 - MARÇO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 63,
+  "valor": 222520.53,
+  "cpfCnpj": "86624241000124",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "CONTRATUALIZAÇÃO HOSPITALAR - ATENDIMENTOS DE URGÊNCIA E INTERNAÇÕES DE MUNÍCIPES - MARÇO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 64,
+  "valor": 86365.41,
+  "cpfCnpj": "18462741000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FORNECIMENTO DE ENERGIA ELÉTRICA PARA PRÉDIOS PÚBLICOS E ILUMINAÇÃO PÚBLICA - MARÇO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 65,
+  "valor": 22000,
+  "cpfCnpj": "92799763000167",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DOS SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA - MARÇO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 66,
+  "valor": 7256.13,
+  "cpfCnpj": "34340139000102",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE MATERIAL DE EXPEDIENTE E SUPRIMENTOS DE INFORMÁTICA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 67,
+  "valor": 180,
+  "cpfCnpj": "75377779594",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - CAPACITAÇÃO REGIONAL DE PROFESSORES"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 68,
+  "valor": 780,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA PORTO ALEGRE - REUNIÃO NA SECRETARIA ESTADUAL DA SAÚDE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 69,
+  "valor": 17740.01,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 70,
+  "valor": 7000,
+  "cpfCnpj": "21514938000104",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ASSESSORIA JURÍDICA ESPECIALIZADA - MARÇO/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 71,
+  "valor": 90,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 72,
+  "valor": 75090.68,
+  "cpfCnpj": "46246308000118",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. plantões médicos na UBS central conforme credenciamento - março"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 73,
+  "valor": 4129.44,
+  "cpfCnpj": "56863105000126",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "SERVIÇOS DE TELEFONIA FIXA E INTERNET - MARÇO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 74,
+  "valor": 26624.34,
+  "cpfCnpj": "95307836000143",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "TRANSPORTE DE PACIENTES PARA CONSULTAS E EXAMES EM ERECHIM, PASSO FUNDO E PORTO ALEGRE - MARÇO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 75,
+  "valor": 27016.36,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA PARA CASCALHAMENTO DE ESTRADAS DO INTERIOR"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 76,
+  "valor": 390,
+  "cpfCnpj": "61517029762",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - CURSO DE CAPACITAÇÃO EM CONTABILIDADE PÚBLICA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 77,
+  "valor": 9687.81,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 78,
+  "valor": 60,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA ERECHIM - REUNIÃO NA ASSOCIAÇÃO REGIONAL DE MUNICÍPIOS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 79,
+  "valor": 9715.78,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. aquisição de Óleo Díesel  S10 para Secretaria da Saúde."
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 80,
+  "valor": 22699.81,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 81,
+  "valor": 17920.75,
+  "cpfCnpj": "83599208000105",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "AQUISIÇÃO DE MEDICAMENTOS CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 82,
+  "valor": 60,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA ERECHIM - RETIRADA DE PEÇAS PARA MÁQUINAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 83,
+  "valor": 30115.84,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA PARA CASCALHAMENTO DE ESTRADAS DO INTERIOR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 84,
+  "valor": 21268.08,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA DE RETROESCAVADEIRA PARA ABERTURA DE VALAS E BUEIROS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 85,
+  "valor": 15634.74,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PEÇAS E SERVIÇOS DE MANUTENÇÃO PARA A FROTA MUNICIPAL"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 86,
+  "valor": 120,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - RETIRADA DE PEÇAS PARA MÁQUINAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 87,
+  "valor": 1098762.3,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES MUNICIPAIS - COMPETÊNCIA 03/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 88,
+  "valor": 321624.79,
+  "cpfCnpj": "",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES DA SAÚDE - COMPETÊNCIA 03/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 89,
+  "valor": 1380,
+  "cpfCnpj": "89453839619",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA BRASÍLIA - AGENDA EM MINISTÉRIOS PARA CAPTAÇÃO DE RECURSOS E EMENDAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 90,
+  "valor": 24944.17,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA MUNICIPAL CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 91,
+  "valor": 223762.49,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ENCARGOS PATRONAIS SOBRE A FOLHA - COMPETÊNCIA 03/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 92,
+  "valor": 120,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - RETIRADA DE PEÇAS PARA MÁQUINAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 93,
+  "valor": 86900,
+  "cpfCnpj": "23684924000155",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Educação",
+  "descricao": "AQUISIÇÃO DE UNIFORMES ESCOLARES PARA ALUNOS DA EDUCAÇÃO INFANTIL E ENSINO FUNDAMENTAL"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 94,
+  "valor": 780,
+  "cpfCnpj": "61517029762",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA PORTO ALEGRE - REUNIÃO NA SECRETARIA ESTADUAL DA SAÚDE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 95,
+  "valor": 22356.67,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA Nº 1 PARA MANUTENÇÃO DE ESTRADAS VICINAIS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 96,
+  "valor": 27819.88,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 97,
+  "valor": 180,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA TRATAMENTO ONCOLÓGICO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 98,
+  "valor": 15421.39,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 99,
+  "valor": 390,
+  "cpfCnpj": "83743639187",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - CURSO DE CAPACITAÇÃO EM CONTABILIDADE PÚBLICA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 100,
+  "valor": 152539.4,
+  "cpfCnpj": "45331811000104",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "EMPENHO REF. RATEIO DE CONSULTAS E EXAMES ESPECIALIZADOS - CONSÓRCIO INTERMUNICIPAL - ABRIL/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 101,
+  "valor": 150150.68,
+  "cpfCnpj": "83901347000136",
+  "fonteRecurso": "Transferências do FUNDEB - 70%",
+  "descricao": "TRANSPORTE ESCOLAR DOS ALUNOS DA REDE PÚBLICA - ROTAS 1 A 6 - ABRIL"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 102,
+  "valor": 26073.91,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA DE RETROESCAVADEIRA PARA ABERTURA DE VALAS E BUEIROS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 103,
+  "valor": 31945.29,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 104,
+  "valor": 22000,
+  "cpfCnpj": "92799763000167",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DOS SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA - ABRIL"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 105,
+  "valor": 390,
+  "cpfCnpj": "37561393441",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - CURSO DE CAPACITAÇÃO EM CONTABILIDADE PÚBLICA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 106,
+  "valor": 206824.49,
+  "cpfCnpj": "86624241000124",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "CONTRATUALIZAÇÃO HOSPITALAR - ATENDIMENTOS DE URGÊNCIA E INTERNAÇÕES DE MUNÍCIPES - ABRIL/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 107,
+  "valor": 12800,
+  "cpfCnpj": "25381881000164",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DE TENDAS PARA A FESTA DO COLONO E DO MOTORISTA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 108,
+  "valor": 180,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA TRATAMENTO ONCOLÓGICO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 109,
+  "valor": 75123.32,
+  "cpfCnpj": "18462741000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FORNECIMENTO DE ENERGIA ELÉTRICA PARA PRÉDIOS PÚBLICOS E ILUMINAÇÃO PÚBLICA - ABRIL"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 110,
+  "valor": 14174.37,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PEÇAS E SERVIÇOS DE MANUTENÇÃO PARA A FROTA MUNICIPAL"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 111,
+  "valor": 10200,
+  "cpfCnpj": "95307267000136",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE HORTIFRUTIGRANJEIROS DA AGRICULTURA FAMILIAR - PNAE"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 112,
+  "valor": 77683.01,
+  "cpfCnpj": "46246308000118",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. plantões médicos na UBS central conforme credenciamento - abril"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 113,
+  "valor": 35687.26,
+  "cpfCnpj": "32341663000160",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "AQUISIÇÃO DE MEDICAMENTOS PARA A FARMÁCIA BÁSICA MUNICIPAL"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 114,
+  "valor": 29348.19,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PEDRA IRREGULAR PARA CALÇAMENTO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 115,
+  "valor": 7000,
+  "cpfCnpj": "21514938000104",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ASSESSORIA JURÍDICA ESPECIALIZADA - ABRIL/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 116,
+  "valor": 4283.44,
+  "cpfCnpj": "56863105000126",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "SERVIÇOS DE TELEFONIA FIXA E INTERNET - ABRIL"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 117,
+  "valor": 260,
+  "cpfCnpj": "58088371920",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA CAXIAS DO SUL - VISITA TÉCNICA E CAPACITAÇÃO EM GESTÃO DE OBRAS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 118,
+  "valor": 90,
+  "cpfCnpj": "61517029762",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA PASSO FUNDO - CAPACITAÇÃO REGIONAL DE PROFESSORES"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 119,
+  "valor": 410000,
+  "cpfCnpj": "40425111000161",
+  "fonteRecurso": "Transferências do FUNDEB - 70%",
+  "descricao": "AQUISIÇÃO DE MICRO-ÔNIBUS ESCOLAR COM ACESSIBILIDADE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 120,
+  "valor": 12684.94,
+  "cpfCnpj": "34340139000102",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE MATERIAL DE EXPEDIENTE E SUPRIMENTOS DE INFORMÁTICA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 121,
+  "valor": 29251.33,
+  "cpfCnpj": "95307836000143",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "TRANSPORTE DE PACIENTES PARA CONSULTAS E EXAMES EM ERECHIM, PASSO FUNDO E PORTO ALEGRE - ABRIL"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 122,
+  "valor": 23129.85,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 123,
+  "valor": 180,
+  "cpfCnpj": "61517029762",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA TRATAMENTO ONCOLÓGICO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 124,
+  "valor": 9533.05,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 125,
+  "valor": 10562.47,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. aquisição de Óleo Díesel  S10 para Secretaria da Saúde."
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 126,
+  "valor": 30565.68,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 127,
+  "valor": 130,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA CAXIAS DO SUL - VISITA TÉCNICA E CAPACITAÇÃO EM GESTÃO DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 128,
+  "valor": 15846.43,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA PARA SERVIÇOS NAS PROPRIEDADES RURAIS (PROGRAMA PATRULHA AGRÍCOLA)"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 129,
+  "valor": 120,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 130,
+  "valor": 1123560.75,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES MUNICIPAIS - COMPETÊNCIA 04/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 131,
+  "valor": 340402.03,
+  "cpfCnpj": "",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES DA SAÚDE - COMPETÊNCIA 04/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 132,
+  "valor": 32805.96,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PEDRA IRREGULAR PARA CALÇAMENTO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 133,
+  "valor": 120,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 134,
+  "valor": 217004.04,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ENCARGOS PATRONAIS SOBRE A FOLHA - COMPETÊNCIA 04/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 135,
+  "valor": 120,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 136,
+  "valor": 410000,
+  "cpfCnpj": "60158185000193",
+  "fonteRecurso": "Transferências de Convênios - Estado - Pavimentação",
+  "descricao": "PAVIMENTAÇÃO ASFÁLTICA EM CBUQ NA ESTRADA DA LINHA 04 - 1ª MEDIÇÃO - CONTRATO 12/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 137,
+  "valor": 26888.05,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 138,
+  "valor": 180,
+  "cpfCnpj": "37561393441",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - CAPACITAÇÃO REGIONAL DE PROFESSORES"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 139,
+  "valor": 120,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 140,
+  "valor": 31500.58,
+  "cpfCnpj": "83599208000105",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "AQUISIÇÃO DE MEDICAMENTOS PARA A FARMÁCIA BÁSICA MUNICIPAL"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 141,
+  "valor": 9360.75,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 142,
+  "valor": 17778.53,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA PARA CASCALHAMENTO DE ESTRADAS DO INTERIOR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 143,
+  "valor": 12582.96,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA DE RETROESCAVADEIRA PARA ABERTURA DE VALAS E BUEIROS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 144,
+  "valor": 14542.62,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 145,
+  "valor": 21229.64,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "MANUTENÇÃO DA MOTONIVELADORA E DA RETROESCAVADEIRA DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 146,
+  "valor": 140372.66,
+  "cpfCnpj": "45331811000104",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "EMPENHO REF. RATEIO DE CONSULTAS E EXAMES ESPECIALIZADOS - CONSÓRCIO INTERMUNICIPAL - MAIO/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 147,
+  "valor": 180,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA TRATAMENTO ONCOLÓGICO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 148,
+  "valor": 149085.14,
+  "cpfCnpj": "83901347000136",
+  "fonteRecurso": "Transferências do FUNDEB - 70%",
+  "descricao": "TRANSPORTE ESCOLAR DOS ALUNOS DA REDE PÚBLICA - ROTAS 1 A 6 - MAIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 149,
+  "valor": 132000,
+  "cpfCnpj": "80327463000106",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE CALCÁRIO PARA O PROGRAMA MUNICIPAL DE CORREÇÃO DE SOLO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 150,
+  "valor": 22000,
+  "cpfCnpj": "92799763000167",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DOS SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA - MAIO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 151,
+  "valor": 180,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA TRATAMENTO ONCOLÓGICO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 152,
+  "valor": 209942.93,
+  "cpfCnpj": "86624241000124",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "CONTRATUALIZAÇÃO HOSPITALAR - ATENDIMENTOS DE URGÊNCIA E INTERNAÇÕES DE MUNÍCIPES - MAIO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 153,
+  "valor": 85868.51,
+  "cpfCnpj": "18462741000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FORNECIMENTO DE ENERGIA ELÉTRICA PARA PRÉDIOS PÚBLICOS E ILUMINAÇÃO PÚBLICA - MAIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 154,
+  "valor": 7000,
+  "cpfCnpj": "21514938000104",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ASSESSORIA JURÍDICA ESPECIALIZADA - MAIO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 155,
+  "valor": 1380,
+  "cpfCnpj": "83743639187",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA BRASÍLIA - MARCHA DOS MUNICÍPIOS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 156,
+  "valor": 78712.8,
+  "cpfCnpj": "46246308000118",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. plantões médicos na UBS central conforme credenciamento - maio"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 157,
+  "valor": 23207.09,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA PARA CASCALHAMENTO DE ESTRADAS DO INTERIOR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 158,
+  "valor": 20141.48,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA MUNICIPAL CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 159,
+  "valor": 180,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - CAPACITAÇÃO REGIONAL DE PROFESSORES"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 160,
+  "valor": 4056.22,
+  "cpfCnpj": "56863105000126",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "SERVIÇOS DE TELEFONIA FIXA E INTERNET - MAIO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 161,
+  "valor": 105,
+  "cpfCnpj": "58088371920",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA CHAPECÓ - FEIRA AGROPECUÁRIA - VISITA TÉCNICA COM PRODUTORES"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 162,
+  "valor": 27157.75,
+  "cpfCnpj": "95307836000143",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "TRANSPORTE DE PACIENTES PARA CONSULTAS E EXAMES EM ERECHIM, PASSO FUNDO E PORTO ALEGRE - MAIO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 163,
+  "valor": 10295.2,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. aquisição de Óleo Díesel  S10 para Secretaria da Saúde."
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 164,
+  "valor": 10850.31,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 165,
+  "valor": 390,
+  "cpfCnpj": "25755071227",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - REUNIÃO NA SECRETARIA ESTADUAL DA SAÚDE"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 166,
+  "valor": 43445.58,
+  "cpfCnpj": "83599208000105",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "AQUISIÇÃO DE MEDICAMENTOS CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 167,
+  "valor": 21632.31,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PEÇAS E SERVIÇOS DE MANUTENÇÃO PARA A FROTA MUNICIPAL"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 168,
+  "valor": 13105.75,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA DE ESCAVADEIRA HIDRÁULICA PARA RECUPERAÇÃO DE ESTRADAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 169,
+  "valor": 25997.53,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 170,
+  "valor": 60,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 171,
+  "valor": 1116132.04,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES MUNICIPAIS - COMPETÊNCIA 05/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 172,
+  "valor": 334085.72,
+  "cpfCnpj": "",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES DA SAÚDE - COMPETÊNCIA 05/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 173,
+  "valor": 17467.72,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA Nº 1 PARA MANUTENÇÃO DE ESTRADAS VICINAIS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 174,
+  "valor": 24117.53,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 175,
+  "valor": 390,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - ENTREGA DE DOCUMENTOS E AUDIÊNCIA NO TCE-RS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 176,
+  "valor": 2070,
+  "cpfCnpj": "83743639187",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 3 DIÁRIA(S) PARA BRASÍLIA - AGENDA EM MINISTÉRIOS PARA CAPTAÇÃO DE RECURSOS E EMENDAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 177,
+  "valor": 216000.47,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ENCARGOS PATRONAIS SOBRE A FOLHA - COMPETÊNCIA 05/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 178,
+  "valor": 248000,
+  "cpfCnpj": "25710234000154",
+  "fonteRecurso": "Transferências da União - Emendas Individuais",
+  "descricao": "EXECUÇÃO DE CALÇAMENTO COM PEDRAS IRREGULARES EM COMUNIDADES DO INTERIOR - 1ª MEDIÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 179,
+  "valor": 5524.15,
+  "cpfCnpj": "34340139000102",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE MATERIAL DE EXPEDIENTE E SUPRIMENTOS DE INFORMÁTICA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 180,
+  "valor": 180,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 181,
+  "valor": 60,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 182,
+  "valor": 14972.07,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA DE ESCAVADEIRA HIDRÁULICA PARA RECUPERAÇÃO DE ESTRADAS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 183,
+  "valor": 120,
+  "cpfCnpj": "61517029762",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - REUNIÃO NA ASSOCIAÇÃO REGIONAL DE MUNICÍPIOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 184,
+  "valor": 29093.94,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 185,
+  "valor": 10558.67,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 186,
+  "valor": 18147.88,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA Nº 1 PARA MANUTENÇÃO DE ESTRADAS VICINAIS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 187,
+  "valor": 120,
+  "cpfCnpj": "61517029762",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - REUNIÃO NA ASSOCIAÇÃO REGIONAL DE MUNICÍPIOS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 188,
+  "valor": 140358.68,
+  "cpfCnpj": "45331811000104",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "EMPENHO REF. RATEIO DE CONSULTAS E EXAMES ESPECIALIZADOS - CONSÓRCIO INTERMUNICIPAL - JUNHO/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 189,
+  "valor": 43970.51,
+  "cpfCnpj": "32341663000160",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "AQUISIÇÃO DE MEDICAMENTOS CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 190,
+  "valor": 219648.83,
+  "cpfCnpj": "86624241000124",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "CONTRATUALIZAÇÃO HOSPITALAR - ATENDIMENTOS DE URGÊNCIA E INTERNAÇÕES DE MUNÍCIPES - JUNHO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 191,
+  "valor": 153421.57,
+  "cpfCnpj": "83901347000136",
+  "fonteRecurso": "Transferências do FUNDEB - 70%",
+  "descricao": "TRANSPORTE ESCOLAR DOS ALUNOS DA REDE PÚBLICA - ROTAS 1 A 6 - JUNHO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 192,
+  "valor": 26703.63,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 193,
+  "valor": 22000,
+  "cpfCnpj": "92799763000167",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DOS SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA - JUNHO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 194,
+  "valor": 180,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 195,
+  "valor": 83256.53,
+  "cpfCnpj": "18462741000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FORNECIMENTO DE ENERGIA ELÉTRICA PARA PRÉDIOS PÚBLICOS E ILUMINAÇÃO PÚBLICA - JUNHO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 196,
+  "valor": 130,
+  "cpfCnpj": "65779938429",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA CAXIAS DO SUL - VISITA TÉCNICA E CAPACITAÇÃO EM GESTÃO DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 197,
+  "valor": 10200,
+  "cpfCnpj": "95307267000136",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE HORTIFRUTIGRANJEIROS DA AGRICULTURA FAMILIAR - PNAE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 198,
+  "valor": 7000,
+  "cpfCnpj": "21514938000104",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ASSESSORIA JURÍDICA ESPECIALIZADA - JUNHO/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 199,
+  "valor": 72322.48,
+  "cpfCnpj": "46246308000118",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. plantões médicos na UBS central conforme credenciamento - junho"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 200,
+  "valor": 22814.46,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PNEUS PARA O CAMINHÃO DA COLETA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 201,
+  "valor": 180,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 202,
+  "valor": 27248.86,
+  "cpfCnpj": "95307836000143",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "TRANSPORTE DE PACIENTES PARA CONSULTAS E EXAMES EM ERECHIM, PASSO FUNDO E PORTO ALEGRE - JUNHO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 203,
+  "valor": 32838.9,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA Nº 1 PARA MANUTENÇÃO DE ESTRADAS VICINAIS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 204,
+  "valor": 4221.59,
+  "cpfCnpj": "56863105000126",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "SERVIÇOS DE TELEFONIA FIXA E INTERNET - JUNHO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 205,
+  "valor": 60,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA ERECHIM - RETIRADA DE PEÇAS PARA MÁQUINAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 206,
+  "valor": 685000,
+  "cpfCnpj": "40425111000161",
+  "fonteRecurso": "Transferências da União - Emendas Individuais",
+  "descricao": "AQUISIÇÃO DE CAMINHÃO BASCULANTE 0 KM PARA A SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 207,
+  "valor": 14438.83,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 208,
+  "valor": 19464.65,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA DE ESCAVADEIRA HIDRÁULICA PARA RECUPERAÇÃO DE ESTRADAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 209,
+  "valor": 20027.2,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 210,
+  "valor": 180,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA TRATAMENTO ONCOLÓGICO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 211,
+  "valor": 9890.91,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. aquisição de Óleo Díesel  S10 para Secretaria da Saúde."
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 212,
+  "valor": 22439.78,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PEDRA IRREGULAR PARA CALÇAMENTO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 213,
+  "valor": 180,
+  "cpfCnpj": "61517029762",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 214,
+  "valor": 780,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA PORTO ALEGRE - ENTREGA DE DOCUMENTOS E AUDIÊNCIA NO TCE-RS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 215,
+  "valor": 520300,
+  "cpfCnpj": "60158185000193",
+  "fonteRecurso": "Transferências de Convênios - Estado - Pavimentação",
+  "descricao": "PAVIMENTAÇÃO ASFÁLTICA EM CBUQ NA ESTRADA DA LINHA 04 - 2ª MEDIÇÃO - CONTRATO 12/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 216,
+  "valor": 1119076.13,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES MUNICIPAIS - COMPETÊNCIA 06/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 217,
+  "valor": 324672.87,
+  "cpfCnpj": "",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES DA SAÚDE - COMPETÊNCIA 06/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 218,
+  "valor": 25336.38,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA MUNICIPAL CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 219,
+  "valor": 390,
+  "cpfCnpj": "96356615889",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - ENTREGA DE DOCUMENTOS E AUDIÊNCIA NO TCE-RS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 220,
+  "valor": 223234.8,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ENCARGOS PATRONAIS SOBRE A FOLHA - COMPETÊNCIA 06/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 221,
+  "valor": 18986.47,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA PARA SERVIÇOS NAS PROPRIEDADES RURAIS (PROGRAMA PATRULHA AGRÍCOLA)"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 222,
+  "valor": 21059.27,
+  "cpfCnpj": "83599208000105",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "AQUISIÇÃO DE MEDICAMENTOS CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 223,
+  "valor": 31226.3,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 224,
+  "valor": 12140.17,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "MANUTENÇÃO DA MOTONIVELADORA E DA RETROESCAVADEIRA DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 225,
+  "valor": 210,
+  "cpfCnpj": "75377779594",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA CHAPECÓ - FEIRA AGROPECUÁRIA - VISITA TÉCNICA COM PRODUTORES"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 226,
+  "valor": 1380,
+  "cpfCnpj": "89453839619",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA BRASÍLIA - MARCHA DOS MUNICÍPIOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 227,
+  "valor": 12968.97,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA Nº 1 PARA MANUTENÇÃO DE ESTRADAS VICINAIS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 228,
+  "valor": 390,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - REUNIÃO NA SECRETARIA ESTADUAL DA SAÚDE"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 229,
+  "valor": 289000,
+  "cpfCnpj": "35905236000156",
+  "fonteRecurso": "Transferências da União - Emendas Individuais",
+  "descricao": "AQUISIÇÃO DE AMBULÂNCIA TIPO A PARA SIMPLES REMOÇÃO DE PACIENTES"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 230,
+  "valor": 10655.64,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 231,
+  "valor": 140015.66,
+  "cpfCnpj": "45331811000104",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "EMPENHO REF. RATEIO DE CONSULTAS E EXAMES ESPECIALIZADOS - CONSÓRCIO INTERMUNICIPAL - JULHO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 232,
+  "valor": 146093.49,
+  "cpfCnpj": "83901347000136",
+  "fonteRecurso": "Transferências do FUNDEB - 70%",
+  "descricao": "TRANSPORTE ESCOLAR DOS ALUNOS DA REDE PÚBLICA - ROTAS 1 A 6 - JULHO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 233,
+  "valor": 390,
+  "cpfCnpj": "37561393441",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - ENTREGA DE DOCUMENTOS E AUDIÊNCIA NO TCE-RS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 234,
+  "valor": 291500,
+  "cpfCnpj": "25710234000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EXECUÇÃO DE CALÇAMENTO COM PEDRAS IRREGULARES EM COMUNIDADES DO INTERIOR - 2ª MEDIÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 235,
+  "valor": 22000,
+  "cpfCnpj": "92799763000167",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DOS SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA - JULHO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 236,
+  "valor": 210,
+  "cpfCnpj": "61517029762",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA CHAPECÓ - FEIRA AGROPECUÁRIA - VISITA TÉCNICA COM PRODUTORES"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 237,
+  "valor": 206928.71,
+  "cpfCnpj": "86624241000124",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "CONTRATUALIZAÇÃO HOSPITALAR - ATENDIMENTOS DE URGÊNCIA E INTERNAÇÕES DE MUNÍCIPES - JULHO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 238,
+  "valor": 28050.85,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 239,
+  "valor": 73242.58,
+  "cpfCnpj": "18462741000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FORNECIMENTO DE ENERGIA ELÉTRICA PARA PRÉDIOS PÚBLICOS E ILUMINAÇÃO PÚBLICA - JULHO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 240,
+  "valor": 120,
+  "cpfCnpj": "58088371920",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - REUNIÃO NA ASSOCIAÇÃO REGIONAL DE MUNICÍPIOS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 241,
+  "valor": 74557.68,
+  "cpfCnpj": "46246308000118",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. plantões médicos na UBS central conforme credenciamento - julho"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 242,
+  "valor": 31224.18,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA PARA CASCALHAMENTO DE ESTRADAS DO INTERIOR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 243,
+  "valor": 25346.92,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA DE RETROESCAVADEIRA PARA ABERTURA DE VALAS E BUEIROS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 244,
+  "valor": 7000,
+  "cpfCnpj": "21514938000104",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ASSESSORIA JURÍDICA ESPECIALIZADA - JULHO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 245,
+  "valor": 3624.11,
+  "cpfCnpj": "56863105000126",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "SERVIÇOS DE TELEFONIA FIXA E INTERNET - JULHO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 246,
+  "valor": 10442.58,
+  "cpfCnpj": "34340139000102",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE MATERIAL DE EXPEDIENTE E SUPRIMENTOS DE INFORMÁTICA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 247,
+  "valor": 120,
+  "cpfCnpj": "61517029762",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - RETIRADA DE PEÇAS PARA MÁQUINAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 248,
+  "valor": 92700,
+  "cpfCnpj": "89311716000111",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "REFORMA E MODERNIZAÇÃO DA CAPELA ECUMÊNICA MUNICIPAL - 1ª MEDIÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 249,
+  "valor": 14406.46,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA MUNICIPAL CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 250,
+  "valor": 29912.79,
+  "cpfCnpj": "95307836000143",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "TRANSPORTE DE PACIENTES PARA CONSULTAS E EXAMES EM ERECHIM, PASSO FUNDO E PORTO ALEGRE - JULHO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 251,
+  "valor": 180,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA TRATAMENTO ONCOLÓGICO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 252,
+  "valor": 9883.44,
+  "cpfCnpj": "73138376000132",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 253,
+  "valor": 260,
+  "cpfCnpj": "58088371920",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA CAXIAS DO SUL - VISITA TÉCNICA E CAPACITAÇÃO EM GESTÃO DE OBRAS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 254,
+  "valor": 8812.82,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. aquisição de Óleo Díesel  S10 para Secretaria da Saúde."
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 255,
+  "valor": 31420.29,
+  "cpfCnpj": "83599208000105",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "AQUISIÇÃO DE MEDICAMENTOS CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 256,
+  "valor": 38900,
+  "cpfCnpj": "57549650000103",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Educação",
+  "descricao": "AQUISIÇÃO DE MATERIAL DIDÁTICO - 2º SEMESTRE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 257,
+  "valor": 8883.53,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PEÇAS E SERVIÇOS DE MANUTENÇÃO PARA A FROTA MUNICIPAL"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 258,
+  "valor": 390,
+  "cpfCnpj": "37561393441",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - REUNIÃO NA SECRETARIA ESTADUAL DA SAÚDE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 259,
+  "valor": 15892,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PEDRA IRREGULAR PARA CALÇAMENTO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 260,
+  "valor": 25484.89,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 261,
+  "valor": 260,
+  "cpfCnpj": "83743639187",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA CAXIAS DO SUL - VISITA TÉCNICA E CAPACITAÇÃO EM GESTÃO DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 262,
+  "valor": 1095311.78,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES MUNICIPAIS - COMPETÊNCIA 07/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 263,
+  "valor": 334800.27,
+  "cpfCnpj": "",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES DA SAÚDE - COMPETÊNCIA 07/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 264,
+  "valor": 180,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA TRATAMENTO ONCOLÓGICO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 265,
+  "valor": 227130.53,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ENCARGOS PATRONAIS SOBRE A FOLHA - COMPETÊNCIA 07/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 266,
+  "valor": 24702.16,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA PARA SERVIÇOS NAS PROPRIEDADES RURAIS (PROGRAMA PATRULHA AGRÍCOLA)"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 267,
+  "valor": 26515.37,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 268,
+  "valor": 390,
+  "cpfCnpj": "96356615889",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - CURSO DE CAPACITAÇÃO EM CONTABILIDADE PÚBLICA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 269,
+  "valor": 29379.43,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PEDRA IRREGULAR PARA CALÇAMENTO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 270,
+  "valor": 90,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 271,
+  "valor": 11596.84,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 272,
+  "valor": 14579.37,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 273,
+  "valor": 780,
+  "cpfCnpj": "96356615889",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA PORTO ALEGRE - ENTREGA DE DOCUMENTOS E AUDIÊNCIA NO TCE-RS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 274,
+  "valor": 598000,
+  "cpfCnpj": "51682533000135",
+  "fonteRecurso": "Transferências de Convênios - Estado - Pavimentação",
+  "descricao": "AQUISIÇÃO DE RETROESCAVADEIRA 4X4 0 HORA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 275,
+  "valor": 120,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 276,
+  "valor": 158436.17,
+  "cpfCnpj": "45331811000104",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "EMPENHO REF. RATEIO DE CONSULTAS E EXAMES ESPECIALIZADOS - CONSÓRCIO INTERMUNICIPAL - AGOSTO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 277,
+  "valor": 146849.25,
+  "cpfCnpj": "83901347000136",
+  "fonteRecurso": "Transferências do FUNDEB - 70%",
+  "descricao": "TRANSPORTE ESCOLAR DOS ALUNOS DA REDE PÚBLICA - ROTAS 1 A 6 - AGOSTO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 278,
+  "valor": 390,
+  "cpfCnpj": "83743639187",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - TRANSPORTE DE PACIENTE PARA CONSULTA ESPECIALIZADA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 279,
+  "valor": 32763.17,
+  "cpfCnpj": "32341663000160",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "AQUISIÇÃO DE MATERIAL HOSPITALAR E INSUMOS PARA A UBS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 280,
+  "valor": 22000,
+  "cpfCnpj": "92799763000167",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DOS SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA - AGOSTO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 281,
+  "valor": 216369.06,
+  "cpfCnpj": "86624241000124",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "CONTRATUALIZAÇÃO HOSPITALAR - ATENDIMENTOS DE URGÊNCIA E INTERNAÇÕES DE MUNÍCIPES - AGOSTO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 282,
+  "valor": 10200,
+  "cpfCnpj": "95307267000136",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE HORTIFRUTIGRANJEIROS DA AGRICULTURA FAMILIAR - PNAE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 283,
+  "valor": 16138.68,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA DE ESCAVADEIRA HIDRÁULICA PARA RECUPERAÇÃO DE ESTRADAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 284,
+  "valor": 26950.88,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA MUNICIPAL CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 285,
+  "valor": 75271.12,
+  "cpfCnpj": "18462741000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FORNECIMENTO DE ENERGIA ELÉTRICA PARA PRÉDIOS PÚBLICOS E ILUMINAÇÃO PÚBLICA - AGOSTO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 286,
+  "valor": 14235.46,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PNEUS PARA O CAMINHÃO DA COLETA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 287,
+  "valor": 390,
+  "cpfCnpj": "96356615889",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - TRANSPORTE DE PACIENTE PARA CONSULTA ESPECIALIZADA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 288,
+  "valor": 7000,
+  "cpfCnpj": "21514938000104",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ASSESSORIA JURÍDICA ESPECIALIZADA - AGOSTO/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 289,
+  "valor": 80149.45,
+  "cpfCnpj": "46246308000118",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. plantões médicos na UBS central conforme credenciamento - agosto"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 290,
+  "valor": 780,
+  "cpfCnpj": "79835914297",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA PORTO ALEGRE - ENTREGA DE DOCUMENTOS E AUDIÊNCIA NO TCE-RS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 291,
+  "valor": 28376.52,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA PARA CASCALHAMENTO DE ESTRADAS DO INTERIOR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 292,
+  "valor": 4289.02,
+  "cpfCnpj": "56863105000126",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "SERVIÇOS DE TELEFONIA FIXA E INTERNET - AGOSTO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 293,
+  "valor": 13886.89,
+  "cpfCnpj": "34340139000102",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE MATERIAL DE EXPEDIENTE E SUPRIMENTOS DE INFORMÁTICA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 294,
+  "valor": 28441.69,
+  "cpfCnpj": "95307836000143",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "TRANSPORTE DE PACIENTES PARA CONSULTAS E EXAMES EM ERECHIM, PASSO FUNDO E PORTO ALEGRE - AGOSTO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 295,
+  "valor": 11096.89,
+  "cpfCnpj": "73138376000132",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 296,
+  "valor": 120,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 297,
+  "valor": 390,
+  "cpfCnpj": "75377779594",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - TRANSPORTE DE PACIENTE PARA CONSULTA ESPECIALIZADA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 298,
+  "valor": 8884.92,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. aquisição de Óleo Díesel  S10 para Secretaria da Saúde."
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 299,
+  "valor": 31853.92,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 300,
+  "valor": 96000,
+  "cpfCnpj": "80327463000106",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE SEMENTES DE MILHO PARA O PROGRAMA TROCA-TROCA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 301,
+  "valor": 60,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA ERECHIM - REUNIÃO NA ASSOCIAÇÃO REGIONAL DE MUNICÍPIOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 302,
+  "valor": 23003.07,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PEDRA IRREGULAR PARA CALÇAMENTO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 303,
+  "valor": 1071885.66,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES MUNICIPAIS - COMPETÊNCIA 08/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 304,
+  "valor": 339135.41,
+  "cpfCnpj": "",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES DA SAÚDE - COMPETÊNCIA 08/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 305,
+  "valor": 120,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 306,
+  "valor": 60,
+  "cpfCnpj": "58088371920",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 307,
+  "valor": 40427.25,
+  "cpfCnpj": "32341663000160",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "AQUISIÇÃO DE MEDICAMENTOS PARA A FARMÁCIA BÁSICA MUNICIPAL"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 308,
+  "valor": 381700,
+  "cpfCnpj": "60158185000193",
+  "fonteRecurso": "Transferências de Convênios - Estado - Pavimentação",
+  "descricao": "PAVIMENTAÇÃO ASFÁLTICA EM CBUQ NA ESTRADA DA LINHA 04 - 3ª MEDIÇÃO - CONTRATO 12/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 309,
+  "valor": 216219.61,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ENCARGOS PATRONAIS SOBRE A FOLHA - COMPETÊNCIA 08/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 310,
+  "valor": 30361.13,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA DE RETROESCAVADEIRA PARA ABERTURA DE VALAS E BUEIROS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 311,
+  "valor": 23839.87,
+  "cpfCnpj": "84633319000149",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA MUNICIPAL CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 312,
+  "valor": 384600,
+  "cpfCnpj": "89311716000111",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Educação",
+  "descricao": "AMPLIAÇÃO DE ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL - 1ª MEDIÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 313,
+  "valor": 780,
+  "cpfCnpj": "65779938429",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA PORTO ALEGRE - TRANSPORTE DE PACIENTE PARA CONSULTA ESPECIALIZADA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 314,
+  "valor": 262400,
+  "cpfCnpj": "25710234000154",
+  "fonteRecurso": "Transferências da União - Emendas Individuais",
+  "descricao": "EXECUÇÃO DE CALÇAMENTO COM PEDRAS IRREGULARES EM COMUNIDADES DO INTERIOR - 3ª MEDIÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 315,
+  "valor": 37702.01,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA Nº 1 PARA MANUTENÇÃO DE ESTRADAS VICINAIS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 316,
+  "valor": 20748.1,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 317,
+  "valor": 24997.01,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PEÇAS E SERVIÇOS DE MANUTENÇÃO PARA A FROTA MUNICIPAL"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 318,
+  "valor": 130,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA CAXIAS DO SUL - VISITA TÉCNICA E CAPACITAÇÃO EM GESTÃO DE OBRAS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 319,
+  "valor": 90,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 320,
+  "valor": 15418.03,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 321,
+  "valor": 60,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 322,
+  "valor": 152632.71,
+  "cpfCnpj": "45331811000104",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "EMPENHO REF. RATEIO DE CONSULTAS E EXAMES ESPECIALIZADOS - CONSÓRCIO INTERMUNICIPAL - SETEMBRO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 323,
+  "valor": 145612.67,
+  "cpfCnpj": "83901347000136",
+  "fonteRecurso": "Transferências do FUNDEB - 70%",
+  "descricao": "TRANSPORTE ESCOLAR DOS ALUNOS DA REDE PÚBLICA - ROTAS 1 A 6 - SETEMBRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 324,
+  "valor": 29918.81,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 325,
+  "valor": 22000,
+  "cpfCnpj": "92799763000167",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DOS SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA - SETEMBRO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 326,
+  "valor": 210,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA CHAPECÓ - FEIRA AGROPECUÁRIA - VISITA TÉCNICA COM PRODUTORES"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 327,
+  "valor": 205729.01,
+  "cpfCnpj": "86624241000124",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "CONTRATUALIZAÇÃO HOSPITALAR - ATENDIMENTOS DE URGÊNCIA E INTERNAÇÕES DE MUNÍCIPES - SETEMBRO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 328,
+  "valor": 120000,
+  "cpfCnpj": "89311716000111",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "REFORMA E MODERNIZAÇÃO DA CAPELA ECUMÊNICA MUNICIPAL - 2ª MEDIÇÃO E ADITIVO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 329,
+  "valor": 14184.39,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA DE RETROESCAVADEIRA PARA ABERTURA DE VALAS E BUEIROS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 330,
+  "valor": 74705.37,
+  "cpfCnpj": "18462741000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FORNECIMENTO DE ENERGIA ELÉTRICA PARA PRÉDIOS PÚBLICOS E ILUMINAÇÃO PÚBLICA - SETEMBRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 331,
+  "valor": 780,
+  "cpfCnpj": "37561393441",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA PORTO ALEGRE - REUNIÃO NA SECRETARIA ESTADUAL DA SAÚDE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 332,
+  "valor": 30037.55,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA Nº 1 PARA MANUTENÇÃO DE ESTRADAS VICINAIS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 333,
+  "valor": 7000,
+  "cpfCnpj": "21514938000104",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ASSESSORIA JURÍDICA ESPECIALIZADA - SETEMBRO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 334,
+  "valor": 210,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA CHAPECÓ - FEIRA AGROPECUÁRIA - VISITA TÉCNICA COM PRODUTORES"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 335,
+  "valor": 79541.91,
+  "cpfCnpj": "46246308000118",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. plantões médicos na UBS central conforme credenciamento - setembro"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 336,
+  "valor": 44850.78,
+  "cpfCnpj": "49613182000166",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "AQUISIÇÃO DE MATERIAL HOSPITALAR E INSUMOS PARA A UBS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 337,
+  "valor": 23642.81,
+  "cpfCnpj": "84633319000149",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 338,
+  "valor": 4182.26,
+  "cpfCnpj": "56863105000126",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "SERVIÇOS DE TELEFONIA FIXA E INTERNET - SETEMBRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 339,
+  "valor": 120,
+  "cpfCnpj": "75377779594",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 340,
+  "valor": 27441.26,
+  "cpfCnpj": "95307836000143",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "TRANSPORTE DE PACIENTES PARA CONSULTAS E EXAMES EM ERECHIM, PASSO FUNDO E PORTO ALEGRE - SETEMBRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 341,
+  "valor": 59920,
+  "cpfCnpj": "59260732000168",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO EMERGENCIAL DE ÓLEO DIESEL S10 PARA A FROTA DE MÁQUINAS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 342,
+  "valor": 180,
+  "cpfCnpj": "58088371920",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - CAPACITAÇÃO REGIONAL DE PROFESSORES"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 343,
+  "valor": 9900.06,
+  "cpfCnpj": "73138376000132",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 344,
+  "valor": 11590.35,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PNEUS PARA O CAMINHÃO DA COLETA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 345,
+  "valor": 10811.04,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. aquisição de Óleo Díesel  S10 para Secretaria da Saúde."
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 346,
+  "valor": 29512.33,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA Nº 1 PARA MANUTENÇÃO DE ESTRADAS VICINAIS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 347,
+  "valor": 25635.94,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA DE RETROESCAVADEIRA PARA ABERTURA DE VALAS E BUEIROS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 348,
+  "valor": 120,
+  "cpfCnpj": "58088371920",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - REUNIÃO NA ASSOCIAÇÃO REGIONAL DE MUNICÍPIOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 349,
+  "valor": 24087.45,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 350,
+  "valor": 180,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - CAPACITAÇÃO REGIONAL DE PROFESSORES"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 351,
+  "valor": 1122631.58,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES MUNICIPAIS - COMPETÊNCIA 09/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 352,
+  "valor": 322611.37,
+  "cpfCnpj": "",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES DA SAÚDE - COMPETÊNCIA 09/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 353,
+  "valor": 120,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 354,
+  "valor": 5342.81,
+  "cpfCnpj": "34340139000102",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE MATERIAL DE EXPEDIENTE E SUPRIMENTOS DE INFORMÁTICA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 355,
+  "valor": 221433.99,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ENCARGOS PATRONAIS SOBRE A FOLHA - COMPETÊNCIA 09/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 356,
+  "valor": 22289.28,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 357,
+  "valor": 180,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 358,
+  "valor": 12058.24,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA Nº 1 PARA MANUTENÇÃO DE ESTRADAS VICINAIS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 359,
+  "valor": 120,
+  "cpfCnpj": "75377779594",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - REUNIÃO NA ASSOCIAÇÃO REGIONAL DE MUNICÍPIOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 360,
+  "valor": 90,
+  "cpfCnpj": "37561393441",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 361,
+  "valor": 158989.73,
+  "cpfCnpj": "45331811000104",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "EMPENHO REF. RATEIO DE CONSULTAS E EXAMES ESPECIALIZADOS - CONSÓRCIO INTERMUNICIPAL - OUTUBRO/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 362,
+  "valor": 26503.33,
+  "cpfCnpj": "49613182000166",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "AQUISIÇÃO DE MEDICAMENTOS CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 363,
+  "valor": 9024.47,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 364,
+  "valor": 12622.99,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA PARA SERVIÇOS NAS PROPRIEDADES RURAIS (PROGRAMA PATRULHA AGRÍCOLA)"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 365,
+  "valor": 22742.39,
+  "cpfCnpj": "84633319000149",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA MUNICIPAL CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 366,
+  "valor": 16142.58,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PEÇAS E SERVIÇOS DE MANUTENÇÃO PARA A FROTA MUNICIPAL"
+ },
+ {
+  "entidade": 4,
+  "ano": 2026,
+  "numeroEmpenho": 367,
+  "valor": 58900,
+  "cpfCnpj": "39309236000148",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE CESTAS BÁSICAS PARA FAMÍLIAS EM SITUAÇÃO DE VULNERABILIDADE SOCIAL"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 368,
+  "valor": 120,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - REUNIÃO NA ASSOCIAÇÃO REGIONAL DE MUNICÍPIOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 369,
+  "valor": 152753.92,
+  "cpfCnpj": "83901347000136",
+  "fonteRecurso": "Transferências do FUNDEB - 70%",
+  "descricao": "TRANSPORTE ESCOLAR DOS ALUNOS DA REDE PÚBLICA - ROTAS 1 A 6 - OUTUBRO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 370,
+  "valor": 260,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA CAXIAS DO SUL - VISITA TÉCNICA E CAPACITAÇÃO EM GESTÃO DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 371,
+  "valor": 22000,
+  "cpfCnpj": "92799763000167",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DOS SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA - OUTUBRO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 372,
+  "valor": 220788.51,
+  "cpfCnpj": "86624241000124",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "CONTRATUALIZAÇÃO HOSPITALAR - ATENDIMENTOS DE URGÊNCIA E INTERNAÇÕES DE MUNÍCIPES - OUTUBRO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 373,
+  "valor": 36076.85,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA Nº 1 PARA MANUTENÇÃO DE ESTRADAS VICINAIS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 374,
+  "valor": 75117.75,
+  "cpfCnpj": "18462741000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FORNECIMENTO DE ENERGIA ELÉTRICA PARA PRÉDIOS PÚBLICOS E ILUMINAÇÃO PÚBLICA - OUTUBRO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 375,
+  "valor": 60,
+  "cpfCnpj": "58088371920",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA ERECHIM - TRANSPORTE DE PACIENTES PARA CONSULTAS NO CONSÓRCIO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 376,
+  "valor": 73875.76,
+  "cpfCnpj": "46246308000118",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. plantões médicos na UBS central conforme credenciamento - outubro"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 377,
+  "valor": 10200,
+  "cpfCnpj": "95307267000136",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE HORTIFRUTIGRANJEIROS DA AGRICULTURA FAMILIAR - PNAE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 378,
+  "valor": 7000,
+  "cpfCnpj": "21514938000104",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ASSESSORIA JURÍDICA ESPECIALIZADA - OUTUBRO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 379,
+  "valor": 390,
+  "cpfCnpj": "79835914297",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - TRANSPORTE DE PACIENTE PARA CONSULTA ESPECIALIZADA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 380,
+  "valor": 301200,
+  "cpfCnpj": "25710234000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EXECUÇÃO DE CALÇAMENTO COM PEDRAS IRREGULARES EM COMUNIDADES DO INTERIOR - 4ª MEDIÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 381,
+  "valor": 19112.49,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 382,
+  "valor": 3709.9,
+  "cpfCnpj": "56863105000126",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "SERVIÇOS DE TELEFONIA FIXA E INTERNET - OUTUBRO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 383,
+  "valor": 27938.21,
+  "cpfCnpj": "95307836000143",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "TRANSPORTE DE PACIENTES PARA CONSULTAS E EXAMES EM ERECHIM, PASSO FUNDO E PORTO ALEGRE - OUTUBRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 384,
+  "valor": 390,
+  "cpfCnpj": "31921223444",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - REUNIÃO NA SECRETARIA ESTADUAL DA SAÚDE"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 385,
+  "valor": 14650,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "MANUTENÇÃO CORRETIVA DA AMBULÂNCIA DA SECRETARIA DE SAÚDE - TROCA DE EMBREAGEM E FREIOS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 386,
+  "valor": 60,
+  "cpfCnpj": "61517029762",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA ERECHIM - RETIRADA DE PEÇAS PARA MÁQUINAS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 387,
+  "valor": 8462.91,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. aquisição de Óleo Díesel  S10 para Secretaria da Saúde."
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 388,
+  "valor": 16286.82,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 389,
+  "valor": 260,
+  "cpfCnpj": "79835914297",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA CAXIAS DO SUL - VISITA TÉCNICA E CAPACITAÇÃO EM GESTÃO DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 390,
+  "valor": 20958.4,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA PARA CASCALHAMENTO DE ESTRADAS DO INTERIOR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 391,
+  "valor": 23966.96,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA DE RETROESCAVADEIRA PARA ABERTURA DE VALAS E BUEIROS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 392,
+  "valor": 421300,
+  "cpfCnpj": "89311716000111",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Educação",
+  "descricao": "AMPLIAÇÃO DE ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL - 2ª MEDIÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 393,
+  "valor": 25439.39,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 394,
+  "valor": 46200,
+  "cpfCnpj": "25381881000164",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DE ESTRUTURA DE PALCO, TENDAS E GERADOR PARA EVENTOS DO CALENDÁRIO MUNICIPAL"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 395,
+  "valor": 90,
+  "cpfCnpj": "61517029762",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA TRATAMENTO ONCOLÓGICO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 396,
+  "valor": 1125057.66,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES MUNICIPAIS - COMPETÊNCIA 10/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 397,
+  "valor": 324203.78,
+  "cpfCnpj": "",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES DA SAÚDE - COMPETÊNCIA 10/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 398,
+  "valor": 216395.28,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ENCARGOS PATRONAIS SOBRE A FOLHA - COMPETÊNCIA 10/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 399,
+  "valor": 60,
+  "cpfCnpj": "25755071227",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA ERECHIM - RETIRADA DE PEÇAS PARA MÁQUINAS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 400,
+  "valor": 14959.67,
+  "cpfCnpj": "49613182000166",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "AQUISIÇÃO DE MEDICAMENTOS CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 401,
+  "valor": 349900,
+  "cpfCnpj": "60158185000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAVIMENTAÇÃO ASFÁLTICA EM CBUQ NA ESTRADA DA LINHA 04 - 4ª MEDIÇÃO - CONTRATO 12/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 402,
+  "valor": 30307.39,
+  "cpfCnpj": "84633319000149",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "EMPENHO REF. AQUISIÇÃO DE ÓLEO DIESEL S10 PARA MÁQUINAS E CAMINHÕES DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 403,
+  "valor": 390,
+  "cpfCnpj": "37561393441",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - ENTREGA DE DOCUMENTOS E AUDIÊNCIA NO TCE-RS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 404,
+  "valor": 180,
+  "cpfCnpj": "58088371920",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 405,
+  "valor": 13649.27,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA PARA CASCALHAMENTO DE ESTRADAS DO INTERIOR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 406,
+  "valor": 12963.08,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA PARA SERVIÇOS NAS PROPRIEDADES RURAIS (PROGRAMA PATRULHA AGRÍCOLA)"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 407,
+  "valor": 8041,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "MANUTENÇÃO DA MOTONIVELADORA E DA RETROESCAVADEIRA DA SECRETARIA DE OBRAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 408,
+  "valor": 9288.67,
+  "cpfCnpj": "34340139000102",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE MATERIAL DE EXPEDIENTE E SUPRIMENTOS DE INFORMÁTICA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 409,
+  "valor": 180,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA TRATAMENTO ONCOLÓGICO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 410,
+  "valor": 12949.1,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 411,
+  "valor": 20692.29,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 412,
+  "valor": 180,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - CAPACITAÇÃO REGIONAL DE PROFESSORES"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 413,
+  "valor": 160525.26,
+  "cpfCnpj": "45331811000104",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "EMPENHO REF. RATEIO DE CONSULTAS E EXAMES ESPECIALIZADOS - CONSÓRCIO INTERMUNICIPAL - NOVEMBRO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 414,
+  "valor": 147264.6,
+  "cpfCnpj": "83901347000136",
+  "fonteRecurso": "Transferências do FUNDEB - 70%",
+  "descricao": "TRANSPORTE ESCOLAR DOS ALUNOS DA REDE PÚBLICA - ROTAS 1 A 6 - NOVEMBRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 415,
+  "valor": 38600,
+  "cpfCnpj": "66424317000164",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE DECORAÇÃO NATALINA COM ILUMINAÇÃO DE LED"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 416,
+  "valor": 120,
+  "cpfCnpj": "61517029762",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - REUNIÃO NA ASSOCIAÇÃO REGIONAL DE MUNICÍPIOS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 417,
+  "valor": 216183.46,
+  "cpfCnpj": "86624241000124",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "CONTRATUALIZAÇÃO HOSPITALAR - ATENDIMENTOS DE URGÊNCIA E INTERNAÇÕES DE MUNÍCIPES - NOVEMBRO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 418,
+  "valor": 27758.21,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA PARA CASCALHAMENTO DE ESTRADAS DO INTERIOR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 419,
+  "valor": 31458.3,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 420,
+  "valor": 78035.37,
+  "cpfCnpj": "18462741000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FORNECIMENTO DE ENERGIA ELÉTRICA PARA PRÉDIOS PÚBLICOS E ILUMINAÇÃO PÚBLICA - NOVEMBRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 421,
+  "valor": 22000,
+  "cpfCnpj": "92799763000167",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DOS SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA - NOVEMBRO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 422,
+  "valor": 390,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - TRANSPORTE DE PACIENTE PARA CONSULTA ESPECIALIZADA"
+ },
+ {
+  "entidade": 4,
+  "ano": 2026,
+  "numeroEmpenho": 423,
+  "valor": 12400,
+  "cpfCnpj": "39309236000148",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE CESTAS BÁSICAS - COMPLEMENTAÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 424,
+  "valor": 7000,
+  "cpfCnpj": "21514938000104",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ASSESSORIA JURÍDICA ESPECIALIZADA - NOVEMBRO/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 425,
+  "valor": 74255.79,
+  "cpfCnpj": "46246308000118",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. plantões médicos na UBS central conforme credenciamento - novembro"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 426,
+  "valor": 390,
+  "cpfCnpj": "79835914297",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - ENTREGA DE DOCUMENTOS E AUDIÊNCIA NO TCE-RS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 427,
+  "valor": 33416.98,
+  "cpfCnpj": "83599208000105",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "AQUISIÇÃO DE MEDICAMENTOS CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 428,
+  "valor": 3869.45,
+  "cpfCnpj": "56863105000126",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "SERVIÇOS DE TELEFONIA FIXA E INTERNET - NOVEMBRO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 429,
+  "valor": 27535.19,
+  "cpfCnpj": "95307836000143",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "TRANSPORTE DE PACIENTES PARA CONSULTAS E EXAMES EM ERECHIM, PASSO FUNDO E PORTO ALEGRE - NOVEMBRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 430,
+  "valor": 22747.49,
+  "cpfCnpj": "84633319000149",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA MUNICIPAL CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 431,
+  "valor": 120,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA ERECHIM - REUNIÃO NA ASSOCIAÇÃO REGIONAL DE MUNICÍPIOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 432,
+  "valor": 180,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA TRATAMENTO ONCOLÓGICO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 433,
+  "valor": 12870.54,
+  "cpfCnpj": "73277380000181",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 434,
+  "valor": 14069.51,
+  "cpfCnpj": "96173410000105",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "HORAS-MÁQUINA DE RETROESCAVADEIRA PARA ABERTURA DE VALAS E BUEIROS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 435,
+  "valor": 98000,
+  "cpfCnpj": "13747391000155",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "CONTRATAÇÃO DE SHOW ARTÍSTICO PARA A COMEMORAÇÃO DO ANIVERSÁRIO DO MUNICÍPIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 436,
+  "valor": 22099.21,
+  "cpfCnpj": "83104301000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE PNEUS PARA O CAMINHÃO DA COLETA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 437,
+  "valor": 10779.37,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "Empenho ref. aquisição de Óleo Díesel  S10 para Secretaria da Saúde."
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 438,
+  "valor": 18400,
+  "cpfCnpj": "55283294000109",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DE SONORIZAÇÃO E ILUMINAÇÃO PARA O ENCONTRO MUNICIPAL DE CORAIS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 439,
+  "valor": 19515.12,
+  "cpfCnpj": "21535302000131",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE BRITA Nº 1 PARA MANUTENÇÃO DE ESTRADAS VICINAIS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 440,
+  "valor": 780,
+  "cpfCnpj": "37561393441",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA PORTO ALEGRE - TRANSPORTE DE PACIENTE PARA CONSULTA ESPECIALIZADA"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 441,
+  "valor": 60,
+  "cpfCnpj": "76341671173",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 0,5 DIÁRIA(S) PARA ERECHIM - RETIRADA DE PEÇAS PARA MÁQUINAS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 442,
+  "valor": 1080558.82,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES MUNICIPAIS - COMPETÊNCIA 11/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 443,
+  "valor": 340319.41,
+  "cpfCnpj": "",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "FOLHA DE PAGAMENTO DOS SERVIDORES DA SAÚDE - COMPETÊNCIA 11/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 444,
+  "valor": 174600,
+  "cpfCnpj": "25710234000154",
+  "fonteRecurso": "Transferências da União - Emendas Individuais",
+  "descricao": "EXECUÇÃO DE CALÇAMENTO COM PEDRAS IRREGULARES EM COMUNIDADES DO INTERIOR - 5ª MEDIÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 445,
+  "valor": 23269.04,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA MUNICIPAL CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 446,
+  "valor": 17950,
+  "cpfCnpj": "55283294000109",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DE SONORIZAÇÃO E ILUMINAÇÃO PARA O NATAL ILUMINADO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 447,
+  "valor": 390,
+  "cpfCnpj": "25755071227",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - TRANSPORTE DE PACIENTE PARA CONSULTA ESPECIALIZADA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 448,
+  "valor": 223934.2,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ENCARGOS PATRONAIS SOBRE A FOLHA - COMPETÊNCIA 11/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 449,
+  "valor": 352100,
+  "cpfCnpj": "89311716000111",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Educação",
+  "descricao": "AMPLIAÇÃO DE ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL - 3ª MEDIÇÃO"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 450,
+  "valor": 390,
+  "cpfCnpj": "41814857239",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - REUNIÃO NA SECRETARIA ESTADUAL DA SAÚDE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 451,
+  "valor": 218400,
+  "cpfCnpj": "60158185000193",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAVIMENTAÇÃO ASFÁLTICA EM CBUQ NA ESTRADA DA LINHA 04 - 5ª MEDIÇÃO - CONTRATO 12/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 452,
+  "valor": 14140.75,
+  "cpfCnpj": "51716883000177",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE GASOLINA COMUM PARA OS VEÍCULOS LEVES DA ADMINISTRAÇÃO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 453,
+  "valor": 390,
+  "cpfCnpj": "79835914297",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - CURSO DE CAPACITAÇÃO EM CONTABILIDADE PÚBLICA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 454,
+  "valor": 780,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA PORTO ALEGRE - TRANSPORTE DE PACIENTE PARA CONSULTA ESPECIALIZADA"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 455,
+  "valor": 19300,
+  "cpfCnpj": "55283294000109",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DE SONORIZAÇÃO E ILUMINAÇÃO PARA O FESTIVAL LITERÁRIO (FLAG)"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 456,
+  "valor": 15173.63,
+  "cpfCnpj": "73138376000132",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA A MERENDA ESCOLAR"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 457,
+  "valor": 142339.88,
+  "cpfCnpj": "45331811000104",
+  "fonteRecurso": "Transferências Fundo a Fundo de Recursos do SUS - Manutenção",
+  "descricao": "EMPENHO REF. RATEIO DE CONSULTAS E EXAMES ESPECIALIZADOS - CONSÓRCIO INTERMUNICIPAL - DEZEMBRO/2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 458,
+  "valor": 151209.02,
+  "cpfCnpj": "83901347000136",
+  "fonteRecurso": "Transferências do FUNDEB - 70%",
+  "descricao": "TRANSPORTE ESCOLAR DOS ALUNOS DA REDE PÚBLICA - ROTAS 1 A 6 - DEZEMBRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 459,
+  "valor": 22000,
+  "cpfCnpj": "92799763000167",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DOS SISTEMAS INTEGRADOS DE GESTÃO PÚBLICA - DEZEMBRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 460,
+  "valor": 780,
+  "cpfCnpj": "37561393441",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 2 DIÁRIA(S) PARA PORTO ALEGRE - REUNIÃO NA SECRETARIA ESTADUAL DA SAÚDE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 461,
+  "valor": 180,
+  "cpfCnpj": "99511643377",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PASSO FUNDO - TRANSPORTE DE PACIENTE PARA EXAME DE IMAGEM"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 462,
+  "valor": 215977.94,
+  "cpfCnpj": "86624241000124",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "CONTRATUALIZAÇÃO HOSPITALAR - ATENDIMENTOS DE URGÊNCIA E INTERNAÇÕES DE MUNÍCIPES - DEZEMBRO/2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 463,
+  "valor": 31738.29,
+  "cpfCnpj": "49613182000166",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "AQUISIÇÃO DE MEDICAMENTOS PARA A FARMÁCIA BÁSICA MUNICIPAL"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 464,
+  "valor": 30076.48,
+  "cpfCnpj": "84633319000149",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "AQUISIÇÃO DE COMBUSTÍVEIS PARA A FROTA MUNICIPAL CONFORME ATA DE REGISTRO DE PREÇOS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 465,
+  "valor": 16800,
+  "cpfCnpj": "55283294000109",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "LOCAÇÃO DE SONORIZAÇÃO E ILUMINAÇÃO PARA O ANIVERSÁRIO DO MUNICÍPIO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 466,
+  "valor": 82619.68,
+  "cpfCnpj": "18462741000154",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "FORNECIMENTO DE ENERGIA ELÉTRICA PARA PRÉDIOS PÚBLICOS E ILUMINAÇÃO PÚBLICA - DEZEMBRO"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 467,
+  "valor": 1086300,
+  "cpfCnpj": "",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "13º SALÁRIO DOS SERVIDORES MUNICIPAIS - EXERCÍCIO 2026"
+ },
+ {
+  "entidade": 3,
+  "ano": 2026,
+  "numeroEmpenho": 468,
+  "valor": 324900,
+  "cpfCnpj": "",
+  "fonteRecurso": "Receita de Impostos e Transferência de Impostos - Saúde",
+  "descricao": "13º SALÁRIO DOS SERVIDORES DA SAÚDE - EXERCÍCIO 2026"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 469,
+  "valor": 10200,
+  "cpfCnpj": "95307267000136",
+  "fonteRecurso": "Transferências do Salário-Educação e do PNAE",
+  "descricao": "AQUISIÇÃO DE HORTIFRUTIGRANJEIROS DA AGRICULTURA FAMILIAR - PNAE"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 470,
+  "valor": 390,
+  "cpfCnpj": "65779938429",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "PAGAMENTO DE 1 DIÁRIA(S) PARA PORTO ALEGRE - ENTREGA DE DOCUMENTOS E AUDIÊNCIA NO TCE-RS"
+ },
+ {
+  "entidade": 1,
+  "ano": 2026,
+  "numeroEmpenho": 471,
+  "valor": 7000,
+  "cpfCnpj": "21514938000104",
+  "fonteRecurso": "Recursos não Vinculados de Impostos",
+  "descricao": "ASSESSORIA JURÍDICA ESPECIALIZADA - DEZEMBRO/2026"
+ }
+]
