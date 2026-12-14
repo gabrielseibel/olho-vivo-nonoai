@@ -109,23 +109,35 @@ def celulas(tr):
     return [x.strip() for x in tr.locator(':scope > td').all_inner_texts()]
 
 
+DETALHE = '#MainContent_ASPxPageControl1_C1'  # aba "Informações do Funcionário"
+
+
+def voltar(page):
+    """Volta para a aba da grade (no próprio navegador, sem recarregar: fica a mesma página e o mesmo período)."""
+    page.evaluate("() => { const pc = window['MainContent_ASPxPageControl1']; if (pc && pc.SetActiveTabIndex) pc.SetActiveTabIndex(0); }")
+    try:
+        page.wait_for_selector(LINHAS, state='visible', timeout=6000)
+    except Exception:  # noqa: BLE001
+        page.evaluate("""() => { const v = [...document.querySelectorAll('*')].find(e => e.childElementCount === 0 && e.textContent.trim() === 'Voltar' && e.offsetParent);
+                                 if (v) v.click(); }""")
+        esperar_grade(page)
+
+
 def detalhe(page, i):
     """Abre o detalhe da i-ésima linha da página atual; devolve [(descrição, valor)] e volta para a grade."""
-    tr = page.locator(LINHAS).nth(i)
-    tr.locator('img').last.click(force=True)
-    page.wait_for_selector('text=Detalhamento Nominal', timeout=30000)
-    page.wait_for_timeout(500)
-    corpo = page.inner_text('body')
-    ini = corpo.find('Detalhamento Nominal')
-    fim = corpo.find('Voltar', ini)
-    trecho = corpo[ini:fim if fim > 0 else ini + 4000]
+    page.evaluate(f"() => document.querySelectorAll('{DETALHE} tr').forEach(t => t.setAttribute('data-velho', '1'))")
+    page.locator(LINHAS).nth(i).locator('img').last.click(force=True)
+    page.wait_for_function(
+        f"""() => {{ const c = document.querySelector('{DETALHE}');
+                     return !!c && c.offsetParent !== null && /Detalhamento Nominal/.test(c.innerText)
+                       && [...c.querySelectorAll('tr:not([data-velho])')].some(t => /R\\$/.test(t.innerText)); }}""", timeout=30000)
+    texto = page.locator(DETALHE).inner_text()
     itens = []
-    for l in trecho.splitlines():
+    for l in texto.splitlines():
         m = re.match(r'^\s*(.+?)\t\s*[-\d.,]*\s*\t.*?\t\s*(-?\s*R\$\s*-?[\d.,]+)\s*$', l)
         if m:
             itens.append((m.group(1).strip(), num(m.group(2))))
-    page.get_by_text('Voltar', exact=True).first.click()
-    esperar_grade(page)
+    voltar(page)
     return itens
 
 
