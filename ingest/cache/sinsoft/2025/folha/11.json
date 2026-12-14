@@ -10660,6 +10660,7 @@
 "admissao": "04/02/2025",
 "rescisao": "",
 "bruto": 4692.82,
+"descontos": 710.34,
 "partes": {
 "salario": 4692.82
 },
@@ -10673,6 +10674,7 @@
 "admissao": "01/07/2025",
 "rescisao": "",
 "bruto": 3156.33,
+"descontos": 214.66,
 "partes": {
 "salario": 2638.2,
 "outros": 518.13
@@ -10687,6 +10689,7 @@
 "admissao": "01/01/2025",
 "rescisao": "",
 "bruto": 4692.82,
+"descontos": 710.34,
 "partes": {
 "salario": 4692.82
 },
@@ -10700,6 +10703,7 @@
 "admissao": "01/01/2025",
 "rescisao": "",
 "bruto": 4692.82,
+"descontos": 710.34,
 "partes": {
 "salario": 4692.82
 },
@@ -10713,9 +10717,11 @@
 "admissao": "03/11/2008",
 "rescisao": "",
 "bruto": 8933.0,
+"descontos": 2241.96,
 "partes": {
 "salario": 6437.21,
-"outros": 2495.79
+"adicionais": 1931.16,
+"outros": 564.63
 },
 "fg": []
 },
@@ -10727,6 +10733,7 @@
 "admissao": "02/01/2025",
 "rescisao": "",
 "bruto": 4915.13,
+"descontos": 602.38,
 "partes": {
 "salario": 4397.0,
 "outros": 518.13
@@ -10741,11 +10748,16 @@
 "admissao": "01/04/2019",
 "rescisao": "",
 "bruto": 4554.92,
+"descontos": 671.94,
 "partes": {
 "salario": 2660.19,
-"outros": 1894.73
+"adicionais": 532.04,
+"gratificacoes": 798.06,
+"outros": 564.63
 },
-"fg": []
+"fg": [
+"Gratificação de qualidade"
+]
 },
 {
 "nome": "JOZOE RIBEIRO DE MELO",
@@ -10755,8 +10767,23 @@
 "admissao": "01/01/2025",
 "rescisao": "",
 "bruto": 4692.82,
+"descontos": 710.34,
 "partes": {
 "salario": 4692.82
+},
+"fg": []
+},
+{
+"nome": "JULIO GOLIN",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "01/01/2000",
+"rescisao": "",
+"bruto": 2815.69,
+"descontos": 0.0,
+"partes": {
+"salario": 2815.69
 },
 "fg": []
 },
@@ -10768,11 +10795,18 @@
 "admissao": "04/03/2008",
 "rescisao": "",
 "bruto": 16651.93,
+"descontos": 4992.37,
 "partes": {
 "salario": 8776.41,
-"outros": 7875.52
+"gratificacoes": 4518.34,
+"adicionais": 2808.45,
+"outros": 548.73
 },
-"fg": []
+"fg": [
+"Função gratificada",
+"Gratificação de qualidade",
+"Gratificação membro conselho FUNPREV"
+]
 },
 {
 "nome": "LUCIANA ZANOVELLO",
@@ -10782,6 +10816,7 @@
 "admissao": "01/01/2025",
 "rescisao": "",
 "bruto": 4692.82,
+"descontos": 699.33,
 "partes": {
 "salario": 4692.82
 },
@@ -10795,11 +10830,16 @@
 "admissao": "01/07/2016",
 "rescisao": "",
 "bruto": 8762.45,
+"descontos": 2136.09,
 "partes": {
 "salario": 5320.37,
-"outros": 3442.08
+"adicionais": 744.85,
+"gratificacoes": 1596.11,
+"outros": 1101.12
 },
-"fg": []
+"fg": [
+"Gratificação de qualidade"
+]
 },
 {
 "nome": "MARCELE CASIA CAZAROTTO",
@@ -10809,6 +10849,7 @@
 "admissao": "01/01/2025",
 "rescisao": "",
 "bruto": 4692.82,
+"descontos": 710.34,
 "partes": {
 "salario": 4692.82
 },
@@ -10822,6 +10863,7 @@
 "admissao": "01/01/2025",
 "rescisao": "",
 "bruto": 7238.33,
+"descontos": 1603.81,
 "partes": {
 "salario": 7040.1,
 "outros": 198.23
@@ -10836,6 +10878,7 @@
 "admissao": "01/01/2025",
 "rescisao": "",
 "bruto": 4692.82,
+"descontos": 710.34,
 "partes": {
 "salario": 4692.82
 },
@@ -10849,6 +10892,7 @@
 "admissao": "01/01/2025",
 "rescisao": "",
 "bruto": 4692.82,
+"descontos": 710.34,
 "partes": {
 "salario": 4692.82
 },
@@ -10862,22 +10906,27 @@
 "admissao": "09/05/2013",
 "rescisao": "",
 "bruto": 7185.13,
+"descontos": 910.24,
 "partes": {
-"salario": 2765.71,
-"outros": 4419.42
+"outros": 6036.41,
+"adicionais": 1010.43,
+"gratificacoes": 138.29
 },
-"fg": []
+"fg": [
+"Gratificação de qualidade"
+]
 }
 ],
 "fora": {
 "aposentadosPensionistas": {
-"n": 1,
-"total": 2815.69
+"n": 0,
+"total": 0.0
 },
 "estagiariosAprendizes": {
 "n": 0,
 "total": 0.0
 }
-}
+},
+"detalhe": true
 }
 }

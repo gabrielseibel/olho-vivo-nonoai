@@ -1,0 +1,10142 @@
+{
+"referencia": "2024-07",
+"pessoas": [
+{
+"nome": "ABRELINA QUARESMA DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/06/2009",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "ADAIR CESAR PADILHA",
+"funcao": "OPERADOR DE MAQUINAS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/07/2024",
+"rescisao": "",
+"bruto": 2776.77,
+"descontos": 347.05,
+"partes": {
+"salario": 2360.89,
+"outros": 415.88
+},
+"fg": []
+},
+{
+"nome": "ADAO FRAGATA DOS SANTOS SOBRINHO",
+"funcao": "OPERADOR DE MAQUINAS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "02/07/2012",
+"rescisao": "",
+"bruto": 7510.34,
+"descontos": 1547.27,
+"partes": {
+"salario": 3174.08,
+"outros": 4336.26
+},
+"fg": []
+},
+{
+"nome": "ADEMAR CIEPLAK",
+"funcao": "CC6 - ASSESSOR DE ASSUNTOS COMUNITARIOS",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "04/02/2021",
+"rescisao": "",
+"bruto": 4031.46,
+"descontos": 520.58,
+"partes": {
+"salario": 4031.46
+},
+"fg": []
+},
+{
+"nome": "ADEMILSO MANICA",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "08/03/1995",
+"rescisao": "",
+"bruto": 6326.43,
+"descontos": 1405.81,
+"partes": {
+"salario": 3249.77,
+"outros": 3076.66
+},
+"fg": []
+},
+{
+"nome": "ADEMIR MIGUEL ALTHAUS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/03/2018",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "ADEMIR SCHUARTZ",
+"funcao": "CC1 - CHEFE EQUIPE DE S. GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "12/04/2021",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 105.9,
+"partes": {
+"salario": 1249.68,
+"outros": 162.32
+},
+"fg": []
+},
+{
+"nome": "ADENIR SERPA",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 7741.02,
+"descontos": 1711.55,
+"partes": {
+"salario": 3222.91,
+"outros": 4518.11
+},
+"fg": []
+},
+{
+"nome": "ADILIO DE CAMPOS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/06/2020",
+"rescisao": "",
+"bruto": 2174.93,
+"descontos": 0.0,
+"partes": {
+"salario": 2174.93
+},
+"fg": []
+},
+{
+"nome": "ADONIS LUIZ DE BARROS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/10/2015",
+"rescisao": "",
+"bruto": 19045.63,
+"descontos": 4777.75,
+"partes": {
+"salario": 19045.63
+},
+"fg": []
+},
+{
+"nome": "ADRIAJARA FORTES DE OLIVEIRA",
+"funcao": "CONSELHO TUTELAR",
+"lotacao": "CONSELHO TUTELAR",
+"regime": "Conselho tutelar (mandato)",
+"admissao": "10/01/2024",
+"rescisao": "",
+"bruto": 1582.38,
+"descontos": 174.06,
+"partes": {
+"salario": 1582.38
+},
+"fg": []
+},
+{
+"nome": "ADRIANA BRINGHENTI",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "03/04/2006",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "ADRIANA GOLIN",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/03/1999",
+"rescisao": "",
+"bruto": 7494.11,
+"descontos": 1710.32,
+"partes": {
+"salario": 4032.51,
+"outros": 3461.6
+},
+"fg": []
+},
+{
+"nome": "ADRIANE LUCIA ZANCHETT CERESOLI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/03/2022",
+"rescisao": "",
+"bruto": 5764.63,
+"descontos": 689.27,
+"partes": {
+"salario": 5764.63
+},
+"fg": []
+},
+{
+"nome": "ADRIANE PERIN DE OLIVEIRA",
+"funcao": "PREFEITO(a) MUNICIPAL",
+"lotacao": "GABINETE E GOVERNO",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 19045.63,
+"descontos": 4896.19,
+"partes": {
+"salario": 19045.63
+},
+"fg": []
+},
+{
+"nome": "ADRIANO CASTRO DA SILVA",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/02/2019",
+"rescisao": "",
+"bruto": 3855.11,
+"descontos": 564.88,
+"partes": {
+"salario": 2663.57,
+"outros": 1191.54
+},
+"fg": []
+},
+{
+"nome": "ADROALDO DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/02/2018",
+"rescisao": "",
+"bruto": 1680.02,
+"descontos": 0.0,
+"partes": {
+"salario": 1680.02
+},
+"fg": []
+},
+{
+"nome": "ALAOR GRANVILLE",
+"funcao": "OPERARIO",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/06/2012",
+"rescisao": "",
+"bruto": 3064.37,
+"descontos": 354.38,
+"partes": {
+"salario": 2002.1,
+"outros": 1062.27
+},
+"fg": []
+},
+{
+"nome": "ALCIDES MILER DOS SANTOS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "06/05/1992",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "ALCIDES RIBEIRO MAGALHAES",
+"funcao": "CC2 - COORD. SERVICOS GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "16/07/2024",
+"rescisao": "",
+"bruto": 806.27,
+"descontos": 60.47,
+"partes": {
+"salario": 806.27
+},
+"fg": []
+},
+{
+"nome": "ALCIRIA ANGULERI",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "15/06/2017",
+"rescisao": "",
+"bruto": 3012.21,
+"descontos": 0.0,
+"partes": {
+"salario": 3012.21
+},
+"fg": []
+},
+{
+"nome": "ALDO SPERRY JUNIOR",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2015",
+"rescisao": "",
+"bruto": 19045.63,
+"descontos": 1458.6,
+"partes": {
+"salario": 19045.63
+},
+"fg": []
+},
+{
+"nome": "ALESSANDRA DA SILVA",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/02/2024",
+"rescisao": "",
+"bruto": 2983.77,
+"descontos": 429.71,
+"partes": {
+"salario": 2983.77
+},
+"fg": []
+},
+{
+"nome": "ALEXANDRA DE OLIVEIRA",
+"funcao": "PROFESSOR DE MATEMATICA - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2006",
+"rescisao": "",
+"bruto": 9907.61,
+"descontos": 2275.1,
+"partes": {
+"salario": 3332.65,
+"outros": 6574.96
+},
+"fg": []
+},
+{
+"nome": "ALEXANDRO COPELLI",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/07/2024",
+"rescisao": "",
+"bruto": 2586.08,
+"descontos": 320.35,
+"partes": {
+"salario": 2179.28,
+"outros": 406.8
+},
+"fg": []
+},
+{
+"nome": "ALICIANI POLONI DE ARRUDA",
+"funcao": "MERENDEIRA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/06/2012",
+"rescisao": "",
+"bruto": 2961.56,
+"descontos": 378.61,
+"partes": {
+"salario": 2050.94,
+"outros": 910.62
+},
+"fg": []
+},
+{
+"nome": "ALINE LUNARDI",
+"funcao": "ASSISTENTE SOCIAL",
+"lotacao": "ASSISTÊNCIA SOCIAL",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "02/07/2012",
+"rescisao": "",
+"bruto": 6055.16,
+"descontos": 1383.77,
+"partes": {
+"salario": 4883.19,
+"outros": 1171.97
+},
+"fg": []
+},
+{
+"nome": "ALINE ROMANOVSKI",
+"funcao": "TECNICO DE ENFERMAGEM",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "22/11/2020",
+"rescisao": "",
+"bruto": 3596.72,
+"descontos": 403.77,
+"partes": {
+"salario": 2824.56,
+"outros": 772.16
+},
+"fg": []
+},
+{
+"nome": "ALISANDRA MOURA GENEDESI",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2006",
+"rescisao": "",
+"bruto": 6042.84,
+"descontos": 1417.4,
+"partes": {
+"salario": 3332.65,
+"outros": 2710.19
+},
+"fg": []
+},
+{
+"nome": "ALISANDRA MOURA GENEDESI",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2919.51,
+"descontos": 764.74,
+"partes": {
+"salario": 2754.25,
+"outros": 165.26
+},
+"fg": []
+},
+{
+"nome": "ALMERINDA TEIXEIRA",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/06/2012",
+"rescisao": "",
+"bruto": 3269.87,
+"descontos": 398.56,
+"partes": {
+"salario": 2002.1,
+"outros": 1267.77
+},
+"fg": []
+},
+{
+"nome": "ALTAIR FRANCISCO PICOLI",
+"funcao": "CC4 - CHEFE DE DEPARTAMENTO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "17/02/2021",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 322.21,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "ALTAIR FRANCISCO PICOLI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2014",
+"rescisao": "",
+"bruto": 4432.27,
+"descontos": 115.19,
+"partes": {
+"salario": 4432.27
+},
+"fg": []
+},
+{
+"nome": "ALVARO MIGUEL FARIAS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/10/2020",
+"rescisao": "",
+"bruto": 6790.87,
+"descontos": 971.49,
+"partes": {
+"salario": 6790.87
+},
+"fg": []
+},
+{
+"nome": "ALVARO SENA DOS SANTOS",
+"funcao": "CC2 - COORD. TRABALHOS SOCIAIS",
+"lotacao": "ASSISTÊNCIA SOCIAL",
+"regime": "Cargo em comissão",
+"admissao": "14/03/2022",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 123.94,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "AMANDA CARVALHO RODRIGUES",
+"funcao": "AGENTE DE COMBATE ÀS ENDEMIAS",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "05/05/2022",
+"rescisao": "",
+"bruto": 3012.27,
+"descontos": 274.41,
+"partes": {
+"salario": 2729.87,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "AMANDA LOTERMANN SOARES",
+"funcao": "CC4 - COORD. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Cargo em comissão",
+"admissao": "02/10/2023",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "AMELIA DE OLIVEIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/06/2009",
+"rescisao": "",
+"bruto": 3785.13,
+"descontos": 188.88,
+"partes": {
+"salario": 2002.1,
+"outros": 1783.03
+},
+"fg": []
+},
+{
+"nome": "ANA CAROLINA DE OLIVEIRA",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 5159.63,
+"descontos": 766.28,
+"partes": {
+"salario": 2754.25,
+"outros": 2405.38
+},
+"fg": []
+},
+{
+"nome": "ANA CAROLINE VOLTAN",
+"funcao": "CC4 - SEC. JUNTA MILI",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "05/09/2023",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "ANA CASSIA DE OLIVEIRA BATISTELLA",
+"funcao": "CC2 - COORD. TRABALHOS SOCIAIS",
+"lotacao": "ASSISTÊNCIA SOCIAL",
+"regime": "Cargo em comissão",
+"admissao": "01/03/2023",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 123.94,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "ANA CLAUDIA BARBIERI",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "02/03/2009",
+"rescisao": "",
+"bruto": 6760.96,
+"descontos": 1364.4,
+"partes": {
+"salario": 3332.65,
+"outros": 3428.31
+},
+"fg": []
+},
+{
+"nome": "ANA CLAUDIA FERRAO",
+"funcao": "ENFERMEIRO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "24/10/2019",
+"rescisao": "",
+"bruto": 5477.86,
+"descontos": 1037.94,
+"partes": {
+"salario": 3766.64,
+"outros": 1711.22
+},
+"fg": []
+},
+{
+"nome": "ANA CLAUDIA FORNARI",
+"funcao": "TEC. ENFERMAGEM",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "13/07/2012",
+"rescisao": "",
+"bruto": 4892.42,
+"descontos": 897.91,
+"partes": {
+"salario": 3418.22,
+"outros": 1474.2
+},
+"fg": []
+},
+{
+"nome": "ANA CLAUDIA GOSCH",
+"funcao": "OFICIAL ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "12/02/2019",
+"rescisao": "",
+"bruto": 4285.73,
+"descontos": 701.87,
+"partes": {
+"salario": 2623.21,
+"outros": 1662.52
+},
+"fg": []
+},
+{
+"nome": "ANA CLAUDIA VOLTAN",
+"funcao": "CONSELHO TUTELAR",
+"lotacao": "CONSELHO TUTELAR",
+"regime": "Conselho tutelar (mandato)",
+"admissao": "10/01/2024",
+"rescisao": "",
+"bruto": 1582.38,
+"descontos": 174.06,
+"partes": {
+"salario": 1582.38
+},
+"fg": []
+},
+{
+"nome": "ANA DE FATIMA OSMARIN",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2010",
+"rescisao": "",
+"bruto": 4159.13,
+"descontos": 273.03,
+"partes": {
+"salario": 4159.13
+},
+"fg": []
+},
+{
+"nome": "ANA MARIA PADILHA PEREIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2015",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "ANA MARIA THOME",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "16/12/2022",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "ANA MARIA VAZ BARBOSA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/05/2016",
+"rescisao": "",
+"bruto": 3053.79,
+"descontos": 0.0,
+"partes": {
+"salario": 2002.1,
+"outros": 1051.69
+},
+"fg": []
+},
+{
+"nome": "ANA PAULA DALCERO",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 2864.42,
+"descontos": 621.68,
+"partes": {
+"salario": 2754.25,
+"outros": 110.17
+},
+"fg": []
+},
+{
+"nome": "ANA PAULA DALCERO",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/02/2024",
+"rescisao": "",
+"bruto": 2754.25,
+"descontos": 597.76,
+"partes": {
+"salario": 2754.25
+},
+"fg": []
+},
+{
+"nome": "ANA PAULA GABRIEL",
+"funcao": "TEC. ENFERMAGEM",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/06/2012",
+"rescisao": "",
+"bruto": 6145.59,
+"descontos": 1299.32,
+"partes": {
+"salario": 3418.22,
+"outros": 2727.37
+},
+"fg": []
+},
+{
+"nome": "ANA PAULA PERTILE",
+"funcao": "MERENDEIRA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 2686.98,
+"descontos": 329.85,
+"partes": {
+"salario": 1695.0,
+"outros": 991.98
+},
+"fg": []
+},
+{
+"nome": "ANA PAULA ZANATTO PINTO",
+"funcao": "PROFESSOR DE CIENCIAS FISICAS E BIOLOGICAS",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "22/02/2010",
+"rescisao": "",
+"bruto": 6138.76,
+"descontos": 1095.2,
+"partes": {
+"salario": 2777.2,
+"outros": 3361.56
+},
+"fg": []
+},
+{
+"nome": "ANA ROBERTA ANTUNES COSTA KARLING",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "12/06/2024",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "ANAIR BRINGHENTI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/2019",
+"rescisao": "",
+"bruto": 6058.48,
+"descontos": 770.08,
+"partes": {
+"salario": 6058.48
+},
+"fg": []
+},
+{
+"nome": "ANAIR TERESINHA DAL PUPPO FURINI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/10/2020",
+"rescisao": "",
+"bruto": 2695.95,
+"descontos": 32.76,
+"partes": {
+"salario": 2695.95
+},
+"fg": []
+},
+{
+"nome": "ANDREA ROEDER SCHWANKE",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 2864.42,
+"descontos": 404.05,
+"partes": {
+"salario": 2754.25,
+"outros": 110.17
+},
+"fg": []
+},
+{
+"nome": "ANDREIA DOS SANTOS",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "17/02/2014",
+"rescisao": "",
+"bruto": 2317.3,
+"descontos": 324.42,
+"partes": {
+"salario": 1997.67,
+"outros": 319.63
+},
+"fg": []
+},
+{
+"nome": "ANDREIA MARIA GASPARINI POGLIA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "17/04/2006",
+"rescisao": "",
+"bruto": 3635.61,
+"descontos": 545.61,
+"partes": {
+"salario": 2754.25,
+"outros": 881.36
+},
+"fg": []
+},
+{
+"nome": "ANDREIA VIGNE RODRIGUES",
+"funcao": "PROFESSOR DE EDUCAÇÃO ARTISTICA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "02/03/2009",
+"rescisao": "",
+"bruto": 4199.14,
+"descontos": 691.25,
+"partes": {
+"salario": 3332.65,
+"outros": 866.49
+},
+"fg": []
+},
+{
+"nome": "ANDRESSA PEREIRA",
+"funcao": "PROFESSOR DE MATEMATICA - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "24/08/2023",
+"rescisao": "",
+"bruto": 5049.46,
+"descontos": 731.88,
+"partes": {
+"salario": 2754.25,
+"outros": 2295.21
+},
+"fg": []
+},
+{
+"nome": "ANDRIANA BOSCO GALIAZZI",
+"funcao": "PROFESSOR DE PORTUGUES",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "28/02/2008",
+"rescisao": "",
+"bruto": 5020.98,
+"descontos": 851.7,
+"partes": {
+"salario": 3332.65,
+"outros": 1688.33
+},
+"fg": []
+},
+{
+"nome": "ANGELA BRAMBILA COMINETTI",
+"funcao": "OFICIAL ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "31/10/2003",
+"rescisao": "",
+"bruto": 5474.04,
+"descontos": 1568.17,
+"partes": {
+"salario": 3491.48,
+"outros": 1982.56
+},
+"fg": []
+},
+{
+"nome": "ANGELA MARIA DE BARROS",
+"funcao": "PSICOLOGO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "02/02/2016",
+"rescisao": "",
+"bruto": 4971.96,
+"descontos": 995.38,
+"partes": {
+"salario": 4439.25,
+"outros": 532.71
+},
+"fg": []
+},
+{
+"nome": "ANGELA STRADIOTTI FABRIZZIO",
+"funcao": "AGENTE DE COMBATE ÀS ENDEMIAS",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "05/05/2022",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "ANGELA VITORAZZI VARGAS",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "10/11/2010",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "ANGELINA BORTOLI",
+"funcao": "ENFERMEIRO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "15/04/2013",
+"rescisao": "",
+"bruto": 8156.15,
+"descontos": 934.11,
+"partes": {
+"salario": 4883.19,
+"outros": 3272.96
+},
+"fg": []
+},
+{
+"nome": "ANGELITA DE FATIMA SOARES",
+"funcao": "OFICIAL ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "17/09/2019",
+"rescisao": "",
+"bruto": 3475.06,
+"descontos": 596.2,
+"partes": {
+"salario": 2623.21,
+"outros": 851.85
+},
+"fg": []
+},
+{
+"nome": "ANGELO PIRES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/06/2012",
+"rescisao": "",
+"bruto": 4971.92,
+"descontos": 34.01,
+"partes": {
+"salario": 3222.91,
+"outros": 1749.01
+},
+"fg": []
+},
+{
+"nome": "ANTONINHO ARI ANTUNES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "04/05/2020",
+"rescisao": "",
+"bruto": 4431.51,
+"descontos": 0.0,
+"partes": {
+"salario": 2954.34,
+"outros": 1477.17
+},
+"fg": []
+},
+{
+"nome": "ANTONIO EDERLI DIAS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/06/2010",
+"rescisao": "",
+"bruto": 2642.77,
+"descontos": 0.0,
+"partes": {
+"salario": 2002.1,
+"outros": 640.67
+},
+"fg": []
+},
+{
+"nome": "ANTONIO ITACIR FELIPE DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/03/2024",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "ANTONIO MODESTO FERRON",
+"funcao": "FISCAL",
+"lotacao": "FAZENDA E CONTROLE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/02/2005",
+"rescisao": "",
+"bruto": 6200.06,
+"descontos": 1371.72,
+"partes": {
+"salario": 3491.48,
+"outros": 2708.58
+},
+"fg": []
+},
+{
+"nome": "ANTONIO MOZARTE LEMES DE OLIVEIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/10/2019",
+"rescisao": "",
+"bruto": 3965.3,
+"descontos": 229.42,
+"partes": {
+"salario": 2202.3,
+"outros": 1763.0
+},
+"fg": []
+},
+{
+"nome": "ARI TORRES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "04/03/2019",
+"rescisao": "",
+"bruto": 4009.35,
+"descontos": 0.0,
+"partes": {
+"salario": 2202.3,
+"outros": 1807.05
+},
+"fg": []
+},
+{
+"nome": "ARLETE MARIA GIOLO",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/02/2017",
+"rescisao": "",
+"bruto": 4276.44,
+"descontos": 709.75,
+"partes": {
+"salario": 3029.68,
+"outros": 1246.76
+},
+"fg": []
+},
+{
+"nome": "ARLI DE FATIMA FAVERO",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2006",
+"rescisao": "",
+"bruto": 5191.4,
+"descontos": 1359.24,
+"partes": {
+"salario": 3332.65,
+"outros": 1858.75
+},
+"fg": []
+},
+{
+"nome": "ARLI DE FATIMA FAVERO",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/02/2017",
+"rescisao": "",
+"bruto": 3332.65,
+"descontos": 907.47,
+"partes": {
+"salario": 3029.68,
+"outros": 302.97
+},
+"fg": []
+},
+{
+"nome": "ATAIDE MEDEIROS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/2013",
+"rescisao": "",
+"bruto": 6726.95,
+"descontos": 342.47,
+"partes": {
+"salario": 2954.34,
+"outros": 3772.61
+},
+"fg": []
+},
+{
+"nome": "BARBARA DE ABREU",
+"funcao": "ATENDENTE DE FARMACIA",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "16/01/2014",
+"rescisao": "",
+"bruto": 3131.71,
+"descontos": 442.56,
+"partes": {
+"salario": 2441.6,
+"outros": 690.11
+},
+"fg": []
+},
+{
+"nome": "BARBARA DEFANT",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 2310.43,
+"descontos": 277.13,
+"partes": {
+"salario": 1816.06,
+"outros": 494.37
+},
+"fg": []
+},
+{
+"nome": "BEATRIZ FERRAO WIEDENHOFT PLAUTH",
+"funcao": "ATENDENTE DE CRECHE",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "18/07/2022",
+"rescisao": "",
+"bruto": 2146.99,
+"descontos": 172.04,
+"partes": {
+"salario": 1816.06,
+"outros": 330.93
+},
+"fg": []
+},
+{
+"nome": "BIANCA ALVES DA SILVEIRA",
+"funcao": "CC1 - CHEFE EQUIPE DE S. GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "08/07/2024",
+"rescisao": "",
+"bruto": 958.07,
+"descontos": 71.85,
+"partes": {
+"salario": 958.07
+},
+"fg": []
+},
+{
+"nome": "CAMILA CENA SERAPIO",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "13/06/2012",
+"rescisao": "",
+"bruto": 4150.33,
+"descontos": 515.91,
+"partes": {
+"salario": 2002.1,
+"outros": 2148.23
+},
+"fg": []
+},
+{
+"nome": "CAMILA DALL ACQUA DE OLIVEIRA",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "07/05/2021",
+"rescisao": "",
+"bruto": 3552.95,
+"descontos": 463.93,
+"partes": {
+"salario": 2754.25,
+"outros": 798.7
+},
+"fg": []
+},
+{
+"nome": "CAMILA DE OLIVEIRA GONCALVES",
+"funcao": "AGENTE DE SAÚDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "22/11/2020",
+"rescisao": "",
+"bruto": 2918.13,
+"descontos": 256.05,
+"partes": {
+"salario": 2635.73,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "CAMILA DEVITTE",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/05/2024",
+"rescisao": "",
+"bruto": 5049.46,
+"descontos": 872.02,
+"partes": {
+"salario": 2754.25,
+"outros": 2295.21
+},
+"fg": []
+},
+{
+"nome": "CAMILA FELIPE MORAIS",
+"funcao": "CC4 - CHEFE DE DEPARTAMENTO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "02/05/2024",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "CARBAJAL FERREIRA FORTES",
+"funcao": "OPERARIO",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "24/08/2021",
+"rescisao": "",
+"bruto": 1737.36,
+"descontos": 994.8,
+"partes": {
+"salario": 1654.63,
+"outros": 82.73
+},
+"fg": []
+},
+{
+"nome": "CARINA CARNEIRO LEITE FERREIRA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 5159.63,
+"descontos": 723.62,
+"partes": {
+"salario": 2754.25,
+"outros": 2405.38
+},
+"fg": []
+},
+{
+"nome": "CARINA DE BORBA",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "04/02/2016",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "CARINA VIEIRA DA SILVA",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "01/08/2016",
+"rescisao": "",
+"bruto": 3084.4,
+"descontos": 288.47,
+"partes": {
+"salario": 2824.0,
+"outros": 260.4
+},
+"fg": []
+},
+{
+"nome": "CARLA ANDIARA GOSCH",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/02/2024",
+"rescisao": "",
+"bruto": 2754.25,
+"descontos": 678.59,
+"partes": {
+"salario": 2754.25
+},
+"fg": []
+},
+{
+"nome": "CARLA ANDIARA GOSCH",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/02/2008",
+"rescisao": "",
+"bruto": 4532.4,
+"descontos": 1116.7,
+"partes": {
+"salario": 3332.65,
+"outros": 1199.75
+},
+"fg": []
+},
+{
+"nome": "CARLINHOS ANTUNES DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "04/02/2019",
+"rescisao": "",
+"bruto": 3633.8,
+"descontos": 163.63,
+"partes": {
+"salario": 2422.53,
+"outros": 1211.27
+},
+"fg": []
+},
+{
+"nome": "CARLOS CAMARGO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/06/2013",
+"rescisao": "",
+"bruto": 5167.02,
+"descontos": 54.73,
+"partes": {
+"salario": 2422.53,
+"outros": 2744.49
+},
+"fg": []
+},
+{
+"nome": "CARLOS DE LIMA",
+"funcao": "CC2 - COORD. SERVICOS GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "08/11/2023",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 123.94,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "CARMEN LUCIA MATTIELLO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/1986",
+"rescisao": "",
+"bruto": 5109.65,
+"descontos": 46.13,
+"partes": {
+"salario": 2929.92,
+"outros": 2179.73
+},
+"fg": []
+},
+{
+"nome": "CARMEN LUCIA STELLA OLTRAMARI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/05/2017",
+"rescisao": "",
+"bruto": 5409.14,
+"descontos": 591.51,
+"partes": {
+"salario": 5409.14
+},
+"fg": []
+},
+{
+"nome": "CAROLAINE SCHVARTZ",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "24/08/2021",
+"rescisao": "",
+"bruto": 1654.63,
+"descontos": 231.65,
+"partes": {
+"salario": 1654.63
+},
+"fg": []
+},
+{
+"nome": "CASSIA DINIZ FACCO",
+"funcao": "FARMACEUTICO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "03/04/2006",
+"rescisao": "",
+"bruto": 7910.59,
+"descontos": 1978.06,
+"partes": {
+"salario": 5371.5,
+"outros": 2539.09
+},
+"fg": []
+},
+{
+"nome": "CELSO TORRES DE ALMEIDA",
+"funcao": "OPERARIO",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/06/2012",
+"rescisao": "",
+"bruto": 3147.1,
+"descontos": 511.2,
+"partes": {
+"salario": 2002.1,
+"outros": 1145.0
+},
+"fg": []
+},
+{
+"nome": "CICERO DA COSTA",
+"funcao": "VIGILANTE",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "23/07/2012",
+"rescisao": "",
+"bruto": 3395.3,
+"descontos": 402.66,
+"partes": {
+"salario": 2002.1,
+"outros": 1393.2
+},
+"fg": []
+},
+{
+"nome": "CLAIR MOSSI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/03/2016",
+"rescisao": "",
+"bruto": 8848.42,
+"descontos": 1470.8,
+"partes": {
+"salario": 8848.42
+},
+"fg": []
+},
+{
+"nome": "CLARA MARLENE PINTO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/05/2019",
+"rescisao": "",
+"bruto": 3105.87,
+"descontos": 0.0,
+"partes": {
+"salario": 3105.87
+},
+"fg": []
+},
+{
+"nome": "CLARICE MARIA STOCKER",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/07/2023",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "CLARICE TERESINHA DA SILVA",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "13/06/2012",
+"rescisao": "",
+"bruto": 3309.91,
+"descontos": 407.17,
+"partes": {
+"salario": 2002.1,
+"outros": 1307.81
+},
+"fg": []
+},
+{
+"nome": "CLARISSE DAS GRACAS PASQUALLI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/2019",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "CLAUDECIR DE OLIVEIRA",
+"funcao": "VIGILANTE",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2013",
+"rescisao": "",
+"bruto": 3435.34,
+"descontos": 397.51,
+"partes": {
+"salario": 2002.1,
+"outros": 1433.24
+},
+"fg": []
+},
+{
+"nome": "CLAUDIA APARECIDA MICHELS",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "03/04/2006",
+"rescisao": "",
+"bruto": 2918.13,
+"descontos": 251.3,
+"partes": {
+"salario": 2635.73,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "CLAUDIA BOITA",
+"funcao": "AUXILIAR EM SAUDE BUCAL",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "29/06/2012",
+"rescisao": "",
+"bruto": 3600.56,
+"descontos": 519.29,
+"partes": {
+"salario": 2197.43,
+"outros": 1403.13
+},
+"fg": []
+},
+{
+"nome": "CLAUDIA MORAIS DE OLIVEIRA",
+"funcao": "TELEFONISTA/RECEPCIONISTA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/08/1996",
+"rescisao": "",
+"bruto": 4407.82,
+"descontos": 807.23,
+"partes": {
+"salario": 2836.16,
+"outros": 1571.66
+},
+"fg": []
+},
+{
+"nome": "CLAUDIA REGINA MACHADO BERTHOLDO",
+"funcao": "AUDITOR DE CONTROLE INTERNO",
+"lotacao": "FAZENDA E CONTROLE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "02/05/2022",
+"rescisao": "",
+"bruto": 4237.47,
+"descontos": 845.11,
+"partes": {
+"salario": 4035.69,
+"outros": 201.78
+},
+"fg": []
+},
+{
+"nome": "CLAUDIA SCHWANTZ FAVERO",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "13/09/2021",
+"rescisao": "",
+"bruto": 2146.99,
+"descontos": 254.25,
+"partes": {
+"salario": 1816.06,
+"outros": 330.93
+},
+"fg": []
+},
+{
+"nome": "CLAUDINEI VARGAS",
+"funcao": "PROFESSOR DE CIENCIAS FISICAS E BIOLOGICAS",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/02/2024",
+"rescisao": "",
+"bruto": 2754.25,
+"descontos": 385.6,
+"partes": {
+"salario": 2754.25
+},
+"fg": []
+},
+{
+"nome": "CLAUDIO ROBERTO FORTES",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "01/02/2019",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "CLAUDIOMIRO MACHADO",
+"funcao": "CC4 - CHEFE DE DEPARTAMENTO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "01/02/2021",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "CLAUDIOMIRO PIRES",
+"funcao": "AGENTE DE COMBATE ÀS ENDEMIAS",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "05/07/2020",
+"rescisao": "",
+"bruto": 3812.4,
+"descontos": 356.3,
+"partes": {
+"salario": 3388.8,
+"outros": 423.6
+},
+"fg": []
+},
+{
+"nome": "CLAUNEI LUIZ RIBEIRO",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "08/03/1995",
+"rescisao": "",
+"bruto": 9240.07,
+"descontos": 2311.66,
+"partes": {
+"salario": 3899.73,
+"outros": 5340.34
+},
+"fg": []
+},
+{
+"nome": "CLEITON JOSE KRISTIUK",
+"funcao": "VIGILANTE",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/06/2012",
+"rescisao": "",
+"bruto": 3475.38,
+"descontos": 405.7,
+"partes": {
+"salario": 2002.1,
+"outros": 1473.28
+},
+"fg": []
+},
+{
+"nome": "CLEONICE TEREZINHA LONGHINOTTI",
+"funcao": "PROFESSOR DE HISTÓRIA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/05/2017",
+"rescisao": "",
+"bruto": 8358.33,
+"descontos": 1930.87,
+"partes": {
+"salario": 3665.92,
+"outros": 4692.41
+},
+"fg": []
+},
+{
+"nome": "CLEUSA LONGHINOTTI FERNANDES",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "02/03/2021",
+"rescisao": "",
+"bruto": 1807.98,
+"descontos": 0.0,
+"partes": {
+"salario": 1807.98
+},
+"fg": []
+},
+{
+"nome": "CLOVIS ROBERTO BARDEMAKER LINHARES",
+"funcao": "OFICIAL ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2019",
+"rescisao": "",
+"bruto": 5557.01,
+"descontos": 939.49,
+"partes": {
+"salario": 2623.21,
+"outros": 2933.8
+},
+"fg": []
+},
+{
+"nome": "CRISTINA ELISA DALBOSCO GUAREZI",
+"funcao": "ENGENHEIRO",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "15/06/2004",
+"rescisao": "",
+"bruto": 12538.31,
+"descontos": 3670.14,
+"partes": {
+"salario": 7522.52,
+"outros": 5015.79
+},
+"fg": []
+},
+{
+"nome": "DAIANA BALESTRIN",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "01/02/2018",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "DAIANE TOMAZ TEIXEIRA",
+"funcao": "CC2 - COORD. SERVICOS GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "11/04/2024",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 123.94,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "DALILA MARTINS DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2018",
+"rescisao": "",
+"bruto": 3259.4,
+"descontos": 107.47,
+"partes": {
+"salario": 2202.3,
+"outros": 1057.1
+},
+"fg": []
+},
+{
+"nome": "DANIEL DA SILVA",
+"funcao": "OPERARIO",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "24/08/2021",
+"rescisao": "",
+"bruto": 3220.94,
+"descontos": 273.0,
+"partes": {
+"salario": 1654.63,
+"outros": 1566.31
+},
+"fg": []
+},
+{
+"nome": "DANIELI PAIANO",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "24/08/2021",
+"rescisao": "",
+"bruto": 2399.21,
+"descontos": 243.23,
+"partes": {
+"salario": 1654.63,
+"outros": 744.58
+},
+"fg": []
+},
+{
+"nome": "DANILO DE CHAVES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "12/03/2018",
+"rescisao": "",
+"bruto": 5885.03,
+"descontos": 722.38,
+"partes": {
+"salario": 3545.2,
+"outros": 2339.83
+},
+"fg": []
+},
+{
+"nome": "DARIANA MARIA DAMIN",
+"funcao": "PROFESSOR DE LINGUA INGLESA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/02/2024",
+"rescisao": "",
+"bruto": 3213.27,
+"descontos": 385.6,
+"partes": {
+"salario": 2754.25,
+"outros": 459.02
+},
+"fg": []
+},
+{
+"nome": "DEBORA APARECIDA VOLTAN TEODORO",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/03/1997",
+"rescisao": "",
+"bruto": 5092.6,
+"descontos": 843.65,
+"partes": {
+"salario": 2422.53,
+"outros": 2670.07
+},
+"fg": []
+},
+{
+"nome": "DEBORA ZAVORSKI BARDEN",
+"funcao": "PROFESSOR CPA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 2864.42,
+"descontos": 595.66,
+"partes": {
+"salario": 2754.25,
+"outros": 110.17
+},
+"fg": []
+},
+{
+"nome": "DEBORA ZAVORSKI BARDEN",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/02/2024",
+"rescisao": "",
+"bruto": 2754.25,
+"descontos": 572.74,
+"partes": {
+"salario": 2754.25
+},
+"fg": []
+},
+{
+"nome": "DECIMO PEDRO VASSOLER DE MELLO",
+"funcao": "VICE PREFEITO",
+"lotacao": "GABINETE E GOVERNO",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 9234.27,
+"descontos": 2302.34,
+"partes": {
+"salario": 9234.27
+},
+"fg": []
+},
+{
+"nome": "DENIZE DOS SANTOS RODRIGUES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/09/2021",
+"rescisao": "",
+"bruto": 1943.98,
+"descontos": 0.0,
+"partes": {
+"salario": 1943.98
+},
+"fg": []
+},
+{
+"nome": "DILANIA ARTUSO",
+"funcao": "MONITOR DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2014",
+"rescisao": "",
+"bruto": 3302.01,
+"descontos": 451.8,
+"partes": {
+"salario": 1997.67,
+"outros": 1304.34
+},
+"fg": []
+},
+{
+"nome": "DILETA DO PRADO OLIVEIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "03/01/2005",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "DIOGO FESTA BARLETE",
+"funcao": "MONITOR DE INFORMATICA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2013",
+"rescisao": "",
+"bruto": 5613.36,
+"descontos": 516.32,
+"partes": {
+"salario": 2636.91,
+"outros": 2976.45
+},
+"fg": []
+},
+{
+"nome": "DIRCEU COLACO",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "04/03/2016",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "DIRCEU LAURO G DE OLIVEIRA",
+"funcao": "CC2 - COORD. SERVICOS GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "01/02/2021",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 123.94,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "DIRLEIA TEREZINHA SCHNEIDER",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2001",
+"rescisao": "",
+"bruto": 5205.61,
+"descontos": 1030.65,
+"partes": {
+"salario": 3665.92,
+"outros": 1539.69
+},
+"fg": []
+},
+{
+"nome": "DOMINGOS DA SILVA LOPES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/06/2015",
+"rescisao": "",
+"bruto": 2236.59,
+"descontos": 0.0,
+"partes": {
+"salario": 2236.59
+},
+"fg": []
+},
+{
+"nome": "DOUGLAS SARTORETTO",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/02/2019",
+"rescisao": "",
+"bruto": 4966.98,
+"descontos": 739.93,
+"partes": {
+"salario": 2421.42,
+"outros": 2545.56
+},
+"fg": []
+},
+{
+"nome": "DULCE SONIA DURANTI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/08/2021",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "DULCIMAR SERPA CAVALHEIRO",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2161.11,
+"descontos": 302.56,
+"partes": {
+"salario": 1816.06,
+"outros": 345.05
+},
+"fg": []
+},
+{
+"nome": "EDICLEA MAYESKI",
+"funcao": "PROFESSOR DE CIENCIAS FISICAS E BIOLOGICAS",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2006",
+"rescisao": "",
+"bruto": 4399.1,
+"descontos": 804.33,
+"partes": {
+"salario": 3332.65,
+"outros": 1066.45
+},
+"fg": []
+},
+{
+"nome": "EDINEIA RENATA DOS SANTOS",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 7739.46,
+"descontos": 1476.54,
+"partes": {
+"salario": 2754.25,
+"outros": 4985.21
+},
+"fg": []
+},
+{
+"nome": "EDINILSE DA ROSA MONTEMEZZO",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2013",
+"rescisao": "",
+"bruto": 3024.33,
+"descontos": 345.77,
+"partes": {
+"salario": 2002.1,
+"outros": 1022.23
+},
+"fg": []
+},
+{
+"nome": "EDITE MARIA LONGHINOTTI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2019",
+"rescisao": "",
+"bruto": 4412.65,
+"descontos": 0.0,
+"partes": {
+"salario": 2422.53,
+"outros": 1990.12
+},
+"fg": []
+},
+{
+"nome": "EDSON DARCI PEREIRA SOARES",
+"funcao": "VIGILANTE",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "23/07/2012",
+"rescisao": "",
+"bruto": 3395.3,
+"descontos": 402.66,
+"partes": {
+"salario": 2002.1,
+"outros": 1393.2
+},
+"fg": []
+},
+{
+"nome": "EDSON MACHADO",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/07/2024",
+"rescisao": "",
+"bruto": 2586.08,
+"descontos": 320.35,
+"partes": {
+"salario": 2179.28,
+"outros": 406.8
+},
+"fg": []
+},
+{
+"nome": "EDUARDA DE LIMA",
+"funcao": "CC2 - COORD. SERVICOS GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "10/07/2023",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 123.94,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "ELAINE CLEVIA FACCO DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/05/2021",
+"rescisao": "",
+"bruto": 7584.31,
+"descontos": 1137.55,
+"partes": {
+"salario": 4224.7,
+"outros": 3359.61
+},
+"fg": []
+},
+{
+"nome": "ELAINE ISABEL MULLER",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/02/2017",
+"rescisao": "",
+"bruto": 3791.69,
+"descontos": 569.16,
+"partes": {
+"salario": 3029.68,
+"outros": 762.01
+},
+"fg": []
+},
+{
+"nome": "ELENIR RIBOLI VERDI",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2014",
+"rescisao": "",
+"bruto": 3632.53,
+"descontos": 540.94,
+"partes": {
+"salario": 1997.67,
+"outros": 1634.86
+},
+"fg": []
+},
+{
+"nome": "ELENIR ROCHA KUNZLER",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/02/2018",
+"rescisao": "",
+"bruto": 1916.79,
+"descontos": 0.0,
+"partes": {
+"salario": 1916.79
+},
+"fg": []
+},
+{
+"nome": "ELENITA CARESIA FERNANDES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/01/2019",
+"rescisao": "",
+"bruto": 2375.34,
+"descontos": 0.0,
+"partes": {
+"salario": 2375.34
+},
+"fg": []
+},
+{
+"nome": "ELIANDRO FAVERO",
+"funcao": "OPERADOR DE MAQUINAS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/08/2021",
+"rescisao": "",
+"bruto": 3783.35,
+"descontos": 486.95,
+"partes": {
+"salario": 2623.21,
+"outros": 1160.14
+},
+"fg": []
+},
+{
+"nome": "ELIANE PASIN",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "07/03/2013",
+"rescisao": "",
+"bruto": 3650.33,
+"descontos": 532.68,
+"partes": {
+"salario": 2197.43,
+"outros": 1452.9
+},
+"fg": []
+},
+{
+"nome": "ELIDA SILVANA DIAS",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/02/2017",
+"rescisao": "",
+"bruto": 3973.47,
+"descontos": 621.88,
+"partes": {
+"salario": 3029.68,
+"outros": 943.79
+},
+"fg": []
+},
+{
+"nome": "ELIS REGINA BERTOTI LOPES",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2919.51,
+"descontos": 415.89,
+"partes": {
+"salario": 2754.25,
+"outros": 165.26
+},
+"fg": []
+},
+{
+"nome": "ELISANDRO STIEVENS DE ARRUDA",
+"funcao": "ELETRICISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "10/11/2021",
+"rescisao": "",
+"bruto": 3942.68,
+"descontos": 481.19,
+"partes": {
+"salario": 2421.42,
+"outros": 1521.26
+},
+"fg": []
+},
+{
+"nome": "ELISEU DINIZ DE OLIVEIRA",
+"funcao": "OPERADOR DE MAQUINAS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "24/08/2021",
+"rescisao": "",
+"bruto": 3760.21,
+"descontos": 481.92,
+"partes": {
+"salario": 2623.21,
+"outros": 1137.0
+},
+"fg": []
+},
+{
+"nome": "ELIZABETE SALETE MANICA",
+"funcao": "CONSELHO TUTELAR",
+"lotacao": "CONSELHO TUTELAR",
+"regime": "Conselho tutelar (mandato)",
+"admissao": "19/03/2024",
+"rescisao": "",
+"bruto": 1582.38,
+"descontos": 174.06,
+"partes": {
+"salario": 1582.38
+},
+"fg": []
+},
+{
+"nome": "ELIZANDRA ROSSETO LINHARES",
+"funcao": "ENFERMEIRO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/07/2022",
+"rescisao": "",
+"bruto": 6387.2,
+"descontos": 922.92,
+"partes": {
+"salario": 4035.7,
+"outros": 2351.5
+},
+"fg": []
+},
+{
+"nome": "ELIZANE PADILHA DOS SANTOS VIEIRA SANTANA",
+"funcao": "CC1 - CHEFE EQUIPE DE S. GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "15/02/2024",
+"rescisao": "",
+"bruto": 1249.68,
+"descontos": 93.72,
+"partes": {
+"salario": 1249.68
+},
+"fg": []
+},
+{
+"nome": "ELIZANE RIBEIRO DOS SANTOS",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "29/04/2013",
+"rescisao": "",
+"bruto": 3189.79,
+"descontos": 368.72,
+"partes": {
+"salario": 2002.1,
+"outros": 1187.69
+},
+"fg": []
+},
+{
+"nome": "ELIZETE APARECIDA BATISTA",
+"funcao": "AGENTE DE COMBATE ÀS ENDEMIAS",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "05/05/2022",
+"rescisao": "",
+"bruto": 2824.0,
+"descontos": 237.69,
+"partes": {
+"salario": 2824.0
+},
+"fg": []
+},
+{
+"nome": "ELIZETE DE WITT BRANCO",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "07/03/2013",
+"rescisao": "",
+"bruto": 3468.72,
+"descontos": 483.83,
+"partes": {
+"salario": 2197.43,
+"outros": 1271.29
+},
+"fg": []
+},
+{
+"nome": "ELOA DE OLIVEIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2019",
+"rescisao": "",
+"bruto": 5090.97,
+"descontos": 504.02,
+"partes": {
+"salario": 2664.79,
+"outros": 2426.18
+},
+"fg": []
+},
+{
+"nome": "ELOI ANGELO PALMA",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "07/02/2012",
+"rescisao": "",
+"bruto": 6180.77,
+"descontos": 219.58,
+"partes": {
+"salario": 6180.77
+},
+"fg": []
+},
+{
+"nome": "ELOIR ALVES DA SILVA",
+"funcao": "VIGILANTE",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 3987.91,
+"descontos": 484.14,
+"partes": {
+"salario": 2202.3,
+"outros": 1785.61
+},
+"fg": []
+},
+{
+"nome": "ELOIR RODRIGUES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "04/05/2020",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "ELPIDIO PRATES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "21/03/1996",
+"rescisao": "",
+"bruto": 2413.35,
+"descontos": 0.0,
+"partes": {
+"salario": 1735.35,
+"outros": 678.0
+},
+"fg": []
+},
+{
+"nome": "ELSA COLPANI CARESIA",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "01/07/2008",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "ELTON JOSE MICHELS",
+"funcao": "CC4 - CHEFE DE DEPARTAMENTO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "16/07/2024",
+"rescisao": "",
+"bruto": 3015.01,
+"descontos": 274.94,
+"partes": {
+"salario": 1209.43,
+"outros": 1805.58
+},
+"fg": []
+},
+{
+"nome": "ELUY MICHELS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/06/2020",
+"rescisao": "",
+"bruto": 1993.03,
+"descontos": 0.0,
+"partes": {
+"salario": 1993.03
+},
+"fg": []
+},
+{
+"nome": "ELZA BAGINSKI",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "03/04/2006",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "EMANUELA LONGO",
+"funcao": "FISIOTERAPEUTA",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/06/2012",
+"rescisao": "",
+"bruto": 6991.44,
+"descontos": 1650.55,
+"partes": {
+"salario": 4883.19,
+"outros": 2108.25
+},
+"fg": []
+},
+{
+"nome": "EMANUELLE DE OLIVEIRA",
+"funcao": "MONITOR DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "03/04/2006",
+"rescisao": "",
+"bruto": 4072.31,
+"descontos": 646.19,
+"partes": {
+"salario": 2417.18,
+"outros": 1655.13
+},
+"fg": []
+},
+{
+"nome": "ENEIDA SALETE CEZAROTTO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/09/2016",
+"rescisao": "",
+"bruto": 6800.82,
+"descontos": 974.23,
+"partes": {
+"salario": 3840.64,
+"outros": 2960.18
+},
+"fg": []
+},
+{
+"nome": "ENI SOARES",
+"funcao": "PROFESSOR CLT",
+"lotacao": "EDUCAÇÃO",
+"regime": "Emprego público (CLT)",
+"admissao": "09/03/1981",
+"rescisao": "",
+"bruto": 4177.28,
+"descontos": 564.06,
+"partes": {
+"salario": 2295.21,
+"outros": 1882.07
+},
+"fg": []
+},
+{
+"nome": "ERONI SANDRA LEMES DE OLIVEIRA",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "01/09/2004",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "ESEQUIAS PADILHA DOS SANTOS",
+"funcao": "CC2 - COORDENADOR DE DEPARTAMENTO INDÍGENA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "01/03/2024",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 123.94,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "ESTEVO MANOEL BARROSO MACHADO",
+"funcao": "DENTISTA",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "02/07/2012",
+"rescisao": "",
+"bruto": 6991.44,
+"descontos": 1804.64,
+"partes": {
+"salario": 4883.19,
+"outros": 2108.25
+},
+"fg": []
+},
+{
+"nome": "EUCLIDES DE ALMEIDA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/07/2014",
+"rescisao": "",
+"bruto": 3708.01,
+"descontos": 0.0,
+"partes": {
+"salario": 2202.3,
+"outros": 1505.71
+},
+"fg": []
+},
+{
+"nome": "EUNICE ANTUNES DE ANDRADE",
+"funcao": "PROFESSOR DE EDUCAÇÃO FÍSICA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/03/2014",
+"rescisao": "",
+"bruto": 4650.03,
+"descontos": 666.43,
+"partes": {
+"salario": 2524.73,
+"outros": 2125.3
+},
+"fg": []
+},
+{
+"nome": "EVA CONCEICAO DA SILVA BOMBANA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/02/2019",
+"rescisao": "",
+"bruto": 3479.63,
+"descontos": 0.0,
+"partes": {
+"salario": 2202.3,
+"outros": 1277.33
+},
+"fg": []
+},
+{
+"nome": "EVA ROBERTA BASSI FERREIRA",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 3150.87,
+"descontos": 883.63,
+"partes": {
+"salario": 3029.68,
+"outros": 121.19
+},
+"fg": []
+},
+{
+"nome": "EVA ROBERTA BASSI FERREIRA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/02/2017",
+"rescisao": "",
+"bruto": 6233.8,
+"descontos": 1398.71,
+"partes": {
+"salario": 2754.25,
+"outros": 3479.55
+},
+"fg": []
+},
+{
+"nome": "EVANDRO CARLOS BERLET RIBAS",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/07/2024",
+"rescisao": "",
+"bruto": 2783.63,
+"descontos": 320.35,
+"partes": {
+"salario": 2179.28,
+"outros": 604.35
+},
+"fg": []
+},
+{
+"nome": "EVERALDO DA SILVA",
+"funcao": "OPERADOR DE MAQUINAS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/07/2024",
+"rescisao": "",
+"bruto": 2923.32,
+"descontos": 354.5,
+"partes": {
+"salario": 2360.89,
+"outros": 562.43
+},
+"fg": []
+},
+{
+"nome": "EVERTON ANTONIO ZANOVELO",
+"funcao": "OFICIAL ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "09/06/2021",
+"rescisao": "",
+"bruto": 3682.82,
+"descontos": 502.4,
+"partes": {
+"salario": 3147.86,
+"outros": 534.96
+},
+"fg": []
+},
+{
+"nome": "FABIANA CARESIA FERNANDES",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/1996",
+"rescisao": "",
+"bruto": 4923.22,
+"descontos": 907.31,
+"partes": {
+"salario": 2422.53,
+"outros": 2500.69
+},
+"fg": []
+},
+{
+"nome": "FABIANE BORGES",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "27/03/1996",
+"rescisao": "",
+"bruto": 5572.2,
+"descontos": 1576.3,
+"partes": {
+"salario": 3665.92,
+"outros": 1906.28
+},
+"fg": []
+},
+{
+"nome": "FABIANE BORGES",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2006",
+"rescisao": "",
+"bruto": 3999.18,
+"descontos": 1131.32,
+"partes": {
+"salario": 3029.68,
+"outros": 969.5
+},
+"fg": []
+},
+{
+"nome": "FABIANE MAJOLO FRARES FERREIRA",
+"funcao": "PROFESSOR DE EDUCAÇÃO FÍSICA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/06/2012",
+"rescisao": "",
+"bruto": 3649.38,
+"descontos": 503.83,
+"partes": {
+"salario": 2754.25,
+"outros": 895.13
+},
+"fg": []
+},
+{
+"nome": "FABIANE ROSO CANEI",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/02/2024",
+"rescisao": "",
+"bruto": 2754.25,
+"descontos": 385.6,
+"partes": {
+"salario": 2754.25
+},
+"fg": []
+},
+{
+"nome": "FABIANI TERESINHA STIEVEN",
+"funcao": "PROFESSOR DE PORTUGUES",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/02/2024",
+"rescisao": "",
+"bruto": 5393.74,
+"descontos": 817.56,
+"partes": {
+"salario": 2754.25,
+"outros": 2639.49
+},
+"fg": []
+},
+{
+"nome": "FABIO LUIS TRENTIN DE MOURA",
+"funcao": "CC6 - ASSESSOR JURIDICO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "24/03/2011",
+"rescisao": "",
+"bruto": 4031.46,
+"descontos": 492.14,
+"partes": {
+"salario": 4031.46
+},
+"fg": []
+},
+{
+"nome": "FABYANE DE CARVALHO DA SILVA",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "04/01/2016",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "FELIPE JOSE PALMAS",
+"funcao": "CC4 - COORD. BANDA M.",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "10/04/2024",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "FERNANDA CABRAL ROCHA DA SILVA",
+"funcao": "CC2 - COORD. SERVICOS GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "03/03/2021",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 123.94,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "FERNANDA CRISTINA BUENO DE LIMA DE MOURA",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "25/11/2019",
+"rescisao": "",
+"bruto": 2498.49,
+"descontos": 257.13,
+"partes": {
+"salario": 1654.63,
+"outros": 843.86
+},
+"fg": []
+},
+{
+"nome": "FERNANDA DO PRADO",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "08/03/1995",
+"rescisao": "",
+"bruto": 6210.07,
+"descontos": 1912.54,
+"partes": {
+"salario": 4032.51,
+"outros": 2177.56
+},
+"fg": []
+},
+{
+"nome": "FERNANDA DO PRADO",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/03/1999",
+"rescisao": "",
+"bruto": 5352.24,
+"descontos": 1591.56,
+"partes": {
+"salario": 3665.92,
+"outros": 1686.32
+},
+"fg": []
+},
+{
+"nome": "FERNANDA FAE",
+"funcao": "CC1 - CHEFE EQUIPE DE S. GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "15/02/2024",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 105.9,
+"partes": {
+"salario": 1249.68,
+"outros": 162.32
+},
+"fg": []
+},
+{
+"nome": "FERNANDA MARIA BABINSKI",
+"funcao": "PROFESSOR DE EDUCAÇÃO FÍSICA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/06/2012",
+"rescisao": "",
+"bruto": 3635.62,
+"descontos": 545.61,
+"partes": {
+"salario": 3029.68,
+"outros": 605.94
+},
+"fg": []
+},
+{
+"nome": "FERNANDA MARIA MASUTTI",
+"funcao": "MERENDEIRA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "29/05/2014",
+"rescisao": "",
+"bruto": 2663.24,
+"descontos": 326.52,
+"partes": {
+"salario": 1864.49,
+"outros": 798.75
+},
+"fg": []
+},
+{
+"nome": "FERNANDA SOARES DA SILVA",
+"funcao": "MONITOR DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2013",
+"rescisao": "",
+"bruto": 2592.97,
+"descontos": 363.02,
+"partes": {
+"salario": 2197.43,
+"outros": 395.54
+},
+"fg": []
+},
+{
+"nome": "FERNANDA VIEIRA",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "26/05/2022",
+"rescisao": "",
+"bruto": 3247.6,
+"descontos": 288.53,
+"partes": {
+"salario": 2824.0,
+"outros": 423.6
+},
+"fg": []
+},
+{
+"nome": "FLAVIA BORGES",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/03/1999",
+"rescisao": "",
+"bruto": 5258.06,
+"descontos": 1413.52,
+"partes": {
+"salario": 3332.65,
+"outros": 1925.41
+},
+"fg": []
+},
+{
+"nome": "FLAVIA BORGES",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2006",
+"rescisao": "",
+"bruto": 4399.1,
+"descontos": 1227.67,
+"partes": {
+"salario": 3332.65,
+"outros": 1066.45
+},
+"fg": []
+},
+{
+"nome": "FLAVIA BRINGHENTI",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2013",
+"rescisao": "",
+"bruto": 3300.4,
+"descontos": 451.6,
+"partes": {
+"salario": 2197.43,
+"outros": 1102.97
+},
+"fg": []
+},
+{
+"nome": "FLORA TERCILA MIRANDA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/05/2016",
+"rescisao": "",
+"bruto": 3204.63,
+"descontos": 0.0,
+"partes": {
+"salario": 2202.3,
+"outros": 1002.33
+},
+"fg": []
+},
+{
+"nome": "FRANCIELE BERNARDI",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 5099.95,
+"descontos": 716.17,
+"partes": {
+"salario": 2754.25,
+"outros": 2345.7
+},
+"fg": []
+},
+{
+"nome": "FRANCIELI ALIEVI",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "28/04/2021",
+"rescisao": "",
+"bruto": 5159.63,
+"descontos": 766.28,
+"partes": {
+"salario": 2754.25,
+"outros": 2405.38
+},
+"fg": []
+},
+{
+"nome": "FRANCIELI DA SILVA CHAGAS ARRUDA",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "30/09/2022",
+"rescisao": "",
+"bruto": 2399.21,
+"descontos": 243.23,
+"partes": {
+"salario": 1654.63,
+"outros": 744.58
+},
+"fg": []
+},
+{
+"nome": "GABRIEL DE MOURA TOLEDO",
+"funcao": "ALMOXARIFE",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/01/2022",
+"rescisao": "",
+"bruto": 2623.21,
+"descontos": 367.25,
+"partes": {
+"salario": 2623.21
+},
+"fg": []
+},
+{
+"nome": "GABRIEL HENRIQUE CRENONINI",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/07/2024",
+"rescisao": "",
+"bruto": 4419.09,
+"descontos": 524.8,
+"partes": {
+"salario": 2179.28,
+"outros": 2239.81
+},
+"fg": []
+},
+{
+"nome": "GABRIELA DE BRUM",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/06/2012",
+"rescisao": "",
+"bruto": 3058.65,
+"descontos": 398.98,
+"partes": {
+"salario": 2197.43,
+"outros": 861.22
+},
+"fg": []
+},
+{
+"nome": "GABRIELA DE MOURA GENEDESI",
+"funcao": "CC1 - CHEFE EQUIPE DE S. GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "11/06/2024",
+"rescisao": "",
+"bruto": 1249.68,
+"descontos": 93.72,
+"partes": {
+"salario": 1249.68
+},
+"fg": []
+},
+{
+"nome": "GELSO LUIZ MARCONDES",
+"funcao": "CC6 - DIRETOR GERAL OBRAS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "04/01/2021",
+"rescisao": "",
+"bruto": 4031.46,
+"descontos": 521.78,
+"partes": {
+"salario": 4031.46
+},
+"fg": []
+},
+{
+"nome": "GENECI ANTONIA PIZZI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "15/03/2024",
+"rescisao": "",
+"bruto": 5352.24,
+"descontos": 523.73,
+"partes": {
+"salario": 5352.24
+},
+"fg": []
+},
+{
+"nome": "GENESSI TEREZINHA MANICA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/12/2020",
+"rescisao": "",
+"bruto": 1908.56,
+"descontos": 0.0,
+"partes": {
+"salario": 1908.56
+},
+"fg": []
+},
+{
+"nome": "GEONEI ALECIO RODRIGUES DE FREITAS",
+"funcao": "CC4 - COORD. PROTEÇÃO SOCIAL ESPECIAL",
+"lotacao": "ASSISTÊNCIA SOCIAL",
+"regime": "Cargo em comissão",
+"admissao": "16/07/2024",
+"rescisao": "",
+"bruto": 2700.05,
+"descontos": 222.82,
+"partes": {
+"salario": 1209.43,
+"outros": 1490.62
+},
+"fg": []
+},
+{
+"nome": "GERSON LUIS GONÇALVES DE OLIVEIRA",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "03/04/2021",
+"rescisao": "",
+"bruto": 2508.34,
+"descontos": 330.07,
+"partes": {
+"salario": 2508.34
+},
+"fg": []
+},
+{
+"nome": "GERSON LUIS GONÇALVES DE OLIVEIRA",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "03/04/2021",
+"rescisao": "",
+"bruto": 3739.45,
+"descontos": 492.07,
+"partes": {
+"salario": 3739.45
+},
+"fg": []
+},
+{
+"nome": "GERUSA GOLIN BERTUOL",
+"funcao": "FISIOTERAPEUTA",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/06/2012",
+"rescisao": "",
+"bruto": 6758.17,
+"descontos": 946.14,
+"partes": {
+"salario": 4883.19,
+"outros": 1874.98
+},
+"fg": []
+},
+{
+"nome": "GETULIO VEDOI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "21/03/1996",
+"rescisao": "",
+"bruto": 2882.36,
+"descontos": 50.91,
+"partes": {
+"salario": 1820.09,
+"outros": 1062.27
+},
+"fg": []
+},
+{
+"nome": "GILBERTO ALFREDO KUNZLER",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "03/09/2018",
+"rescisao": "",
+"bruto": 3328.38,
+"descontos": 0.0,
+"partes": {
+"salario": 2343.93,
+"outros": 984.45
+},
+"fg": []
+},
+{
+"nome": "GILIARDO MANUEL MARCA",
+"funcao": "PROFESSOR DE GEOGRAFIA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 5559.0,
+"descontos": 876.92,
+"partes": {
+"salario": 2754.25,
+"outros": 2804.75
+},
+"fg": []
+},
+{
+"nome": "GILMAR JOSE MARTINS DA COSTA",
+"funcao": "CC2 - COORD. SERVICOS GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "16/07/2024",
+"rescisao": "",
+"bruto": 806.27,
+"descontos": 60.47,
+"partes": {
+"salario": 806.27
+},
+"fg": []
+},
+{
+"nome": "GIOVANA DIAS DA SILVA CARNHIELETO",
+"funcao": "CC4 - COORD. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Cargo em comissão",
+"admissao": "01/06/2022",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "GISELI DA SILVA CHAGAS FAVERO",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "25/11/2019",
+"rescisao": "",
+"bruto": 2614.31,
+"descontos": 273.34,
+"partes": {
+"salario": 1654.63,
+"outros": 959.68
+},
+"fg": []
+},
+{
+"nome": "GISIELI DE CAMPOS FORTES",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "18/07/2022",
+"rescisao": "",
+"bruto": 2214.5,
+"descontos": 263.7,
+"partes": {
+"salario": 1816.06,
+"outros": 398.44
+},
+"fg": []
+},
+{
+"nome": "GISLAINE DE SOUZA DIAS",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "24/05/2021",
+"rescisao": "",
+"bruto": 5049.46,
+"descontos": 731.88,
+"partes": {
+"salario": 2754.25,
+"outros": 2295.21
+},
+"fg": []
+},
+{
+"nome": "GONÇALINA DE BARROS RODRIGUES",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "18/06/2020",
+"rescisao": "",
+"bruto": 1271.99,
+"descontos": 0.0,
+"partes": {
+"salario": 1271.99
+},
+"fg": []
+},
+{
+"nome": "HELMITON FRANCISCO SOARES",
+"funcao": "PROFESSOR DE HISTÓRIA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2006",
+"rescisao": "",
+"bruto": 5546.7,
+"descontos": 1075.85,
+"partes": {
+"salario": 3332.65,
+"outros": 2214.05
+},
+"fg": []
+},
+{
+"nome": "HELOISA HELENA DIAS PALMAS",
+"funcao": "AGENTE DE COMBATE ÀS ENDEMIAS",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "05/05/2022",
+"rescisao": "",
+"bruto": 3084.4,
+"descontos": 288.47,
+"partes": {
+"salario": 2824.0,
+"outros": 260.4
+},
+"fg": []
+},
+{
+"nome": "HELVIDES INOCENCIO TEODORO DE MOURA",
+"funcao": "CC4 - CHEFE DE DEPARTAMENTO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "02/04/2024",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "HORTENCIO FLORES ROZA",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/06/2012",
+"rescisao": "",
+"bruto": 5538.0,
+"descontos": 956.26,
+"partes": {
+"salario": 2929.92,
+"outros": 2608.08
+},
+"fg": []
+},
+{
+"nome": "HOZANA TERESINHA MARCONDES RODRIGUES",
+"funcao": "OFICIAL ADMINIST.",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "16/03/1977",
+"rescisao": "",
+"bruto": 4984.1,
+"descontos": 516.58,
+"partes": {
+"salario": 2623.21,
+"outros": 2360.89
+},
+"fg": []
+},
+{
+"nome": "IARA MARIA DE OLIVEIRA",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/03/1999",
+"rescisao": "",
+"bruto": 8450.77,
+"descontos": 3443.08,
+"partes": {
+"salario": 3665.92,
+"outros": 4784.85
+},
+"fg": []
+},
+{
+"nome": "IDEFONCIO ALVES DA LUZ",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2016",
+"rescisao": "",
+"bruto": 3142.33,
+"descontos": 0.0,
+"partes": {
+"salario": 2417.18,
+"outros": 725.15
+},
+"fg": []
+},
+{
+"nome": "ILENA SILVA DE RESENDE",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/12/2019",
+"rescisao": "",
+"bruto": 1691.44,
+"descontos": 0.0,
+"partes": {
+"salario": 1691.44
+},
+"fg": []
+},
+{
+"nome": "ILZA MARIA FUNINI",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 3656.98,
+"descontos": 594.37,
+"partes": {
+"salario": 2202.3,
+"outros": 1454.68
+},
+"fg": []
+},
+{
+"nome": "INDIARA COLPANI",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "02/05/2016",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "INES MENDONCA",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "20/07/2002",
+"rescisao": "",
+"bruto": 1331.16,
+"descontos": 0.0,
+"partes": {
+"salario": 1331.16
+},
+"fg": []
+},
+{
+"nome": "IONARA SOARES MACHADO",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2014",
+"rescisao": "",
+"bruto": 2739.03,
+"descontos": 337.13,
+"partes": {
+"salario": 1997.67,
+"outros": 741.36
+},
+"fg": []
+},
+{
+"nome": "IONE DA APARECIDA FABRIZZIO",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/08/1996",
+"rescisao": "",
+"bruto": 6129.41,
+"descontos": 1279.46,
+"partes": {
+"salario": 2422.53,
+"outros": 3706.88
+},
+"fg": []
+},
+{
+"nome": "IRENE DALE TESE DAMO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2011",
+"rescisao": "",
+"bruto": 2122.24,
+"descontos": 0.0,
+"partes": {
+"salario": 2122.24
+},
+"fg": []
+},
+{
+"nome": "IRENI DE OLIVEIRA",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2013",
+"rescisao": "",
+"bruto": 3650.33,
+"descontos": 532.68,
+"partes": {
+"salario": 2197.43,
+"outros": 1452.9
+},
+"fg": []
+},
+{
+"nome": "IRMA PARIZOTTO GIRELLI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "16/03/2022",
+"rescisao": "",
+"bruto": 5897.16,
+"descontos": 1138.86,
+"partes": {
+"salario": 5897.16
+},
+"fg": []
+},
+{
+"nome": "IRMA PARIZOTTO GIRELLI",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2006",
+"rescisao": "",
+"bruto": 5661.46,
+"descontos": 1590.27,
+"partes": {
+"salario": 3332.65,
+"outros": 2328.81
+},
+"fg": []
+},
+{
+"nome": "ISACH GONCALVES VIEIRA",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "03/08/2003",
+"rescisao": "",
+"bruto": 1513.97,
+"descontos": 0.0,
+"partes": {
+"salario": 1513.97
+},
+"fg": []
+},
+{
+"nome": "ISADORA PASTERCHAK",
+"funcao": "OFICIAL ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "10/02/2020",
+"rescisao": "",
+"bruto": 2728.14,
+"descontos": 381.94,
+"partes": {
+"salario": 2623.21,
+"outros": 104.93
+},
+"fg": []
+},
+{
+"nome": "ISANETE APARECIDA VIEIRA DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "20/12/2007",
+"rescisao": "",
+"bruto": 2220.51,
+"descontos": 0.0,
+"partes": {
+"salario": 1820.09,
+"outros": 400.42
+},
+"fg": []
+},
+{
+"nome": "IVAN BARBIERO",
+"funcao": "SECRETARIOS",
+"lotacao": "GABINETE E GOVERNO",
+"regime": "Agente político",
+"admissao": "01/08/2023",
+"rescisao": "",
+"bruto": 6733.23,
+"descontos": 903.5,
+"partes": {
+"salario": 6733.23
+},
+"fg": []
+},
+{
+"nome": "IVANDRO RUARO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2020",
+"rescisao": "",
+"bruto": 3097.31,
+"descontos": 83.16,
+"partes": {
+"salario": 3097.31
+},
+"fg": []
+},
+{
+"nome": "IVANDRO ZARDO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2019",
+"rescisao": "",
+"bruto": 3840.67,
+"descontos": 212.94,
+"partes": {
+"salario": 3840.67
+},
+"fg": []
+},
+{
+"nome": "IVANDRO ZARDO",
+"funcao": "CONSELHO TUTELAR",
+"lotacao": "CONSELHO TUTELAR",
+"regime": "Conselho tutelar (mandato)",
+"admissao": "19/07/2024",
+"rescisao": "",
+"bruto": 632.95,
+"descontos": 100.85,
+"partes": {
+"salario": 632.95
+},
+"fg": []
+},
+{
+"nome": "IVANE TERESINHA RIBEIRO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "11/10/2014",
+"rescisao": "",
+"bruto": 8087.01,
+"descontos": 1327.93,
+"partes": {
+"salario": 3840.64,
+"outros": 4246.37
+},
+"fg": []
+},
+{
+"nome": "IVANETE MOREIRA BORGES",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/02/2008",
+"rescisao": "",
+"bruto": 4465.75,
+"descontos": 1158.71,
+"partes": {
+"salario": 3332.65,
+"outros": 1133.1
+},
+"fg": []
+},
+{
+"nome": "IVANETE MOREIRA BORGES",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/06/2012",
+"rescisao": "",
+"bruto": 3635.62,
+"descontos": 943.33,
+"partes": {
+"salario": 3029.68,
+"outros": 605.94
+},
+"fg": []
+},
+{
+"nome": "IVANI VASSOLER",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/2020",
+"rescisao": "",
+"bruto": 6350.9,
+"descontos": 1121.16,
+"partes": {
+"salario": 6350.9
+},
+"fg": []
+},
+{
+"nome": "IVANI VASSOLER",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2020",
+"rescisao": "",
+"bruto": 2748.81,
+"descontos": 485.26,
+"partes": {
+"salario": 2748.81
+},
+"fg": []
+},
+{
+"nome": "IVONE TEREZINHA ZARDO",
+"funcao": "PROFESSOR CLT",
+"lotacao": "EDUCAÇÃO",
+"regime": "Emprego público (CLT)",
+"admissao": "23/01/1978",
+"rescisao": "",
+"bruto": 4696.0,
+"descontos": 743.0,
+"partes": {
+"salario": 2524.73,
+"outros": 2171.27
+},
+"fg": []
+},
+{
+"nome": "IZABET LUZZATTO RIBEIRO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2017",
+"rescisao": "",
+"bruto": 3133.87,
+"descontos": 88.64,
+"partes": {
+"salario": 2002.1,
+"outros": 1131.77
+},
+"fg": []
+},
+{
+"nome": "JAIRO VICENTE MACHADO",
+"funcao": "OPERARIO",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/06/2012",
+"rescisao": "",
+"bruto": 3898.34,
+"descontos": 406.6,
+"partes": {
+"salario": 1735.15,
+"outros": 2163.19
+},
+"fg": []
+},
+{
+"nome": "JANAINA CAMARGO",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/03/2006",
+"rescisao": "",
+"bruto": 4532.4,
+"descontos": 1180.33,
+"partes": {
+"salario": 3332.65,
+"outros": 1199.75
+},
+"fg": []
+},
+{
+"nome": "JANAINA CAMARGO",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "13/06/2012",
+"rescisao": "",
+"bruto": 3635.62,
+"descontos": 946.8,
+"partes": {
+"salario": 3029.68,
+"outros": 605.94
+},
+"fg": []
+},
+{
+"nome": "JANDIR GOMES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/02/2020",
+"rescisao": "",
+"bruto": 8475.85,
+"descontos": 621.66,
+"partes": {
+"salario": 4224.7,
+"outros": 4251.15
+},
+"fg": []
+},
+{
+"nome": "JANDIR TORRES DE ALMEIDA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2019",
+"rescisao": "",
+"bruto": 2165.93,
+"descontos": 0.0,
+"partes": {
+"salario": 2165.93
+},
+"fg": []
+},
+{
+"nome": "JANDIRA GUIMARAES DE LINHARES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "04/03/2019",
+"rescisao": "",
+"bruto": 5317.93,
+"descontos": 77.37,
+"partes": {
+"salario": 5317.93
+},
+"fg": []
+},
+{
+"nome": "JANES VELLOSO DE LINHARES DE OLIVEIRA",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "17/09/2019",
+"rescisao": "",
+"bruto": 2721.27,
+"descontos": 34.66,
+"partes": {
+"salario": 2721.27
+},
+"fg": []
+},
+{
+"nome": "JANETE PIRES DA CUNHA",
+"funcao": "CC2 - COORD. TRABALHOS SOCIAIS",
+"lotacao": "ASSISTÊNCIA SOCIAL",
+"regime": "Cargo em comissão",
+"admissao": "19/07/2024",
+"rescisao": "",
+"bruto": 645.02,
+"descontos": 48.37,
+"partes": {
+"salario": 645.02
+},
+"fg": []
+},
+{
+"nome": "JAQUELINE DE OLIVEIRA",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "24/10/2019",
+"rescisao": "",
+"bruto": 2346.75,
+"descontos": 282.21,
+"partes": {
+"salario": 1816.06,
+"outros": 530.69
+},
+"fg": []
+},
+{
+"nome": "JAQUELINE FREITAS CASTRO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/05/2024",
+"rescisao": "",
+"bruto": 1848.33,
+"descontos": 0.0,
+"partes": {
+"salario": 1848.33
+},
+"fg": []
+},
+{
+"nome": "JEAN PAULO BOMJORNO LONGHI",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 7631.98,
+"descontos": 1525.46,
+"partes": {
+"salario": 2663.57,
+"outros": 4968.41
+},
+"fg": []
+},
+{
+"nome": "JEANE APARECIDA SARTORETTO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2018",
+"rescisao": "",
+"bruto": 5081.15,
+"descontos": 501.32,
+"partes": {
+"salario": 5081.15
+},
+"fg": []
+},
+{
+"nome": "JEFERSON CLAYTON PONCIO",
+"funcao": "CC6 - ASSESSOR ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "07/01/2021",
+"rescisao": "",
+"bruto": 4031.46,
+"descontos": 521.78,
+"partes": {
+"salario": 4031.46
+},
+"fg": []
+},
+{
+"nome": "JOANA PAULA POMPEO DA SILVA",
+"funcao": "SECRETARIO DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2006",
+"rescisao": "",
+"bruto": 5019.6,
+"descontos": 945.59,
+"partes": {
+"salario": 2929.92,
+"outros": 2089.68
+},
+"fg": []
+},
+{
+"nome": "JOAO ALDO MARCOLIN",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/06/2015",
+"rescisao": "",
+"bruto": 6331.85,
+"descontos": 845.26,
+"partes": {
+"salario": 2685.76,
+"outros": 3646.09
+},
+"fg": []
+},
+{
+"nome": "JOAO CARLOS DA SILVA CHAGAS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/02/2009",
+"rescisao": "",
+"bruto": 6844.01,
+"descontos": 368.81,
+"partes": {
+"salario": 4224.7,
+"outros": 2619.31
+},
+"fg": []
+},
+{
+"nome": "JOAO CARLOS POZZO",
+"funcao": "SECRETARIOS",
+"lotacao": "GABINETE E GOVERNO",
+"regime": "Agente político",
+"admissao": "09/04/2024",
+"rescisao": "",
+"bruto": 6733.23,
+"descontos": 1455.56,
+"partes": {
+"salario": 6733.23
+},
+"fg": []
+},
+{
+"nome": "JOAO FRANCISCO RIBEIRO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "20/11/2011",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "JOAO LUIZ BOOR",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2017",
+"rescisao": "",
+"bruto": 3347.5,
+"descontos": 120.69,
+"partes": {
+"salario": 2202.3,
+"outros": 1145.2
+},
+"fg": []
+},
+{
+"nome": "JOAO MARCOS FURINI",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/08/2021",
+"rescisao": "",
+"bruto": 4452.01,
+"descontos": 567.8,
+"partes": {
+"salario": 2421.42,
+"outros": 2030.59
+},
+"fg": []
+},
+{
+"nome": "JOAO SEBASTIAO VEDOI",
+"funcao": "OPERADOR MAQUIN",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/07/1983",
+"rescisao": "",
+"bruto": 5553.01,
+"descontos": 1063.34,
+"partes": {
+"salario": 2623.21,
+"outros": 2929.8
+},
+"fg": []
+},
+{
+"nome": "JOAO SUSTAKOVSKI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/09/2022",
+"rescisao": "",
+"bruto": 2949.92,
+"descontos": 0.0,
+"partes": {
+"salario": 2949.92
+},
+"fg": []
+},
+{
+"nome": "JOARES WAHLBRINK PIRES",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 4067.07,
+"descontos": 552.63,
+"partes": {
+"salario": 2754.25,
+"outros": 1312.82
+},
+"fg": []
+},
+{
+"nome": "JOCELENE FLORENTINA SANTIN",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2006",
+"rescisao": "",
+"bruto": 4399.1,
+"descontos": 804.33,
+"partes": {
+"salario": 3332.65,
+"outros": 1066.45
+},
+"fg": []
+},
+{
+"nome": "JOCELI COSTA",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 3897.03,
+"descontos": 827.91,
+"partes": {
+"salario": 2202.3,
+"outros": 1694.73
+},
+"fg": []
+},
+{
+"nome": "JOCILA CAMARGO DE MOURA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/08/2018",
+"rescisao": "",
+"bruto": 8222.37,
+"descontos": 1365.15,
+"partes": {
+"salario": 4224.7,
+"outros": 3997.67
+},
+"fg": []
+},
+{
+"nome": "JOCINARA DE MELO",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "02/03/2009",
+"rescisao": "",
+"bruto": 5346.75,
+"descontos": 1275.9,
+"partes": {
+"salario": 3332.65,
+"outros": 2014.1
+},
+"fg": []
+},
+{
+"nome": "JOCINARA DE MELO",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2919.51,
+"descontos": 771.73,
+"partes": {
+"salario": 2754.25,
+"outros": 165.26
+},
+"fg": []
+},
+{
+"nome": "JOECLER KLEIN",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2974.59,
+"descontos": 416.44,
+"partes": {
+"salario": 2754.25,
+"outros": 220.34
+},
+"fg": []
+},
+{
+"nome": "JOEL FURINI",
+"funcao": "OPERADOR DE MAQUINAS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/08/2021",
+"rescisao": "",
+"bruto": 3883.62,
+"descontos": 501.99,
+"partes": {
+"salario": 2623.21,
+"outros": 1260.41
+},
+"fg": []
+},
+{
+"nome": "JOEL VIEIRA DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "03/09/2018",
+"rescisao": "",
+"bruto": 2926.8,
+"descontos": 35.85,
+"partes": {
+"salario": 2926.8
+},
+"fg": []
+},
+{
+"nome": "JOELMA BABINSKI",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/06/2012",
+"rescisao": "",
+"bruto": 3635.62,
+"descontos": 814.04,
+"partes": {
+"salario": 3029.68,
+"outros": 605.94
+},
+"fg": []
+},
+{
+"nome": "JOELMA BABINSKI",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2919.51,
+"descontos": 653.69,
+"partes": {
+"salario": 2754.25,
+"outros": 165.26
+},
+"fg": []
+},
+{
+"nome": "JOICE JANCKE",
+"funcao": "PROFESSOR DE EDUCAÇÃO FÍSICA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/03/2014",
+"rescisao": "",
+"bruto": 6788.31,
+"descontos": 1281.51,
+"partes": {
+"salario": 3029.68,
+"outros": 3758.63
+},
+"fg": []
+},
+{
+"nome": "JORGE AUGUSTO ZANDAVALLI WINCKLER",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/12/2019",
+"rescisao": "",
+"bruto": 7212.46,
+"descontos": 1087.43,
+"partes": {
+"salario": 7212.46
+},
+"fg": []
+},
+{
+"nome": "JORGE BORGES NETO",
+"funcao": "AGENTE DE COMBATE ÀS ENDEMIAS",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "05/05/2022",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "JORGE ERNESTO DOS SANTOS",
+"funcao": "CC1 - CHEFE EQUIPE DE S. GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "01/06/2023",
+"rescisao": "",
+"bruto": 1785.04,
+"descontos": 139.47,
+"partes": {
+"salario": 1541.27,
+"outros": 243.77
+},
+"fg": []
+},
+{
+"nome": "JORGE ERNESTO DOS SANTOS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "16/05/2023",
+"rescisao": "",
+"bruto": 2268.39,
+"descontos": 0.0,
+"partes": {
+"salario": 2268.39
+},
+"fg": []
+},
+{
+"nome": "JORGE JOSE KELLER",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "04/03/2019",
+"rescisao": "",
+"bruto": 2275.91,
+"descontos": 0.0,
+"partes": {
+"salario": 2275.91
+},
+"fg": []
+},
+{
+"nome": "JOSE ALTAIR PADILHA",
+"funcao": "VIGILANTE",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/06/2012",
+"rescisao": "",
+"bruto": 3439.52,
+"descontos": 583.97,
+"partes": {
+"salario": 2002.1,
+"outros": 1437.42
+},
+"fg": []
+},
+{
+"nome": "JOSE CARLOS KLEIN",
+"funcao": "CC3 - CHEFE DO SETOR DE TURISMO",
+"lotacao": "ESPORTE, CULTURA E TURISMO",
+"regime": "Cargo em comissão",
+"admissao": "01/02/2024",
+"rescisao": "",
+"bruto": 2015.68,
+"descontos": 160.23,
+"partes": {
+"salario": 2015.68
+},
+"fg": []
+},
+{
+"nome": "JOSE CARLOS MARCONDES PORTELLA",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "07/12/2018",
+"rescisao": "",
+"bruto": 2839.23,
+"descontos": 44.44,
+"partes": {
+"salario": 2839.23
+},
+"fg": []
+},
+{
+"nome": "JOSE CARLOS PIRES MOREIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/12/2018",
+"rescisao": "",
+"bruto": 7616.55,
+"descontos": 1198.55,
+"partes": {
+"salario": 7616.55
+},
+"fg": []
+},
+{
+"nome": "JOSE ENIO NUNES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/12/2018",
+"rescisao": "",
+"bruto": 1935.07,
+"descontos": 0.0,
+"partes": {
+"salario": 1935.07
+},
+"fg": []
+},
+{
+"nome": "JOSE FRANCISCO DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2012",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "JOSE LUIS SILVEIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/07/2022",
+"rescisao": "",
+"bruto": 3354.29,
+"descontos": 121.7,
+"partes": {
+"salario": 3354.29
+},
+"fg": []
+},
+{
+"nome": "JOSE MAXIMO DA SILVA PALMAS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/04/2018",
+"rescisao": "",
+"bruto": 7277.58,
+"descontos": 1105.33,
+"partes": {
+"salario": 3840.64,
+"outros": 3436.94
+},
+"fg": []
+},
+{
+"nome": "JOSE NERCEU PEREIRA DA SILVA",
+"funcao": "CC2 - COORD. SERVICOS GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "21/07/2021",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 123.94,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "JOSE SALDANHA BORGES DE MOURA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2018",
+"rescisao": "",
+"bruto": 3771.53,
+"descontos": 185.82,
+"partes": {
+"salario": 3771.53
+},
+"fg": []
+},
+{
+"nome": "JOSE VALDELIRIO FAE",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/06/2019",
+"rescisao": "",
+"bruto": 2081.64,
+"descontos": 0.0,
+"partes": {
+"salario": 2081.64
+},
+"fg": []
+},
+{
+"nome": "JOSEANE VAZ GUARDA",
+"funcao": "SECRETARIOS",
+"lotacao": "GABINETE E GOVERNO",
+"regime": "Agente político",
+"admissao": "22/03/2023",
+"rescisao": "",
+"bruto": 6733.23,
+"descontos": 1507.7,
+"partes": {
+"salario": 6733.23
+},
+"fg": []
+},
+{
+"nome": "JOSELIA PICCOLI",
+"funcao": "MEDICO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/06/1989",
+"rescisao": "",
+"bruto": 17814.37,
+"descontos": 5777.52,
+"partes": {
+"salario": 9750.24,
+"outros": 8064.13
+},
+"fg": []
+},
+{
+"nome": "JOSIANE ADONIS SERAPIO",
+"funcao": "CC6 - ASSESSOR ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "09/04/2024",
+"rescisao": "",
+"bruto": 4031.46,
+"descontos": 492.14,
+"partes": {
+"salario": 4031.46
+},
+"fg": []
+},
+{
+"nome": "JOSIANE RIBEIRO MACHADO",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2006",
+"rescisao": "",
+"bruto": 4532.4,
+"descontos": 848.79,
+"partes": {
+"salario": 3332.65,
+"outros": 1199.75
+},
+"fg": []
+},
+{
+"nome": "JOVITA DAMASIO DE OLIVEIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/07/2019",
+"rescisao": "",
+"bruto": 4364.2,
+"descontos": 276.52,
+"partes": {
+"salario": 2422.53,
+"outros": 1941.67
+},
+"fg": []
+},
+{
+"nome": "JUARES DA SILVA PALMAS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/01/2020",
+"rescisao": "",
+"bruto": 6240.7,
+"descontos": 768.06,
+"partes": {
+"salario": 2422.53,
+"outros": 3818.17
+},
+"fg": []
+},
+{
+"nome": "JUCELEI DE FATIMA SUSTAKOVSKI DE MELLO",
+"funcao": "PROFESSOR DE PORTUGUES",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/06/2012",
+"rescisao": "",
+"bruto": 6052.01,
+"descontos": 1389.82,
+"partes": {
+"salario": 3029.68,
+"outros": 3022.33
+},
+"fg": []
+},
+{
+"nome": "JUCELEI DE FATIMA SUSTAKOVSKI DE MELLO",
+"funcao": "PROFESSOR CPA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 2864.42,
+"descontos": 786.12,
+"partes": {
+"salario": 2754.25,
+"outros": 110.17
+},
+"fg": []
+},
+{
+"nome": "JULIANA ALMEIDA",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2014",
+"rescisao": "",
+"bruto": 3229.83,
+"descontos": 389.96,
+"partes": {
+"salario": 2002.1,
+"outros": 1227.73
+},
+"fg": []
+},
+{
+"nome": "JULIANA FALIGUSKI",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/02/2017",
+"rescisao": "",
+"bruto": 5688.45,
+"descontos": 960.6,
+"partes": {
+"salario": 3029.68,
+"outros": 2658.77
+},
+"fg": []
+},
+{
+"nome": "JULIANA FLORES CAMINERO",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "02/03/2009",
+"rescisao": "",
+"bruto": 5461.5,
+"descontos": 1314.78,
+"partes": {
+"salario": 3332.65,
+"outros": 2128.85
+},
+"fg": []
+},
+{
+"nome": "JULIANA FLORES CAMINERO",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/02/2017",
+"rescisao": "",
+"bruto": 3575.02,
+"descontos": 959.07,
+"partes": {
+"salario": 3029.68,
+"outros": 545.34
+},
+"fg": []
+},
+{
+"nome": "JULIANA NEULS",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2800.77,
+"descontos": 345.78,
+"partes": {
+"salario": 1816.06,
+"outros": 984.71
+},
+"fg": []
+},
+{
+"nome": "JULIANA RODRIGUES",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "15/08/2012",
+"rescisao": "",
+"bruto": 3229.83,
+"descontos": 362.7,
+"partes": {
+"salario": 2002.1,
+"outros": 1227.73
+},
+"fg": []
+},
+{
+"nome": "JULIO CESAR DA ROCHA DUDA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/01/2018",
+"rescisao": "",
+"bruto": 4517.52,
+"descontos": 311.01,
+"partes": {
+"salario": 4517.52
+},
+"fg": []
+},
+{
+"nome": "JUNIOR RODRIGUES NUNES",
+"funcao": "CC4 - COORD. SAUDE PSF",
+"lotacao": "SAÚDE",
+"regime": "Cargo em comissão",
+"admissao": "01/04/2024",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "JURACI GOSCH",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/10/1993",
+"rescisao": "",
+"bruto": 2806.25,
+"descontos": 0.0,
+"partes": {
+"salario": 1820.09,
+"outros": 986.16
+},
+"fg": []
+},
+{
+"nome": "JURANDIR CAETANO",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "01/08/2019",
+"rescisao": "",
+"bruto": 1323.66,
+"descontos": 0.0,
+"partes": {
+"salario": 1323.66
+},
+"fg": []
+},
+{
+"nome": "JUREMA ZANCANARO KUNZ",
+"funcao": "ENFERMEIRO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/06/2012",
+"rescisao": "",
+"bruto": 7452.14,
+"descontos": 1777.24,
+"partes": {
+"salario": 4883.19,
+"outros": 2568.95
+},
+"fg": []
+},
+{
+"nome": "JUSARA MELLO PEREIRA SOARES",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "03/04/2006",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "JUSSARA MANTOVANI",
+"funcao": "CC4 - CHEFE DE DEPARTAMENTO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "01/06/2022",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "JUSSARA RODRIGUES CHENTE",
+"funcao": "BIOLOGO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "09/05/2014",
+"rescisao": "",
+"bruto": 6964.56,
+"descontos": 2259.81,
+"partes": {
+"salario": 4439.25,
+"outros": 2525.31
+},
+"fg": []
+},
+{
+"nome": "JUVANIA DE CASSIA GUERRA",
+"funcao": "PROFESSOR DE EDUCAÇÃO FÍSICA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/08/2001",
+"rescisao": "",
+"bruto": 5664.65,
+"descontos": 1190.15,
+"partes": {
+"salario": 3665.92,
+"outros": 1998.73
+},
+"fg": []
+},
+{
+"nome": "JUVANIA DE CASSIA GUERRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/05/2018",
+"rescisao": "",
+"bruto": 5007.14,
+"descontos": 0.0,
+"partes": {
+"salario": 5007.14
+},
+"fg": []
+},
+{
+"nome": "KAREN LUANA CIEPLAK",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2013",
+"rescisao": "",
+"bruto": 3014.7,
+"descontos": 375.73,
+"partes": {
+"salario": 2197.43,
+"outros": 817.27
+},
+"fg": []
+},
+{
+"nome": "KARINE APARECIDA PITOL",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/03/2022",
+"rescisao": "",
+"bruto": 1906.86,
+"descontos": 266.96,
+"partes": {
+"salario": 1816.06,
+"outros": 90.8
+},
+"fg": []
+},
+{
+"nome": "KEILA ROBERTA FRARES",
+"funcao": "NUTRICIONISTA",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/08/2022",
+"rescisao": "",
+"bruto": 4237.47,
+"descontos": 758.44,
+"partes": {
+"salario": 4035.69,
+"outros": 201.78
+},
+"fg": []
+},
+{
+"nome": "KELI VECHIATO KEMPFER",
+"funcao": "ENGENHEIRO",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/11/2019",
+"rescisao": "",
+"bruto": 3418.23,
+"descontos": 525.12,
+"partes": {
+"salario": 2824.98,
+"outros": 593.25
+},
+"fg": []
+},
+{
+"nome": "LAURA BALESTRIN FORTES",
+"funcao": "CC1 - CHEFE EQUIPE DE S. GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "27/04/2023",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 105.9,
+"partes": {
+"salario": 1249.68,
+"outros": 162.32
+},
+"fg": []
+},
+{
+"nome": "LAURO SENA DOS SANTOS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/05/2019",
+"rescisao": "",
+"bruto": 2016.87,
+"descontos": 0.0,
+"partes": {
+"salario": 2016.87
+},
+"fg": []
+},
+{
+"nome": "LEANDRO ANTONIO KRISTIUK",
+"funcao": "VIGILANTE",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "23/07/2012",
+"rescisao": "",
+"bruto": 3395.3,
+"descontos": 402.66,
+"partes": {
+"salario": 2002.1,
+"outros": 1393.2
+},
+"fg": []
+},
+{
+"nome": "LECI DE MELLO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/07/2012",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "LEIDE LUCIA BACKES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/03/2015",
+"rescisao": "",
+"bruto": 5364.74,
+"descontos": 579.3,
+"partes": {
+"salario": 5364.74
+},
+"fg": []
+},
+{
+"nome": "LENI TERESINHA SOARES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "15/07/2022",
+"rescisao": "",
+"bruto": 8962.67,
+"descontos": 1615.62,
+"partes": {
+"salario": 4224.7,
+"outros": 4737.97
+},
+"fg": []
+},
+{
+"nome": "LENIR SALETE LUVISETTO BARICHELO",
+"funcao": "MERENDEIRA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 3703.99,
+"descontos": 547.12,
+"partes": {
+"salario": 2256.03,
+"outros": 1447.96
+},
+"fg": []
+},
+{
+"nome": "LEONI PEREIRA MACHADO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/05/2014",
+"rescisao": "",
+"bruto": 8641.05,
+"descontos": 1480.29,
+"partes": {
+"salario": 8641.05
+},
+"fg": []
+},
+{
+"nome": "LETICIA EDUARDA BATISTA PEDROSO",
+"funcao": "CC4 - CHEFE DE DEPARTAMENTO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "02/04/2024",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "LETICIA LOUREIRO NUNES",
+"funcao": "ENFERMEIRO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "22/11/2020",
+"rescisao": "",
+"bruto": 4827.32,
+"descontos": 790.94,
+"partes": {
+"salario": 4035.69,
+"outros": 791.63
+},
+"fg": []
+},
+{
+"nome": "LETICIA SERPA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "03/09/2018",
+"rescisao": "",
+"bruto": 4798.62,
+"descontos": 0.0,
+"partes": {
+"salario": 4798.62
+},
+"fg": []
+},
+{
+"nome": "LETICIA SERPA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "03/09/2018",
+"rescisao": "",
+"bruto": 4574.55,
+"descontos": 0.0,
+"partes": {
+"salario": 4574.55
+},
+"fg": []
+},
+{
+"nome": "LIAMAR MORAIS DE SOUZA",
+"funcao": "CC4 - COORD. DE PROTEÇÃO BÁSICA",
+"lotacao": "ASSISTÊNCIA SOCIAL",
+"regime": "Cargo em comissão",
+"admissao": "27/09/2021",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "LIBERA LUIZA LUCION CORTINA",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "07/03/2016",
+"rescisao": "",
+"bruto": 2825.34,
+"descontos": 0.0,
+"partes": {
+"salario": 2825.34
+},
+"fg": []
+},
+{
+"nome": "LIDIANE LOUREIRO DE MELLO",
+"funcao": "PROFESSOR DE LINGUA INGLESA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/02/2024",
+"rescisao": "",
+"bruto": 2983.77,
+"descontos": 772.29,
+"partes": {
+"salario": 2983.77
+},
+"fg": []
+},
+{
+"nome": "LIDIANE LOUREIRO DE MELLO",
+"funcao": "PROFESSOR DE LINGUA INGLESA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 4425.16,
+"descontos": 993.04,
+"partes": {
+"salario": 2983.77,
+"outros": 1441.39
+},
+"fg": []
+},
+{
+"nome": "LIDIANE SAVARIS",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 3608.07,
+"descontos": 478.75,
+"partes": {
+"salario": 2754.25,
+"outros": 853.82
+},
+"fg": []
+},
+{
+"nome": "LILIANA DE MORAS FIORENTIN",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 6867.27,
+"descontos": 1212.51,
+"partes": {
+"salario": 2754.25,
+"outros": 4113.02
+},
+"fg": []
+},
+{
+"nome": "LINDAMIR PERES MASCARELLO",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2346.75,
+"descontos": 282.21,
+"partes": {
+"salario": 1816.06,
+"outros": 530.69
+},
+"fg": []
+},
+{
+"nome": "LINDAMIR TERESINHA BALESTRIN",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/2015",
+"rescisao": "",
+"bruto": 5573.76,
+"descontos": 636.78,
+"partes": {
+"salario": 5573.76
+},
+"fg": []
+},
+{
+"nome": "LISIANE FORTES PIRES",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/02/2017",
+"rescisao": "",
+"bruto": 6208.09,
+"descontos": 1057.52,
+"partes": {
+"salario": 3029.68,
+"outros": 3178.41
+},
+"fg": []
+},
+{
+"nome": "LIZETE ALVES DOS SANTOS",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "03/04/2006",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "LODOVINO MIORANDO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/10/2010",
+"rescisao": "",
+"bruto": 2046.7,
+"descontos": 0.0,
+"partes": {
+"salario": 2046.7
+},
+"fg": []
+},
+{
+"nome": "LORECI DA ROSA",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2013",
+"rescisao": "",
+"bruto": 3189.79,
+"descontos": 381.34,
+"partes": {
+"salario": 2002.1,
+"outros": 1187.69
+},
+"fg": []
+},
+{
+"nome": "LORECI DE FANTE DOS SANTOS",
+"funcao": "MONITOR DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "17/02/2014",
+"rescisao": "",
+"bruto": 2808.04,
+"descontos": 346.8,
+"partes": {
+"salario": 1997.67,
+"outros": 810.37
+},
+"fg": []
+},
+{
+"nome": "LORENA ANTUNES DA SILVA FRANK",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/07/2018",
+"rescisao": "",
+"bruto": 4174.81,
+"descontos": 276.56,
+"partes": {
+"salario": 2202.3,
+"outros": 1972.51
+},
+"fg": []
+},
+{
+"nome": "LORENA CLAUDETE TORRES",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "01/07/2008",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "LORENI TEREZINHA PANISSONI",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "10/07/2017",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "LOVANIA DAHM DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/07/2020",
+"rescisao": "",
+"bruto": 5882.86,
+"descontos": 669.65,
+"partes": {
+"salario": 5882.86
+},
+"fg": []
+},
+{
+"nome": "LUANA BALBINOTTI",
+"funcao": "NUTRICIONISTA",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/10/2013",
+"rescisao": "",
+"bruto": 5843.67,
+"descontos": 1304.14,
+"partes": {
+"salario": 4439.25,
+"outros": 1404.42
+},
+"fg": []
+},
+{
+"nome": "LUCIANA CONTE",
+"funcao": "TEC. ENFERMAGEM",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "13/05/2013",
+"rescisao": "",
+"bruto": 5735.4,
+"descontos": 1093.73,
+"partes": {
+"salario": 3418.22,
+"outros": 2317.18
+},
+"fg": []
+},
+{
+"nome": "LUCIANA DE CAMARGO MACHADO",
+"funcao": "DOMÉSTICA ESTATUTÁRIO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "09/05/2024",
+"rescisao": "",
+"bruto": 2316.48,
+"descontos": 231.65,
+"partes": {
+"salario": 1654.63,
+"outros": 661.85
+},
+"fg": []
+},
+{
+"nome": "LUCIANA GUARNIERI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "05/06/2024",
+"rescisao": "",
+"bruto": 4932.32,
+"descontos": 408.25,
+"partes": {
+"salario": 4932.32
+},
+"fg": []
+},
+{
+"nome": "LUCIANA ZANOVELO",
+"funcao": "PEDAGOGO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/06/2024",
+"rescisao": "",
+"bruto": 5004.26,
+"descontos": 963.5,
+"partes": {
+"salario": 4035.69,
+"outros": 968.57
+},
+"fg": []
+},
+{
+"nome": "LUCIMAR FIDELIS",
+"funcao": "CC4 - CHEFE DE DEPARTAMENTO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "16/07/2024",
+"rescisao": "",
+"bruto": 1209.43,
+"descontos": 90.7,
+"partes": {
+"salario": 1209.43
+},
+"fg": []
+},
+{
+"nome": "LUCINARA FORTES PIRES",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "01/02/2018",
+"rescisao": "",
+"bruto": 3247.6,
+"descontos": 288.53,
+"partes": {
+"salario": 2824.0,
+"outros": 423.6
+},
+"fg": []
+},
+{
+"nome": "LUIS CARLOS AGOSTINI",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "09/12/2018",
+"rescisao": "",
+"bruto": 4974.5,
+"descontos": 973.62,
+"partes": {
+"salario": 4974.5
+},
+"fg": []
+},
+{
+"nome": "LUIS CARLOS AGOSTINI",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "09/12/2018",
+"rescisao": "",
+"bruto": 4355.9,
+"descontos": 752.62,
+"partes": {
+"salario": 4355.9
+},
+"fg": []
+},
+{
+"nome": "LUIS FERNANDO BACKSCHAT",
+"funcao": "ALMOXARIFE",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 6214.48,
+"descontos": 1190.67,
+"partes": {
+"salario": 3491.48,
+"outros": 2723.0
+},
+"fg": []
+},
+{
+"nome": "LUIZ ALBERTO MATTIELLO",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "23/01/2014",
+"rescisao": "",
+"bruto": 8273.66,
+"descontos": 1774.68,
+"partes": {
+"salario": 2929.92,
+"outros": 5343.74
+},
+"fg": []
+},
+{
+"nome": "LUIZ PAULO FERREIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/01/2022",
+"rescisao": "",
+"bruto": 3073.35,
+"descontos": 79.56,
+"partes": {
+"salario": 3073.35
+},
+"fg": []
+},
+{
+"nome": "LUIZ PRESTES",
+"funcao": "VIGILANTE",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "15/06/2004",
+"rescisao": "",
+"bruto": 3909.33,
+"descontos": 783.77,
+"partes": {
+"salario": 2202.3,
+"outros": 1707.03
+},
+"fg": []
+},
+{
+"nome": "LUIZ RIBEIRO PIMENTEL",
+"funcao": "VIGILANTE",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 3905.18,
+"descontos": 485.29,
+"partes": {
+"salario": 2202.3,
+"outros": 1702.88
+},
+"fg": []
+},
+{
+"nome": "LUIZA VASKEVICZ",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2013",
+"rescisao": "",
+"bruto": 3468.72,
+"descontos": 493.44,
+"partes": {
+"salario": 2197.43,
+"outros": 1271.29
+},
+"fg": []
+},
+{
+"nome": "LURDES MARTINS DA SILVA",
+"funcao": "AUXILIAR EM SAUDE BUCAL",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/08/2022",
+"rescisao": "",
+"bruto": 2146.99,
+"descontos": 254.25,
+"partes": {
+"salario": 1816.06,
+"outros": 330.93
+},
+"fg": []
+},
+{
+"nome": "LURDES RIVA DE MOURA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/06/2020",
+"rescisao": "",
+"bruto": 3915.89,
+"descontos": 218.31,
+"partes": {
+"salario": 2202.3,
+"outros": 1713.59
+},
+"fg": []
+},
+{
+"nome": "LURDES SALETE SOARES",
+"funcao": "DOMESTICA ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/05/1983",
+"rescisao": "",
+"bruto": 2503.36,
+"descontos": 204.12,
+"partes": {
+"salario": 1158.24,
+"outros": 1345.12
+},
+"fg": []
+},
+{
+"nome": "MAGALI TEREZINHA CAMBRI DE MORAES",
+"funcao": "CC2 - COORD. SERVICOS GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "16/03/2022",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 123.94,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "MAGDA DA SILVA",
+"funcao": "TEC. ENFERMAGEM",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/04/2013",
+"rescisao": "",
+"bruto": 4824.06,
+"descontos": 832.45,
+"partes": {
+"salario": 3418.22,
+"outros": 1405.84
+},
+"fg": []
+},
+{
+"nome": "MAGDA DE SOUZA MUZA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/02/2017",
+"rescisao": "",
+"bruto": 3514.43,
+"descontos": 553.02,
+"partes": {
+"salario": 3029.68,
+"outros": 484.75
+},
+"fg": []
+},
+{
+"nome": "MAIARA ROEDER",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "25/05/2022",
+"rescisao": "",
+"bruto": 3084.4,
+"descontos": 288.47,
+"partes": {
+"salario": 2824.0,
+"outros": 260.4
+},
+"fg": []
+},
+{
+"nome": "MAICON LUIS KRISTIUK",
+"funcao": "OPERARIO",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/06/2012",
+"rescisao": "",
+"bruto": 4594.43,
+"descontos": 603.42,
+"partes": {
+"salario": 2002.1,
+"outros": 2592.33
+},
+"fg": []
+},
+{
+"nome": "MAIQUIELI FIDELES",
+"funcao": "MERENDEIRA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "24/10/2023",
+"rescisao": "",
+"bruto": 2633.71,
+"descontos": 237.3,
+"partes": {
+"salario": 1695.0,
+"outros": 938.71
+},
+"fg": []
+},
+{
+"nome": "MAJO RUBENICH",
+"funcao": "FISIOTERAPEUTA",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "18/10/2019",
+"rescisao": "",
+"bruto": 5125.32,
+"descontos": 1417.77,
+"partes": {
+"salario": 4439.25,
+"outros": 686.07
+},
+"fg": []
+},
+{
+"nome": "MANOEL MONTEIRO",
+"funcao": "OFICIAL ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "18/02/2019",
+"rescisao": "",
+"bruto": 4568.45,
+"descontos": 470.93,
+"partes": {
+"salario": 2623.21,
+"outros": 1945.24
+},
+"fg": []
+},
+{
+"nome": "MARA DALILA ALMEIDA DA MOTA",
+"funcao": "TECNICO DE ENFERMAGEM",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "22/11/2020",
+"rescisao": "",
+"bruto": 3478.39,
+"descontos": 371.82,
+"partes": {
+"salario": 2824.56,
+"outros": 653.83
+},
+"fg": []
+},
+{
+"nome": "MARA EUGENIA DOS SANTOS RODRIGUES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/03/2009",
+"rescisao": "",
+"bruto": 2728.15,
+"descontos": 35.17,
+"partes": {
+"salario": 2002.1,
+"outros": 726.05
+},
+"fg": []
+},
+{
+"nome": "MARA LUCIA CASTALDI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "15/04/2024",
+"rescisao": "",
+"bruto": 5167.93,
+"descontos": 473.04,
+"partes": {
+"salario": 5167.93
+},
+"fg": []
+},
+{
+"nome": "MARCIA LUCIANA DE ABREU BARBOSA",
+"funcao": "AGENTE DE COMBATE ÀS ENDEMIAS",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "16/07/2020",
+"rescisao": "",
+"bruto": 3247.6,
+"descontos": 288.53,
+"partes": {
+"salario": 2824.0,
+"outros": 423.6
+},
+"fg": []
+},
+{
+"nome": "MARCIA TRENTIN CAIGARO",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/06/2024",
+"rescisao": "",
+"bruto": 2754.25,
+"descontos": 229.32,
+"partes": {
+"salario": 2754.25
+},
+"fg": []
+},
+{
+"nome": "MARCO ANTONIO DA SILVA",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/02/2019",
+"rescisao": "",
+"bruto": 5447.17,
+"descontos": 871.8,
+"partes": {
+"salario": 2663.57,
+"outros": 2783.6
+},
+"fg": []
+},
+{
+"nome": "MARCOS ANTONIO CASAGRANDE",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2019",
+"rescisao": "",
+"bruto": 8706.42,
+"descontos": 1456.97,
+"partes": {
+"salario": 8706.42
+},
+"fg": []
+},
+{
+"nome": "MARCOS JUNIOR PEREIRA SADI",
+"funcao": "ORIENTADOR SOCIAL",
+"lotacao": "ASSISTÊNCIA SOCIAL",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "10/02/2020",
+"rescisao": "",
+"bruto": 3243.75,
+"descontos": 272.39,
+"partes": {
+"salario": 1654.63,
+"outros": 1589.12
+},
+"fg": []
+},
+{
+"nome": "MARCOS RANGEL SBEGHEN",
+"funcao": "DENTISTA",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "23/07/2012",
+"rescisao": "",
+"bruto": 8389.71,
+"descontos": 1606.2,
+"partes": {
+"salario": 5859.82,
+"outros": 2529.89
+},
+"fg": []
+},
+{
+"nome": "MARGARETE MEZZALIRA BERNARDI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/2015",
+"rescisao": "",
+"bruto": 10259.04,
+"descontos": 2040.44,
+"partes": {
+"salario": 10259.04
+},
+"fg": []
+},
+{
+"nome": "MARGARIDA DA SILVA ALVES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/06/2008",
+"rescisao": "",
+"bruto": 1904.73,
+"descontos": 0.0,
+"partes": {
+"salario": 1904.73
+},
+"fg": []
+},
+{
+"nome": "MARIA ALVES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/07/2023",
+"rescisao": "",
+"bruto": 3924.5,
+"descontos": 220.24,
+"partes": {
+"salario": 2422.53,
+"outros": 1501.97
+},
+"fg": []
+},
+{
+"nome": "MARIA ANTONIA DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/02/1994",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "MARIA APARECIDA BOOR",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "10/03/2020",
+"rescisao": "",
+"bruto": 6597.31,
+"descontos": 866.12,
+"partes": {
+"salario": 6597.31
+},
+"fg": []
+},
+{
+"nome": "MARIA APARECIDA SILVEIRA DE ALVES",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2800.77,
+"descontos": 345.78,
+"partes": {
+"salario": 1816.06,
+"outros": 984.71
+},
+"fg": []
+},
+{
+"nome": "MARIA CECILIA RIBICKI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "05/03/2024",
+"rescisao": "",
+"bruto": 6048.77,
+"descontos": 767.41,
+"partes": {
+"salario": 6048.77
+},
+"fg": []
+},
+{
+"nome": "MARIA CLARICE PORTELLA",
+"funcao": "MERENDEIRA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "26/05/2014",
+"rescisao": "",
+"bruto": 3352.04,
+"descontos": 354.26,
+"partes": {
+"salario": 1864.49,
+"outros": 1487.55
+},
+"fg": []
+},
+{
+"nome": "MARIA CONCEICAO CAETANO",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "14/02/2019",
+"rescisao": "",
+"bruto": 1323.66,
+"descontos": 0.0,
+"partes": {
+"salario": 1323.66
+},
+"fg": []
+},
+{
+"nome": "MARIA DE FATIMA G MACHADO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/02/2019",
+"rescisao": "",
+"bruto": 3624.96,
+"descontos": 162.3,
+"partes": {
+"salario": 2002.1,
+"outros": 1622.86
+},
+"fg": []
+},
+{
+"nome": "MARIA DO CARMO FERREIRA LIMA",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "01/04/2020",
+"rescisao": "",
+"bruto": 2037.19,
+"descontos": 0.0,
+"partes": {
+"salario": 2037.19
+},
+"fg": []
+},
+{
+"nome": "MARIA HELENA CASSARES DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "03/04/2012",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "MARIA HELENA DE SOUZA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2016",
+"rescisao": "",
+"bruto": 2207.14,
+"descontos": 0.0,
+"partes": {
+"salario": 2207.14
+},
+"fg": []
+},
+{
+"nome": "MARIA INES SEDEI GNOATTO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/05/2013",
+"rescisao": "",
+"bruto": 7607.07,
+"descontos": 1195.94,
+"partes": {
+"salario": 3840.64,
+"outros": 3766.43
+},
+"fg": []
+},
+{
+"nome": "MARIA IZABEL MANICA FARIAS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/12/2023",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "MARIA LINA MOREIRA DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/03/2018",
+"rescisao": "",
+"bruto": 3380.82,
+"descontos": 0.0,
+"partes": {
+"salario": 2202.3,
+"outros": 1178.52
+},
+"fg": []
+},
+{
+"nome": "MARIA LORECI ASEVEDO",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "01/05/2015",
+"rescisao": "",
+"bruto": 2477.7,
+"descontos": 16.39,
+"partes": {
+"salario": 2477.7
+},
+"fg": []
+},
+{
+"nome": "MARIA REJANE RIBAS CANELLES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/2019",
+"rescisao": "",
+"bruto": 9458.03,
+"descontos": 1617.41,
+"partes": {
+"salario": 9458.03
+},
+"fg": []
+},
+{
+"nome": "MARIA ROSA DOS SANTOS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/04/2019",
+"rescisao": "",
+"bruto": 9343.22,
+"descontos": 1678.32,
+"partes": {
+"salario": 9343.22
+},
+"fg": []
+},
+{
+"nome": "MARIA SALETE ALMEIDA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2021",
+"rescisao": "",
+"bruto": 3468.91,
+"descontos": 138.9,
+"partes": {
+"salario": 2202.3,
+"outros": 1266.61
+},
+"fg": []
+},
+{
+"nome": "MARIA SALETE DA ROSA ESTERES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/2021",
+"rescisao": "",
+"bruto": 4981.52,
+"descontos": 473.92,
+"partes": {
+"salario": 4981.52
+},
+"fg": []
+},
+{
+"nome": "MARIA SALETE RODRIGUEIRO MULLER",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/05/2008",
+"rescisao": "",
+"bruto": 4276.89,
+"descontos": 769.04,
+"partes": {
+"salario": 2777.2,
+"outros": 1499.69
+},
+"fg": []
+},
+{
+"nome": "MARIANA FRANK PEREIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "15/07/1991",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "MARIELI TEREZINHA DA SILVA OLIVEIRA",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "13/06/2012",
+"rescisao": "",
+"bruto": 3643.48,
+"descontos": 491.46,
+"partes": {
+"salario": 2002.1,
+"outros": 1641.38
+},
+"fg": []
+},
+{
+"nome": "MARILENE DA SILVA SCHEFFER",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/05/2017",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "MARILONE PRIOTTO VASSOLER",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 7009.66,
+"descontos": 1179.74,
+"partes": {
+"salario": 4004.2,
+"outros": 3005.46
+},
+"fg": []
+},
+{
+"nome": "MARINDIA BERNARDO E SILVA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 2864.42,
+"descontos": 401.02,
+"partes": {
+"salario": 2754.25,
+"outros": 110.17
+},
+"fg": []
+},
+{
+"nome": "MARINES AIRES DO AMARAL BARCELLOS",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "17/02/2020",
+"rescisao": "",
+"bruto": 2864.42,
+"descontos": 404.05,
+"partes": {
+"salario": 2754.25,
+"outros": 110.17
+},
+"fg": []
+},
+{
+"nome": "MARIO FELES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/07/2020",
+"rescisao": "",
+"bruto": 2218.39,
+"descontos": 0.0,
+"partes": {
+"salario": 2218.39
+},
+"fg": []
+},
+{
+"nome": "MARIO HENRIQUE CHAISE",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 4832.19,
+"descontos": 783.99,
+"partes": {
+"salario": 2929.92,
+"outros": 1902.27
+},
+"fg": []
+},
+{
+"nome": "MARIO ROSSET",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2016",
+"rescisao": "",
+"bruto": 5343.85,
+"descontos": 38.25,
+"partes": {
+"salario": 5343.85
+},
+"fg": []
+},
+{
+"nome": "MARISA CHAVES PIRES",
+"funcao": "CC1 - CHEFE EQUIPE DE S. GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "02/05/2023",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 105.9,
+"partes": {
+"salario": 1249.68,
+"outros": 162.32
+},
+"fg": []
+},
+{
+"nome": "MARISA DAL PUPO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/03/2011",
+"rescisao": "",
+"bruto": 2329.72,
+"descontos": 5.29,
+"partes": {
+"salario": 1820.09,
+"outros": 509.63
+},
+"fg": []
+},
+{
+"nome": "MARISA LUDVIG FRILLICH",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "15/03/2024",
+"rescisao": "",
+"bruto": 6189.08,
+"descontos": 972.44,
+"partes": {
+"salario": 6189.08
+},
+"fg": []
+},
+{
+"nome": "MARISA LUDVIG FRILLICH",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "15/03/2024",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 221.86,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "MARISA RIVA TOLEDO GOFFI",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/02/2017",
+"rescisao": "",
+"bruto": 3332.65,
+"descontos": 483.65,
+"partes": {
+"salario": 3029.68,
+"outros": 302.97
+},
+"fg": []
+},
+{
+"nome": "MARISETE FORTES DA SILVA",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "24/08/2021",
+"rescisao": "",
+"bruto": 2399.21,
+"descontos": 243.23,
+"partes": {
+"salario": 1654.63,
+"outros": 744.58
+},
+"fg": []
+},
+{
+"nome": "MARISOL CALZZA GOLIN",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "05/08/2021",
+"rescisao": "",
+"bruto": 9404.68,
+"descontos": 1690.29,
+"partes": {
+"salario": 9404.68
+},
+"fg": []
+},
+{
+"nome": "MARISTELA MACHADO",
+"funcao": "CC2 - COORD. TRABALHOS SOCIAIS",
+"lotacao": "ASSISTÊNCIA SOCIAL",
+"regime": "Cargo em comissão",
+"admissao": "08/07/2024",
+"rescisao": "",
+"bruto": 1236.25,
+"descontos": 92.71,
+"partes": {
+"salario": 1236.25
+},
+"fg": []
+},
+{
+"nome": "MARLEI DE FATIMA GABRIEL",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2021",
+"rescisao": "",
+"bruto": 7989.86,
+"descontos": 1164.03,
+"partes": {
+"salario": 7989.86
+},
+"fg": []
+},
+{
+"nome": "MARLEI TERESINHA ALCHIERI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/02/2022",
+"rescisao": "",
+"bruto": 5800.77,
+"descontos": 699.21,
+"partes": {
+"salario": 5800.77
+},
+"fg": []
+},
+{
+"nome": "MARLENE APARECIDA XAVIER",
+"funcao": "CC1 - CHEFE EQUIPE DE S. GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "17/02/2021",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 105.9,
+"partes": {
+"salario": 1249.68,
+"outros": 162.32
+},
+"fg": []
+},
+{
+"nome": "MARLENE MALVINA MOMBELLI",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/02/2008",
+"rescisao": "",
+"bruto": 4665.71,
+"descontos": 1253.05,
+"partes": {
+"salario": 3332.65,
+"outros": 1333.06
+},
+"fg": []
+},
+{
+"nome": "MARLENE MALVINA MOMBELLI",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "12/06/2012",
+"rescisao": "",
+"bruto": 3635.62,
+"descontos": 976.4,
+"partes": {
+"salario": 3029.68,
+"outros": 605.94
+},
+"fg": []
+},
+{
+"nome": "MARLENE TERESINHA SANTOS DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/10/2012",
+"rescisao": "",
+"bruto": 1992.3,
+"descontos": 0.0,
+"partes": {
+"salario": 1992.3
+},
+"fg": []
+},
+{
+"nome": "MARLENE TEREZINHA SANTOS DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "27/03/1996",
+"rescisao": "",
+"bruto": 2237.46,
+"descontos": 0.0,
+"partes": {
+"salario": 2237.46
+},
+"fg": []
+},
+{
+"nome": "MARLENE TRENTIN",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2015",
+"rescisao": "",
+"bruto": 8879.88,
+"descontos": 1483.5,
+"partes": {
+"salario": 8879.88
+},
+"fg": []
+},
+{
+"nome": "MARLI CARDEAL DOS SANTOS",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 3139.85,
+"descontos": 458.44,
+"partes": {
+"salario": 2754.25,
+"outros": 385.6
+},
+"fg": []
+},
+{
+"nome": "MARLI DE SOUZA GABOARDI",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "22/10/2019",
+"rescisao": "",
+"bruto": 3591.03,
+"descontos": 157.21,
+"partes": {
+"salario": 3591.03
+},
+"fg": []
+},
+{
+"nome": "MATEUS RENATO FALCAO DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "03/11/2009",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "MATHEUS DALL AGNOL GALLO",
+"funcao": "CC4 - CHEFE DE DEPARTAMENTO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "10/04/2024",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "MATHEUS PEREIRA TIZZIANI",
+"funcao": "FISCAL AMBIENTAL",
+"lotacao": "FAZENDA E CONTROLE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2007",
+"rescisao": "",
+"bruto": 5039.25,
+"descontos": 880.16,
+"partes": {
+"salario": 2885.53,
+"outros": 2153.72
+},
+"fg": []
+},
+{
+"nome": "MAURICIO ADILIO SERPA",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "12/11/2019",
+"rescisao": "",
+"bruto": 5641.1,
+"descontos": 977.97,
+"partes": {
+"salario": 2421.42,
+"outros": 3219.68
+},
+"fg": []
+},
+{
+"nome": "MAURICIO NEULS",
+"funcao": "CC2 - COORD. SERVICOS GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "03/10/2022",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 123.94,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "MAURO MACHADO DOS SANTOS",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/07/2024",
+"rescisao": "",
+"bruto": 2397.2,
+"descontos": 335.61,
+"partes": {
+"salario": 2179.27,
+"outros": 217.93
+},
+"fg": []
+},
+{
+"nome": "MEREDIANA MANOELA BARLETE",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 5600.31,
+"descontos": 927.41,
+"partes": {
+"salario": 2754.25,
+"outros": 2846.06
+},
+"fg": []
+},
+{
+"nome": "MICHELI DEVENS",
+"funcao": "MERENDEIRA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "29/08/2023",
+"rescisao": "",
+"bruto": 2110.68,
+"descontos": 249.17,
+"partes": {
+"salario": 1695.0,
+"outros": 415.68
+},
+"fg": []
+},
+{
+"nome": "MIGUEL FERREIRA DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2012",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "MIGUELINA DE LIMA BUENO",
+"funcao": "PROFESSOR CLT",
+"lotacao": "EDUCAÇÃO",
+"regime": "Emprego público (CLT)",
+"admissao": "10/09/1979",
+"rescisao": "",
+"bruto": 5177.99,
+"descontos": 1368.63,
+"partes": {
+"salario": 2754.25,
+"outros": 2423.74
+},
+"fg": []
+},
+{
+"nome": "MIGUELINA DE LIMA BUENO",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2000",
+"rescisao": "",
+"bruto": 5352.24,
+"descontos": 1568.64,
+"partes": {
+"salario": 3665.92,
+"outros": 1686.32
+},
+"fg": []
+},
+{
+"nome": "MILTON FRANCISCO DA SILVA",
+"funcao": "SECRETARIOS",
+"lotacao": "GABINETE E GOVERNO",
+"regime": "Agente político",
+"admissao": "06/04/2023",
+"rescisao": "",
+"bruto": 6733.23,
+"descontos": 2124.91,
+"partes": {
+"salario": 6733.23
+},
+"fg": []
+},
+{
+"nome": "MIRIA PIMENTEL DE ANDRADE",
+"funcao": "MONITOR DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "13/06/2012",
+"rescisao": "",
+"bruto": 2967.85,
+"descontos": 379.96,
+"partes": {
+"salario": 2197.43,
+"outros": 770.42
+},
+"fg": []
+},
+{
+"nome": "MODESTO LUIZ MOSSI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/03/2009",
+"rescisao": "",
+"bruto": 1853.19,
+"descontos": 0.0,
+"partes": {
+"salario": 1654.63,
+"outros": 198.56
+},
+"fg": []
+},
+{
+"nome": "MURIEL GUSTAVO CALSA",
+"funcao": "DENTISTA",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "10/07/2012",
+"rescisao": "",
+"bruto": 7284.43,
+"descontos": 1760.86,
+"partes": {
+"salario": 4883.19,
+"outros": 2401.24
+},
+"fg": []
+},
+{
+"nome": "NADIA TERESINHA STELLA WINCKLER",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "14/07/2017",
+"rescisao": "",
+"bruto": 5342.24,
+"descontos": 519.33,
+"partes": {
+"salario": 5342.24
+},
+"fg": []
+},
+{
+"nome": "NADIR DE FATIMA COSTANARO WINCKLER",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2023",
+"rescisao": "",
+"bruto": 3792.72,
+"descontos": 159.03,
+"partes": {
+"salario": 2050.94,
+"outros": 1741.78
+},
+"fg": []
+},
+{
+"nome": "NAIARA LEMES DA ROSA",
+"funcao": "BIOLOGO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "03/02/2020",
+"rescisao": "",
+"bruto": 6061.59,
+"descontos": 1319.01,
+"partes": {
+"salario": 4439.25,
+"outros": 1622.34
+},
+"fg": []
+},
+{
+"nome": "NAIARA TRESSI SALINI",
+"funcao": "PROFESSOR DE EDUCAÇÃO FÍSICA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "17/02/2014",
+"rescisao": "",
+"bruto": 3514.43,
+"descontos": 535.5,
+"partes": {
+"salario": 3029.68,
+"outros": 484.75
+},
+"fg": []
+},
+{
+"nome": "NAIR MACHADO MENEGOL",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "24/11/2008",
+"rescisao": "",
+"bruto": 1548.14,
+"descontos": 0.0,
+"partes": {
+"salario": 1548.14
+},
+"fg": []
+},
+{
+"nome": "NATALHIE GUERRA VIEIRA",
+"funcao": "CC6 - ASSESSOR DE GABINETE",
+"lotacao": "GABINETE E GOVERNO",
+"regime": "Cargo em comissão",
+"admissao": "24/01/2022",
+"rescisao": "",
+"bruto": 4031.46,
+"descontos": 520.58,
+"partes": {
+"salario": 4031.46
+},
+"fg": []
+},
+{
+"nome": "NATALINA ODILA FUNINI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2023",
+"rescisao": "",
+"bruto": 3633.8,
+"descontos": 163.63,
+"partes": {
+"salario": 2422.53,
+"outros": 1211.27
+},
+"fg": []
+},
+{
+"nome": "NATALLY BEATRIZ MIOR VIEIRA",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/02/2024",
+"rescisao": "",
+"bruto": 4819.94,
+"descontos": 648.1,
+"partes": {
+"salario": 2524.73,
+"outros": 2295.21
+},
+"fg": []
+},
+{
+"nome": "NATANAEL SOARES DE CAMARGO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/07/2011",
+"rescisao": "",
+"bruto": 12438.67,
+"descontos": 1990.18,
+"partes": {
+"salario": 12438.67
+},
+"fg": []
+},
+{
+"nome": "NEIDIANE PIASSON DAL CIM",
+"funcao": "PROCURADOR JURIDICO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "03/02/2020",
+"rescisao": "",
+"bruto": 6723.47,
+"descontos": 1635.39,
+"partes": {
+"salario": 5649.97,
+"outros": 1073.5
+},
+"fg": []
+},
+{
+"nome": "NEILA TERESINHA CHAGA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2015",
+"rescisao": "",
+"bruto": 3083.22,
+"descontos": 81.04,
+"partes": {
+"salario": 2202.3,
+"outros": 880.92
+},
+"fg": []
+},
+{
+"nome": "NELCI MARTA ROMAN",
+"funcao": "CONSELHO TUTELAR",
+"lotacao": "CONSELHO TUTELAR",
+"regime": "Conselho tutelar (mandato)",
+"admissao": "10/01/2024",
+"rescisao": "",
+"bruto": 1582.38,
+"descontos": 174.06,
+"partes": {
+"salario": 1582.38
+},
+"fg": []
+},
+{
+"nome": "NELSON DE LIMA",
+"funcao": "CC6 - DIRETOR POLITICA URBANA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "01/02/2024",
+"rescisao": "",
+"bruto": 4031.46,
+"descontos": 927.84,
+"partes": {
+"salario": 4031.46
+},
+"fg": []
+},
+{
+"nome": "NELSON DE LIMA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2020",
+"rescisao": "",
+"bruto": 3660.35,
+"descontos": 546.42,
+"partes": {
+"salario": 3660.35
+},
+"fg": []
+},
+{
+"nome": "NERI TERESINHA ZANOVELO",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2013",
+"rescisao": "",
+"bruto": 3024.33,
+"descontos": 438.43,
+"partes": {
+"salario": 2002.1,
+"outros": 1022.23
+},
+"fg": []
+},
+{
+"nome": "NERIAS NORONHA",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "01/10/2012",
+"rescisao": "",
+"bruto": 399.42,
+"descontos": 0.0,
+"partes": {
+"salario": 399.42
+},
+"fg": []
+},
+{
+"nome": "NEUSA CASSARO",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 3248.68,
+"descontos": 454.82,
+"partes": {
+"salario": 2202.3,
+"outros": 1046.38
+},
+"fg": []
+},
+{
+"nome": "NEUSA SALETE CHIAVEGATTI",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "05/07/2022",
+"rescisao": "",
+"bruto": 2675.66,
+"descontos": 31.23,
+"partes": {
+"salario": 2675.66
+},
+"fg": []
+},
+{
+"nome": "NEUSA SALETE DE MOURA",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "12/03/1998",
+"rescisao": "",
+"bruto": 6144.59,
+"descontos": 1189.51,
+"partes": {
+"salario": 2422.53,
+"outros": 3722.06
+},
+"fg": []
+},
+{
+"nome": "NEUSA SOARES DE CAMARGO E LUZ",
+"funcao": "TEC. ENFERMAGEM",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/05/2008",
+"rescisao": "",
+"bruto": 6625.84,
+"descontos": 1532.26,
+"partes": {
+"salario": 3761.26,
+"outros": 2864.58
+},
+"fg": []
+},
+{
+"nome": "NILMAR ANTONIO SOARES",
+"funcao": "AUXILIAR DE TESOURARIA",
+"lotacao": "FAZENDA E CONTROLE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "02/07/2012",
+"rescisao": "",
+"bruto": 6704.37,
+"descontos": 1939.81,
+"partes": {
+"salario": 3906.55,
+"outros": 2797.82
+},
+"fg": []
+},
+{
+"nome": "NILSON ANTONIO DE SOUZA",
+"funcao": "OPERARIO",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "08/03/1995",
+"rescisao": "",
+"bruto": 4818.92,
+"descontos": 872.53,
+"partes": {
+"salario": 2664.79,
+"outros": 2154.13
+},
+"fg": []
+},
+{
+"nome": "NOEMA VEIGA DOS SANTOS",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "26/05/2014",
+"rescisao": "",
+"bruto": 2733.45,
+"descontos": 336.35,
+"partes": {
+"salario": 2002.1,
+"outros": 731.35
+},
+"fg": []
+},
+{
+"nome": "NOEMI DAGUIMAR F VALERIO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "03/11/2021",
+"rescisao": "",
+"bruto": 5150.9,
+"descontos": 520.5,
+"partes": {
+"salario": 3119.78,
+"outros": 2031.12
+},
+"fg": []
+},
+{
+"nome": "ODETE TEREZINHA PEREIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/07/2009",
+"rescisao": "",
+"bruto": 3346.45,
+"descontos": 120.53,
+"partes": {
+"salario": 3346.45
+},
+"fg": []
+},
+{
+"nome": "ODETE TURRI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "03/08/2020",
+"rescisao": "",
+"bruto": 7837.79,
+"descontos": 1259.39,
+"partes": {
+"salario": 4224.7,
+"outros": 3613.09
+},
+"fg": []
+},
+{
+"nome": "ODILON FELICIANO DOS SANTOS",
+"funcao": "FISCAL AMBIENTAL",
+"lotacao": "FAZENDA E CONTROLE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "15/01/2009",
+"rescisao": "",
+"bruto": 4655.14,
+"descontos": 889.72,
+"partes": {
+"salario": 3174.08,
+"outros": 1481.06
+},
+"fg": []
+},
+{
+"nome": "ODINEI SARTORI",
+"funcao": "TECNICO RURAL",
+"lotacao": "AGRICULTURA",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "02/03/1998",
+"rescisao": "",
+"bruto": 9753.49,
+"descontos": 2375.62,
+"partes": {
+"salario": 4140.61,
+"outros": 5612.88
+},
+"fg": []
+},
+{
+"nome": "ONEIDE DAS CHAGAS",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "10/04/1997",
+"rescisao": "",
+"bruto": 4461.11,
+"descontos": 745.8,
+"partes": {
+"salario": 2422.53,
+"outros": 2038.58
+},
+"fg": []
+},
+{
+"nome": "ONEIDE KOPCHESKI DIAS",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "17/11/2019",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "ORONICE ROZA SPERRY",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "17/10/2016",
+"rescisao": "",
+"bruto": 4449.97,
+"descontos": 0.0,
+"partes": {
+"salario": 2578.32,
+"outros": 1871.65
+},
+"fg": []
+},
+{
+"nome": "OSMAR LUIZ GABOARDI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2016",
+"rescisao": "",
+"bruto": 2929.39,
+"descontos": 57.97,
+"partes": {
+"salario": 2929.39
+},
+"fg": []
+},
+{
+"nome": "OSVALDO FERREIRA DO PRADO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2019",
+"rescisao": "",
+"bruto": 1771.82,
+"descontos": 0.0,
+"partes": {
+"salario": 1771.82
+},
+"fg": []
+},
+{
+"nome": "OTACIR LAZZARIN",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/02/2019",
+"rescisao": "",
+"bruto": 8207.81,
+"descontos": 1692.42,
+"partes": {
+"salario": 2663.57,
+"outros": 5544.24
+},
+"fg": []
+},
+{
+"nome": "OTAVIA DE OLIVEIRA ELLI",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "22/02/2015",
+"rescisao": "",
+"bruto": 1934.96,
+"descontos": 0.0,
+"partes": {
+"salario": 1934.96
+},
+"fg": []
+},
+{
+"nome": "OZINARA APARECIDA VASSOLER",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 3029.68,
+"descontos": 424.16,
+"partes": {
+"salario": 2754.25,
+"outros": 275.43
+},
+"fg": []
+},
+{
+"nome": "PAOLA GONCALVES",
+"funcao": "FISCAL TRIBUTÁRIO",
+"lotacao": "FAZENDA E CONTROLE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "17/12/2018",
+"rescisao": "",
+"bruto": 5620.09,
+"descontos": 1153.36,
+"partes": {
+"salario": 4035.69,
+"outros": 1584.4
+},
+"fg": []
+},
+{
+"nome": "PATRICIA APARECIDA BEZERRA",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "17/06/2013",
+"rescisao": "",
+"bruto": 2434.95,
+"descontos": 306.15,
+"partes": {
+"salario": 1820.09,
+"outros": 614.86
+},
+"fg": []
+},
+{
+"nome": "PATRICIA DE OLIVEIRA CAMARGO",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "01/03/2016",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 286.31,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "PATRICIA FABRIZZIO",
+"funcao": "TEC. ENFERMAGEM",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/06/2012",
+"rescisao": "",
+"bruto": 5872.13,
+"descontos": 1504.09,
+"partes": {
+"salario": 3418.22,
+"outros": 2453.91
+},
+"fg": []
+},
+{
+"nome": "PATRICIA RODRIGUES DA SILVA",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "13/06/2012",
+"rescisao": "",
+"bruto": 3229.83,
+"descontos": 362.7,
+"partes": {
+"salario": 2002.1,
+"outros": 1227.73
+},
+"fg": []
+},
+{
+"nome": "PATRICIA THOME",
+"funcao": "AUXILIAR EM SAUDE BUCAL",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/06/2012",
+"rescisao": "",
+"bruto": 3416.05,
+"descontos": 478.17,
+"partes": {
+"salario": 2197.43,
+"outros": 1218.62
+},
+"fg": []
+},
+{
+"nome": "PAULO CESAR BATISTA",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "18/02/2019",
+"rescisao": "",
+"bruto": 2663.56,
+"descontos": 372.9,
+"partes": {
+"salario": 2421.42,
+"outros": 242.14
+},
+"fg": []
+},
+{
+"nome": "PAULO CESAR DALLA ROSA",
+"funcao": "OFICIAL ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/04/2004",
+"rescisao": "",
+"bruto": 5404.21,
+"descontos": 1139.53,
+"partes": {
+"salario": 3491.48,
+"outros": 1912.73
+},
+"fg": []
+},
+{
+"nome": "PAULO CESAR DARIO",
+"funcao": "ELETRICISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/07/2005",
+"rescisao": "",
+"bruto": 7108.52,
+"descontos": 1518.79,
+"partes": {
+"salario": 3222.91,
+"outros": 3885.61
+},
+"fg": []
+},
+{
+"nome": "PAULO FERNANDO PINTO WINCKLER",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/2023",
+"rescisao": "",
+"bruto": 3338.92,
+"descontos": 119.4,
+"partes": {
+"salario": 3338.92
+},
+"fg": []
+},
+{
+"nome": "PAULO GERMANO BOOR",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/05/2019",
+"rescisao": "",
+"bruto": 3390.14,
+"descontos": 98.64,
+"partes": {
+"salario": 3390.14
+},
+"fg": []
+},
+{
+"nome": "PAULO ROBERTO TAMIOSO",
+"funcao": "PROFESSOR DE HISTÓRIA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/03/2007",
+"rescisao": "",
+"bruto": 4180.96,
+"descontos": 714.8,
+"partes": {
+"salario": 3029.68,
+"outros": 1151.28
+},
+"fg": []
+},
+{
+"nome": "PEDRO DA SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "10/08/2023",
+"rescisao": "",
+"bruto": 3567.88,
+"descontos": 0.0,
+"partes": {
+"salario": 3567.88
+},
+"fg": []
+},
+{
+"nome": "PEDRO VANDERLEI PORTELA DOS SANTOS",
+"funcao": "CC6 - DIRETOR DO DPTO DE COMPRAS",
+"lotacao": "FAZENDA E CONTROLE",
+"regime": "Cargo em comissão",
+"admissao": "01/02/2022",
+"rescisao": "",
+"bruto": 4031.46,
+"descontos": 521.78,
+"partes": {
+"salario": 4031.46
+},
+"fg": []
+},
+{
+"nome": "PLACIDINA WOGINSKI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "08/03/1995",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "RAQUEL BENTIVOGLIO CENCI",
+"funcao": "TEC. ENFERMAGEM",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2007",
+"rescisao": "",
+"bruto": 6019.75,
+"descontos": 797.56,
+"partes": {
+"salario": 3418.22,
+"outros": 2601.53
+},
+"fg": []
+},
+{
+"nome": "RAQUEL DE MOURA",
+"funcao": "CC1 - CHEFE EQUIPE DE S. GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "06/06/2022",
+"rescisao": "",
+"bruto": 1037.1,
+"descontos": 77.78,
+"partes": {
+"salario": 874.78,
+"outros": 162.32
+},
+"fg": []
+},
+{
+"nome": "RAUL ARLINDO PECCINI",
+"funcao": "CONTADOR",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "03/05/2022",
+"rescisao": "",
+"bruto": 5932.47,
+"descontos": 1337.58,
+"partes": {
+"salario": 5649.97,
+"outros": 282.5
+},
+"fg": []
+},
+{
+"nome": "REGES ANGELO BIDUSKI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "10/08/2023",
+"rescisao": "",
+"bruto": 4330.49,
+"descontos": 311.59,
+"partes": {
+"salario": 4330.49
+},
+"fg": []
+},
+{
+"nome": "REGINALDO DOS SANTOS",
+"funcao": "PROFESSOR DE EDUCAÇÃO FÍSICA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "17/02/2014",
+"rescisao": "",
+"bruto": 4722.62,
+"descontos": 745.05,
+"partes": {
+"salario": 3029.68,
+"outros": 1692.94
+},
+"fg": []
+},
+{
+"nome": "REJANE APARECIDA KUBIAKI",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "08/03/1995",
+"rescisao": "",
+"bruto": 4322.53,
+"descontos": 605.15,
+"partes": {
+"salario": 2664.79,
+"outros": 1657.74
+},
+"fg": []
+},
+{
+"nome": "REJANI DE MORAS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/11/2017",
+"rescisao": "",
+"bruto": 6084.66,
+"descontos": 1173.83,
+"partes": {
+"salario": 6084.66
+},
+"fg": []
+},
+{
+"nome": "REJANI DE MORAS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2018",
+"rescisao": "",
+"bruto": 4830.99,
+"descontos": 931.97,
+"partes": {
+"salario": 4830.99
+},
+"fg": []
+},
+{
+"nome": "RENATA DALBOSCO",
+"funcao": "PSICOLOGO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/10/2019",
+"rescisao": "",
+"bruto": 5399.74,
+"descontos": 1138.04,
+"partes": {
+"salario": 4439.25,
+"outros": 960.49
+},
+"fg": []
+},
+{
+"nome": "RENATA LUCIA SCHERER",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "13/06/2012",
+"rescisao": "",
+"bruto": 2942.02,
+"descontos": 420.73,
+"partes": {
+"salario": 1997.67,
+"outros": 944.35
+},
+"fg": []
+},
+{
+"nome": "ROBERTA DOS SANTOS",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 5214.72,
+"descontos": 792.19,
+"partes": {
+"salario": 2754.25,
+"outros": 2460.47
+},
+"fg": []
+},
+{
+"nome": "ROBERTA FAJRELDIN POGLIA",
+"funcao": "ENFERMEIRO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "13/10/2003",
+"rescisao": "",
+"bruto": 8917.08,
+"descontos": 2276.65,
+"partes": {
+"salario": 5371.5,
+"outros": 3545.58
+},
+"fg": []
+},
+{
+"nome": "ROBERTO FLAVIO PALMA LONGO",
+"funcao": "CONTÍNUO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "18/03/1992",
+"rescisao": "",
+"bruto": 4863.24,
+"descontos": 905.11,
+"partes": {
+"salario": 2926.02,
+"outros": 1937.22
+},
+"fg": []
+},
+{
+"nome": "ROBSON ALFREDO MALISKA",
+"funcao": "PROFESSOR DE MATEMATICA - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "03/04/2006",
+"rescisao": "",
+"bruto": 4808.89,
+"descontos": 866.29,
+"partes": {
+"salario": 3029.68,
+"outros": 1779.21
+},
+"fg": []
+},
+{
+"nome": "ROBSON MELO",
+"funcao": "OFICIAL ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "25/04/2022",
+"rescisao": "",
+"bruto": 2885.53,
+"descontos": 408.58,
+"partes": {
+"salario": 2623.21,
+"outros": 262.32
+},
+"fg": []
+},
+{
+"nome": "RODRIGO VENDRUSCOLO",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2013",
+"rescisao": "",
+"bruto": 8662.21,
+"descontos": 1882.8,
+"partes": {
+"salario": 2929.92,
+"outros": 5732.29
+},
+"fg": []
+},
+{
+"nome": "ROGERIO LEMES DE OLIVEIRA",
+"funcao": "CC6 - ASSESSOR ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "02/03/2024",
+"rescisao": "",
+"bruto": 4031.46,
+"descontos": 521.78,
+"partes": {
+"salario": 4031.46
+},
+"fg": []
+},
+{
+"nome": "ROSA ELMIDA DE OLIVEIRA GRANVILLE",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "17/09/2002",
+"rescisao": "",
+"bruto": 1769.4,
+"descontos": 0.0,
+"partes": {
+"salario": 1769.4
+},
+"fg": []
+},
+{
+"nome": "ROSA MARCHIORI DA PAIXAO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/05/2008",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "ROSA MARIA RODRIGUES",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2010",
+"rescisao": "",
+"bruto": 6886.74,
+"descontos": 1417.3,
+"partes": {
+"salario": 3332.65,
+"outros": 3554.09
+},
+"fg": []
+},
+{
+"nome": "ROSANA RODRIGUES",
+"funcao": "OFICIAL ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2022",
+"rescisao": "",
+"bruto": 2885.54,
+"descontos": 403.98,
+"partes": {
+"salario": 2623.22,
+"outros": 262.32
+},
+"fg": []
+},
+{
+"nome": "ROSANE APARECIDA SERPA",
+"funcao": "PROFESSOR DE CPA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/02/2024",
+"rescisao": "",
+"bruto": 5049.46,
+"descontos": 731.88,
+"partes": {
+"salario": 2754.25,
+"outros": 2295.21
+},
+"fg": []
+},
+{
+"nome": "ROSANE DOS SANTOS ENDERLE",
+"funcao": "CONSELHO TUTELAR",
+"lotacao": "CONSELHO TUTELAR",
+"regime": "Conselho tutelar (mandato)",
+"admissao": "10/01/2024",
+"rescisao": "",
+"bruto": 1582.38,
+"descontos": 174.06,
+"partes": {
+"salario": 1582.38
+},
+"fg": []
+},
+{
+"nome": "ROSANE FORTES PEREIRA",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/06/2012",
+"rescisao": "",
+"bruto": 5195.04,
+"descontos": 732.57,
+"partes": {
+"salario": 2002.1,
+"outros": 3192.94
+},
+"fg": []
+},
+{
+"nome": "ROSANE GUTERRES SILVEIRA DA ROCHA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/02/2024",
+"rescisao": "",
+"bruto": 5049.46,
+"descontos": 731.88,
+"partes": {
+"salario": 2754.25,
+"outros": 2295.21
+},
+"fg": []
+},
+{
+"nome": "ROSANE MARIA LAMPUGNANI",
+"funcao": "MERENDEIRA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 3703.99,
+"descontos": 586.5,
+"partes": {
+"salario": 2256.03,
+"outros": 1447.96
+},
+"fg": []
+},
+{
+"nome": "ROSANE WOGINSKI",
+"funcao": "CC2 - COORD. TRABALHOS SOCIAIS",
+"lotacao": "ASSISTÊNCIA SOCIAL",
+"regime": "Cargo em comissão",
+"admissao": "19/07/2024",
+"rescisao": "",
+"bruto": 645.02,
+"descontos": 48.37,
+"partes": {
+"salario": 645.02
+},
+"fg": []
+},
+{
+"nome": "ROSANGELA APARECIDA MATTES",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/04/2004",
+"rescisao": "",
+"bruto": 4236.09,
+"descontos": 622.43,
+"partes": {
+"salario": 2202.3,
+"outros": 2033.79
+},
+"fg": []
+},
+{
+"nome": "ROSANGELA CRISTINA KAPPEL CHAGA",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/06/2012",
+"rescisao": "",
+"bruto": 3229.83,
+"descontos": 376.91,
+"partes": {
+"salario": 2002.1,
+"outros": 1227.73
+},
+"fg": []
+},
+{
+"nome": "ROSANGELA DE FATIMA DOS SANTOS SILVA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/10/2019",
+"rescisao": "",
+"bruto": 4174.81,
+"descontos": 276.56,
+"partes": {
+"salario": 2202.3,
+"outros": 1972.51
+},
+"fg": []
+},
+{
+"nome": "ROSANGELA MARTINS",
+"funcao": "PROFESSOR DE PORTUGUES",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2006",
+"rescisao": "",
+"bruto": 4858.12,
+"descontos": 864.95,
+"partes": {
+"salario": 3332.65,
+"outros": 1525.47
+},
+"fg": []
+},
+{
+"nome": "ROSANGELA PADILHA FELES",
+"funcao": "MERENDEIRA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 4639.22,
+"descontos": 689.69,
+"partes": {
+"salario": 2256.03,
+"outros": 2383.19
+},
+"fg": []
+},
+{
+"nome": "ROSANGELA PRATES",
+"funcao": "MERENDEIRA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "09/07/2012",
+"rescisao": "",
+"bruto": 2630.63,
+"descontos": 368.29,
+"partes": {
+"salario": 2050.94,
+"outros": 579.69
+},
+"fg": []
+},
+{
+"nome": "ROSANGELA VEDOI DA COSTA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2010",
+"rescisao": "",
+"bruto": 6050.36,
+"descontos": 1540.18,
+"partes": {
+"salario": 3332.65,
+"outros": 2717.71
+},
+"fg": []
+},
+{
+"nome": "ROSANGELA VEDOI DA COSTA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2919.51,
+"descontos": 795.65,
+"partes": {
+"salario": 2754.25,
+"outros": 165.26
+},
+"fg": []
+},
+{
+"nome": "ROSANIA DA SILVA",
+"funcao": "VIGILANTE SANITARIO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "17/03/2014",
+"rescisao": "",
+"bruto": 5189.76,
+"descontos": 822.22,
+"partes": {
+"salario": 2441.6,
+"outros": 2748.16
+},
+"fg": []
+},
+{
+"nome": "ROSECLEIA MENEGHINI",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2800.77,
+"descontos": 345.78,
+"partes": {
+"salario": 1816.06,
+"outros": 984.71
+},
+"fg": []
+},
+{
+"nome": "ROSECLER GUAREZI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/2022",
+"rescisao": "",
+"bruto": 5896.92,
+"descontos": 725.65,
+"partes": {
+"salario": 5896.92
+},
+"fg": []
+},
+{
+"nome": "ROSELI PERES MASCARELLO",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "12/03/1998",
+"rescisao": "",
+"bruto": 5857.79,
+"descontos": 1110.64,
+"partes": {
+"salario": 2422.53,
+"outros": 3435.26
+},
+"fg": []
+},
+{
+"nome": "ROSEMERI ZANON",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "30/09/2022",
+"rescisao": "",
+"bruto": 2399.21,
+"descontos": 243.23,
+"partes": {
+"salario": 1654.63,
+"outros": 744.58
+},
+"fg": []
+},
+{
+"nome": "ROSENEI DOS SANTOS SILVA BRINGHENTI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/01/2020",
+"rescisao": "",
+"bruto": 5142.91,
+"descontos": 0.0,
+"partes": {
+"salario": 5142.91
+},
+"fg": []
+},
+{
+"nome": "ROSENI GONCALVES VIEIRA",
+"funcao": "TEC. ENFERMAGEM",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "30/11/2007",
+"rescisao": "",
+"bruto": 6717.12,
+"descontos": 1485.69,
+"partes": {
+"salario": 3761.26,
+"outros": 2955.86
+},
+"fg": []
+},
+{
+"nome": "ROSENI MANICA",
+"funcao": "OFICIAL ADMINIST.",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/07/1983",
+"rescisao": "",
+"bruto": 5482.99,
+"descontos": 984.85,
+"partes": {
+"salario": 2623.21,
+"outros": 2859.78
+},
+"fg": []
+},
+{
+"nome": "ROSILENE RODRIGUES",
+"funcao": "PEDAGOGO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/07/2024",
+"rescisao": "",
+"bruto": 4035.69,
+"descontos": 704.16,
+"partes": {
+"salario": 4035.69
+},
+"fg": []
+},
+{
+"nome": "ROZANE TERESINHA FELICIANO DOS SANTOS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/2022",
+"rescisao": "",
+"bruto": 1420.25,
+"descontos": 0.0,
+"partes": {
+"salario": 1420.25
+},
+"fg": []
+},
+{
+"nome": "ROZELI DE FATIMA SANTOS",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "01/07/2008",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 292.76,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "ROZEMARI DA SILVA SANTOS",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/08/2013",
+"rescisao": "",
+"bruto": 3189.79,
+"descontos": 381.34,
+"partes": {
+"salario": 2002.1,
+"outros": 1187.69
+},
+"fg": []
+},
+{
+"nome": "RUDIMAR FORTES",
+"funcao": "CC6 - ASSESSOR DE ASSUNTOS COMUNITARIOS",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "09/07/2024",
+"rescisao": "",
+"bruto": 2956.47,
+"descontos": 62.03,
+"partes": {
+"salario": 2956.47
+},
+"fg": []
+},
+{
+"nome": "RUDIMAR SZCZEPANIK",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/07/2024",
+"rescisao": "",
+"bruto": 2818.57,
+"descontos": 335.61,
+"partes": {
+"salario": 2179.28,
+"outros": 639.29
+},
+"fg": []
+},
+{
+"nome": "RUDINEI DA SILVA CHAGAS",
+"funcao": "OPERADOR DE MAQUINAS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/07/2024",
+"rescisao": "",
+"bruto": 2776.77,
+"descontos": 347.05,
+"partes": {
+"salario": 2360.89,
+"outros": 415.88
+},
+"fg": []
+},
+{
+"nome": "RUI OSMAR BRINGUENTI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "15/07/1991",
+"rescisao": "",
+"bruto": 4432.82,
+"descontos": 0.0,
+"partes": {
+"salario": 2929.92,
+"outros": 1502.9
+},
+"fg": []
+},
+{
+"nome": "SABRINE ROSSI",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/05/2024",
+"rescisao": "",
+"bruto": 2754.25,
+"descontos": 229.32,
+"partes": {
+"salario": 2754.25
+},
+"fg": []
+},
+{
+"nome": "SALETE FAVERO",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "08/03/1995",
+"rescisao": "",
+"bruto": 4558.01,
+"descontos": 742.86,
+"partes": {
+"salario": 2422.53,
+"outros": 2135.48
+},
+"fg": []
+},
+{
+"nome": "SAMARA GOSCH",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2619.16,
+"descontos": 307.64,
+"partes": {
+"salario": 1816.06,
+"outros": 803.1
+},
+"fg": []
+},
+{
+"nome": "SANDRA DE FATIMA BELOTI TROMBETTA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 5600.31,
+"descontos": 951.48,
+"partes": {
+"salario": 2754.25,
+"outros": 2846.06
+},
+"fg": []
+},
+{
+"nome": "SANDRA DE SOUZA PADILHA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/02/2017",
+"rescisao": "",
+"bruto": 4808.92,
+"descontos": 823.64,
+"partes": {
+"salario": 3029.68,
+"outros": 1779.24
+},
+"fg": []
+},
+{
+"nome": "SANDRA EVANGELISTA DE RESENDE",
+"funcao": "MONITOR DE INFORMATICA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2013",
+"rescisao": "",
+"bruto": 3442.52,
+"descontos": 520.33,
+"partes": {
+"salario": 2197.43,
+"outros": 1245.09
+},
+"fg": []
+},
+{
+"nome": "SANDRA LONGHINOTTI DO PRADO",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/10/2007",
+"rescisao": "",
+"bruto": 4791.49,
+"descontos": 842.73,
+"partes": {
+"salario": 3332.65,
+"outros": 1458.84
+},
+"fg": []
+},
+{
+"nome": "SANDRA MARISA GUTTERRES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "03/09/2018",
+"rescisao": "",
+"bruto": 1788.13,
+"descontos": 0.0,
+"partes": {
+"salario": 1788.13
+},
+"fg": []
+},
+{
+"nome": "SCHEILA CRISTINA TICZ",
+"funcao": "VIGILANTE SANITARIO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/11/2019",
+"rescisao": "",
+"bruto": 3237.89,
+"descontos": 548.79,
+"partes": {
+"salario": 2219.63,
+"outros": 1018.26
+},
+"fg": []
+},
+{
+"nome": "SEBASTIAO CELSO MULLER",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "16/11/2021",
+"rescisao": "",
+"bruto": 3672.48,
+"descontos": 508.46,
+"partes": {
+"salario": 2421.42,
+"outros": 1251.06
+},
+"fg": []
+},
+{
+"nome": "SEDENIR JOSE LEMES DA SILVA",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "04/01/2016",
+"rescisao": "",
+"bruto": 3106.4,
+"descontos": 271.58,
+"partes": {
+"salario": 2824.0,
+"outros": 282.4
+},
+"fg": []
+},
+{
+"nome": "SELIRIO VERGUEIRO",
+"funcao": "CC4 - CHEFE DE DEPARTAMENTO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "15/02/2024",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "SERGIO CARLOS DO NASCIMENTO",
+"funcao": "CC5 - ASSESSOR DE POLITICA URBANA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "01/02/2024",
+"rescisao": "",
+"bruto": 2822.0,
+"descontos": 237.45,
+"partes": {
+"salario": 2822.0
+},
+"fg": []
+},
+{
+"nome": "SERLI TERESINHA GARIBOTTI",
+"funcao": "PROFESSOR CLT",
+"lotacao": "EDUCAÇÃO",
+"regime": "Emprego público (CLT)",
+"admissao": "03/03/1980",
+"rescisao": "",
+"bruto": 4645.5,
+"descontos": 724.57,
+"partes": {
+"salario": 2524.73,
+"outros": 2120.77
+},
+"fg": []
+},
+{
+"nome": "SHANA DE CARLI",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/05/2024",
+"rescisao": "",
+"bruto": 5049.37,
+"descontos": 838.11,
+"partes": {
+"salario": 2754.25,
+"outros": 2295.12
+},
+"fg": []
+},
+{
+"nome": "SIDELA FATIMA DE LIMA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2919.51,
+"descontos": 408.73,
+"partes": {
+"salario": 2754.25,
+"outros": 165.26
+},
+"fg": []
+},
+{
+"nome": "SIDNEI SILVIO DA LUZ",
+"funcao": "SECRETARIOS",
+"lotacao": "GABINETE E GOVERNO",
+"regime": "Agente político",
+"admissao": "09/04/2024",
+"rescisao": "",
+"bruto": 6733.23,
+"descontos": 1507.7,
+"partes": {
+"salario": 6733.23
+},
+"fg": []
+},
+{
+"nome": "SILIANDRA BARBIERO BERTUOL",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "16/02/2023",
+"rescisao": "",
+"bruto": 9355.67,
+"descontos": 161.91,
+"partes": {
+"salario": 9355.67
+},
+"fg": []
+},
+{
+"nome": "SILMARA TERESINHA SANTOS DE MORAES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "03/09/2018",
+"rescisao": "",
+"bruto": 8962.67,
+"descontos": 1522.73,
+"partes": {
+"salario": 4224.7,
+"outros": 4737.97
+},
+"fg": []
+},
+{
+"nome": "SILVANA AMARAL DE ALMEIDA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 5545.23,
+"descontos": 928.62,
+"partes": {
+"salario": 2754.25,
+"outros": 2790.98
+},
+"fg": []
+},
+{
+"nome": "SILVANA DE FATIMA DARIO",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 3525.44,
+"descontos": 538.46,
+"partes": {
+"salario": 2754.25,
+"outros": 771.19
+},
+"fg": []
+},
+{
+"nome": "SILVANA PAIANO",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/03/2024",
+"rescisao": "",
+"bruto": 3122.57,
+"descontos": 265.62,
+"partes": {
+"salario": 1654.63,
+"outros": 1467.94
+},
+"fg": []
+},
+{
+"nome": "SILVANA PINTO BOERI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "03/09/2018",
+"rescisao": "",
+"bruto": 8540.2,
+"descontos": 1350.02,
+"partes": {
+"salario": 4224.7,
+"outros": 4315.5
+},
+"fg": []
+},
+{
+"nome": "SILVANA SALVADOR MASCARELLO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/07/2019",
+"rescisao": "",
+"bruto": 10270.43,
+"descontos": 2031.7,
+"partes": {
+"salario": 10270.43
+},
+"fg": []
+},
+{
+"nome": "SILVANA VENDRUSCOLO CHAISE",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "12/03/1998",
+"rescisao": "",
+"bruto": 9901.22,
+"descontos": 2273.26,
+"partes": {
+"salario": 3665.92,
+"outros": 6235.3
+},
+"fg": []
+},
+{
+"nome": "SILVANE DLUGOKENSKI",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2909.74,
+"descontos": 367.46,
+"partes": {
+"salario": 1816.06,
+"outros": 1093.68
+},
+"fg": []
+},
+{
+"nome": "SILVANI VASSOLER",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/02/2019",
+"rescisao": "",
+"bruto": 5775.84,
+"descontos": 1061.47,
+"partes": {
+"salario": 2663.57,
+"outros": 3112.27
+},
+"fg": []
+},
+{
+"nome": "SIMONE ELIZANGELA DE BORBA",
+"funcao": "SECRETARIO DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/03/2006",
+"rescisao": "",
+"bruto": 6025.89,
+"descontos": 1202.23,
+"partes": {
+"salario": 3222.91,
+"outros": 2802.98
+},
+"fg": []
+},
+{
+"nome": "SIMONE SALETE RAMPAZZO JAGUSZEWSKI",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/03/1999",
+"rescisao": "",
+"bruto": 7227.53,
+"descontos": 1592.2,
+"partes": {
+"salario": 3332.65,
+"outros": 3894.88
+},
+"fg": []
+},
+{
+"nome": "SIRLEI CERBARO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/1986",
+"rescisao": "",
+"bruto": 6301.57,
+"descontos": 246.76,
+"partes": {
+"salario": 3222.91,
+"outros": 3078.66
+},
+"fg": []
+},
+{
+"nome": "SIRLEI DE FATIMA DE ALMEIDA FERREIRA",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 2800.77,
+"descontos": 345.78,
+"partes": {
+"salario": 1816.06,
+"outros": 984.71
+},
+"fg": []
+},
+{
+"nome": "SOLANGE DE ANDRADE SIEROTA",
+"funcao": "MERENDEIRA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/07/2022",
+"rescisao": "",
+"bruto": 2110.68,
+"descontos": 249.17,
+"partes": {
+"salario": 1695.0,
+"outros": 415.68
+},
+"fg": []
+},
+{
+"nome": "SOLANGE DIAS DE OLIVEIRA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "13/06/2012",
+"rescisao": "",
+"bruto": 5930.83,
+"descontos": 1088.65,
+"partes": {
+"salario": 3029.68,
+"outros": 2901.15
+},
+"fg": []
+},
+{
+"nome": "SOLANGE PINTO DA SILVEIRA",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/06/2012",
+"rescisao": "",
+"bruto": 3643.49,
+"descontos": 497.79,
+"partes": {
+"salario": 2002.1,
+"outros": 1641.39
+},
+"fg": []
+},
+{
+"nome": "SONIA DIAS DE OLIVEIRA",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "01/09/2010",
+"rescisao": "",
+"bruto": 2627.28,
+"descontos": 27.61,
+"partes": {
+"salario": 2627.28
+},
+"fg": []
+},
+{
+"nome": "SONIA EVANGELISTA DE RESENDE",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 6183.29,
+"descontos": 1013.24,
+"partes": {
+"salario": 2754.25,
+"outros": 3429.04
+},
+"fg": []
+},
+{
+"nome": "SUELI DE FREITAS GARCIA",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 5319.21,
+"descontos": 946.6,
+"partes": {
+"salario": 2202.3,
+"outros": 3116.91
+},
+"fg": []
+},
+{
+"nome": "SUELLEN OLIVEIRA MOREIRA",
+"funcao": "SECRETARIOS",
+"lotacao": "GABINETE E GOVERNO",
+"regime": "Agente político",
+"admissao": "05/04/2024",
+"rescisao": "",
+"bruto": 6702.18,
+"descontos": 1391.74,
+"partes": {
+"salario": 6733.23,
+"outros": -31.05
+},
+"fg": []
+},
+{
+"nome": "SUZANA DE OLIVEIRA",
+"funcao": "CC4 - COORD. SAUDE PSF",
+"lotacao": "SAÚDE",
+"regime": "Cargo em comissão",
+"admissao": "01/04/2024",
+"rescisao": "",
+"bruto": 2418.86,
+"descontos": 196.51,
+"partes": {
+"salario": 2418.86
+},
+"fg": []
+},
+{
+"nome": "SUZANA MANUELA MARTINS",
+"funcao": "CC6 - DIRETOR G. IND.",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 4031.46,
+"descontos": 521.78,
+"partes": {
+"salario": 4031.46
+},
+"fg": []
+},
+{
+"nome": "TAILINE ROSSETTO",
+"funcao": "PSICOLOGO",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/01/2020",
+"rescisao": "",
+"bruto": 4802.47,
+"descontos": 938.86,
+"partes": {
+"salario": 4035.69,
+"outros": 766.78
+},
+"fg": []
+},
+{
+"nome": "TAISA ROSSATTO",
+"funcao": "DENTISTA",
+"lotacao": "SAÚDE",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "19/05/2014",
+"rescisao": "",
+"bruto": 7089.1,
+"descontos": 1739.45,
+"partes": {
+"salario": 4883.19,
+"outros": 2205.91
+},
+"fg": []
+},
+{
+"nome": "TALITA SANTINI KRISTIUK",
+"funcao": "OFICIAL ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "02/10/2020",
+"rescisao": "",
+"bruto": 4819.78,
+"descontos": 598.15,
+"partes": {
+"salario": 2623.22,
+"outros": 2196.56
+},
+"fg": []
+},
+{
+"nome": "TANIA ELENIR PEROTTO BELE",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "22/02/2010",
+"rescisao": "",
+"bruto": 7775.27,
+"descontos": 1681.94,
+"partes": {
+"salario": 3332.65,
+"outros": 4442.62
+},
+"fg": []
+},
+{
+"nome": "TANIA MARIA DE MATTOS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "16/07/1989",
+"rescisao": "",
+"bruto": 1929.96,
+"descontos": 0.0,
+"partes": {
+"salario": 1929.96
+},
+"fg": []
+},
+{
+"nome": "TANIA PAIANO",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2013",
+"rescisao": "",
+"bruto": 4146.73,
+"descontos": 509.76,
+"partes": {
+"salario": 2002.1,
+"outros": 2144.63
+},
+"fg": []
+},
+{
+"nome": "TANIA SALETE RIBEIRO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/09/2014",
+"rescisao": "",
+"bruto": 7535.91,
+"descontos": 1176.38,
+"partes": {
+"salario": 7535.91
+},
+"fg": []
+},
+{
+"nome": "TANIA TERESINHA PERETO FAVERO",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "12/03/2008",
+"rescisao": "",
+"bruto": 8193.72,
+"descontos": 1851.14,
+"partes": {
+"salario": 3332.65,
+"outros": 4861.07
+},
+"fg": []
+},
+{
+"nome": "TATIANA LINHARES DE OLIVEIRA",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 5214.72,
+"descontos": 784.65,
+"partes": {
+"salario": 2754.25,
+"outros": 2460.47
+},
+"fg": []
+},
+{
+"nome": "TATIANE APARECIDA KUBIAKI",
+"funcao": "ATENDENTE DE CRECHE-EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 2764.45,
+"descontos": 340.69,
+"partes": {
+"salario": 1816.06,
+"outros": 948.39
+},
+"fg": []
+},
+{
+"nome": "TEOBALDO DE OLIVEIRA VIEIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "11/06/1996",
+"rescisao": "",
+"bruto": 1668.14,
+"descontos": 0.0,
+"partes": {
+"salario": 1668.14
+},
+"fg": []
+},
+{
+"nome": "TERESINHA MACHADO GRASELI",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/04/2004",
+"rescisao": "",
+"bruto": 3077.86,
+"descontos": 430.9,
+"partes": {
+"salario": 2202.3,
+"outros": 875.56
+},
+"fg": []
+},
+{
+"nome": "TERESINHA NEVOLI DE BARROS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2017",
+"rescisao": "",
+"bruto": 3944.61,
+"descontos": 0.0,
+"partes": {
+"salario": 2422.53,
+"outros": 1522.08
+},
+"fg": []
+},
+{
+"nome": "TERESINHA POZZO",
+"funcao": "PROFESSOR CLT",
+"lotacao": "EDUCAÇÃO",
+"regime": "Emprego público (CLT)",
+"admissao": "03/06/1982",
+"rescisao": "",
+"bruto": 6105.26,
+"descontos": 1721.34,
+"partes": {
+"salario": 2754.25,
+"outros": 3351.01
+},
+"fg": []
+},
+{
+"nome": "TERESINHA POZZO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/2021",
+"rescisao": "",
+"bruto": 5482.12,
+"descontos": 1057.51,
+"partes": {
+"salario": 5482.12
+},
+"fg": []
+},
+{
+"nome": "TERESINHA SALETE SPERRY",
+"funcao": "SECRETARIOS",
+"lotacao": "GABINETE E GOVERNO",
+"regime": "Agente político",
+"admissao": "25/01/2022",
+"rescisao": "",
+"bruto": 6702.18,
+"descontos": 1496.01,
+"partes": {
+"salario": 6733.23,
+"outros": -31.05
+},
+"fg": []
+},
+{
+"nome": "TERESINHA SARMENTO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2009",
+"rescisao": "",
+"bruto": 3264.58,
+"descontos": 0.0,
+"partes": {
+"salario": 2002.1,
+"outros": 1262.48
+},
+"fg": []
+},
+{
+"nome": "TEREZA DALLA ROSA",
+"funcao": "PROFESSOR CLT",
+"lotacao": "EDUCAÇÃO",
+"regime": "Emprego público (CLT)",
+"admissao": "08/04/1981",
+"rescisao": "",
+"bruto": 6160.35,
+"descontos": 1292.01,
+"partes": {
+"salario": 2754.25,
+"outros": 3406.1
+},
+"fg": []
+},
+{
+"nome": "TEREZINHA DE BORBA",
+"funcao": "AGENTE C. SAUDE",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "03/04/2006",
+"rescisao": "",
+"bruto": 3252.9,
+"descontos": 289.16,
+"partes": {
+"salario": 2824.0,
+"outros": 428.9
+},
+"fg": []
+},
+{
+"nome": "TEREZINHA GARCIA NUNES",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "02/03/2009",
+"rescisao": "",
+"bruto": 1904.73,
+"descontos": 0.0,
+"partes": {
+"salario": 1904.73
+},
+"fg": []
+},
+{
+"nome": "THAIS DA LUZ PICCOLI",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "06/05/2024",
+"rescisao": "",
+"bruto": 4819.94,
+"descontos": 788.24,
+"partes": {
+"salario": 2524.73,
+"outros": 2295.21
+},
+"fg": []
+},
+{
+"nome": "THAIS REVELANT",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/08/2023",
+"rescisao": "",
+"bruto": 2524.73,
+"descontos": 353.46,
+"partes": {
+"salario": 2524.73
+},
+"fg": []
+},
+{
+"nome": "VALDECIR SENE",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "04/07/2024",
+"rescisao": "",
+"bruto": 3415.78,
+"descontos": 366.56,
+"partes": {
+"salario": 2179.28,
+"outros": 1236.5
+},
+"fg": []
+},
+{
+"nome": "VALDIR JOAO MOREIRA DA SILVA",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/06/2012",
+"rescisao": "",
+"bruto": 4751.1,
+"descontos": 829.89,
+"partes": {
+"salario": 2929.92,
+"outros": 1821.18
+},
+"fg": []
+},
+{
+"nome": "VALDIR LEMES DE OLIVEIRA",
+"funcao": "CC2 - COORD. SERVICOS GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "07/02/2023",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 197.1,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "VALDIR LEMES DE OLIVEIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "06/02/2023",
+"rescisao": "",
+"bruto": 2721.27,
+"descontos": 133.76,
+"partes": {
+"salario": 2721.27
+},
+"fg": []
+},
+{
+"nome": "VALDIR PAULINO TIZZIANI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "06/09/2015",
+"rescisao": "",
+"bruto": 8592.07,
+"descontos": 814.54,
+"partes": {
+"salario": 4224.7,
+"outros": 4367.37
+},
+"fg": []
+},
+{
+"nome": "VALDIRENE DIAS BONETTI",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "19/03/1997",
+"rescisao": "",
+"bruto": 6048.77,
+"descontos": 1746.67,
+"partes": {
+"salario": 4032.51,
+"outros": 2016.26
+},
+"fg": []
+},
+{
+"nome": "VALDIRENE DIAS BONETTI",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/03/1999",
+"rescisao": "",
+"bruto": 5352.24,
+"descontos": 1545.53,
+"partes": {
+"salario": 3665.92,
+"outros": 1686.32
+},
+"fg": []
+},
+{
+"nome": "VALERIA NARDI",
+"funcao": "ASSISTENTE SOCIAL",
+"lotacao": "ASSISTÊNCIA SOCIAL",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/02/2022",
+"rescisao": "",
+"bruto": 4237.47,
+"descontos": 758.44,
+"partes": {
+"salario": 4035.69,
+"outros": 201.78
+},
+"fg": []
+},
+{
+"nome": "VALERIO DOUGOKENSKI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "04/06/2018",
+"rescisao": "",
+"bruto": 2173.15,
+"descontos": 102.13,
+"partes": {
+"salario": 2173.15
+},
+"fg": []
+},
+{
+"nome": "VALERIO DOUGOKENSKI",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "02/08/2008",
+"rescisao": "",
+"bruto": 1530.08,
+"descontos": 71.91,
+"partes": {
+"salario": 1530.08
+},
+"fg": []
+},
+{
+"nome": "VALMOR MANICA CANELLES",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "03/09/2021",
+"rescisao": "",
+"bruto": 5271.0,
+"descontos": 0.0,
+"partes": {
+"salario": 5271.0
+},
+"fg": []
+},
+{
+"nome": "VALMOR NUNES PEREIRA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "17/05/2023",
+"rescisao": "",
+"bruto": 2390.35,
+"descontos": 0.0,
+"partes": {
+"salario": 2390.35
+},
+"fg": []
+},
+{
+"nome": "VANDA SALETE DE ARAUJO",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "10/02/2020",
+"rescisao": "",
+"bruto": 3084.76,
+"descontos": 451.43,
+"partes": {
+"salario": 2754.25,
+"outros": 330.51
+},
+"fg": []
+},
+{
+"nome": "VANDERLEIA APARECIDA KAVALEK",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/02/2017",
+"rescisao": "",
+"bruto": 5627.86,
+"descontos": 962.91,
+"partes": {
+"salario": 3029.68,
+"outros": 2598.18
+},
+"fg": []
+},
+{
+"nome": "VANDERLEIA DA COSTA SOARES SCHNEIDER",
+"funcao": "CC2 - CHEFE DE DEPARTAMENTO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "20/04/2022",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 123.94,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "VANDERLEIA MARIA BEDNAREK FIOR",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 5269.8,
+"descontos": 814.32,
+"partes": {
+"salario": 2754.25,
+"outros": 2515.55
+},
+"fg": []
+},
+{
+"nome": "VANESSA FRANDOLOSO",
+"funcao": "OFICIAL ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "14/08/2020",
+"rescisao": "",
+"bruto": 4593.31,
+"descontos": 695.22,
+"partes": {
+"salario": 2623.21,
+"outros": 1970.1
+},
+"fg": []
+},
+{
+"nome": "VANUSA ARTUSO",
+"funcao": "PROFESSOR EDUCAÇÃO INFANTIL - EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/02/2017",
+"rescisao": "",
+"bruto": 3514.43,
+"descontos": 772.08,
+"partes": {
+"salario": 3029.68,
+"outros": 484.75
+},
+"fg": []
+},
+{
+"nome": "VANUSA ARTUSO",
+"funcao": "PROFESSOR ESTATUTÁRIO",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/02/2020",
+"rescisao": "",
+"bruto": 2864.42,
+"descontos": 629.28,
+"partes": {
+"salario": 2754.25,
+"outros": 110.17
+},
+"fg": []
+},
+{
+"nome": "VANUZA APARECIDA NOGUEIRA DE OLIVEIRA",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "13/06/2012",
+"rescisao": "",
+"bruto": 3312.56,
+"descontos": 393.83,
+"partes": {
+"salario": 2002.1,
+"outros": 1310.46
+},
+"fg": []
+},
+{
+"nome": "VENILDA BRUNILDA PETRY",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/09/2017",
+"rescisao": "",
+"bruto": 2029.79,
+"descontos": 0.0,
+"partes": {
+"salario": 2029.79
+},
+"fg": []
+},
+{
+"nome": "VERA INEZ BARBIERO GOLIN",
+"funcao": "ESPECIALISTA EM EDUCAÇÃO/PEDAGOGO EST",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/02/2019",
+"rescisao": "",
+"bruto": 5609.61,
+"descontos": 1216.02,
+"partes": {
+"salario": 4035.69,
+"outros": 1573.92
+},
+"fg": []
+},
+{
+"nome": "VERA LUCIA BRAMBILLA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "07/06/2017",
+"rescisao": "",
+"bruto": 9109.62,
+"descontos": 1621.81,
+"partes": {
+"salario": 9109.62
+},
+"fg": []
+},
+{
+"nome": "VERA LUCIA CHAGAS DIAS",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "10/07/2017",
+"rescisao": "",
+"bruto": 4061.97,
+"descontos": 251.17,
+"partes": {
+"salario": 3553.37,
+"outros": 508.6
+},
+"fg": []
+},
+{
+"nome": "VERA LUCIA DE ARRUDA SERPA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "21/06/2017",
+"rescisao": "",
+"bruto": 5225.4,
+"descontos": 1019.06,
+"partes": {
+"salario": 5225.4
+},
+"fg": []
+},
+{
+"nome": "VERA LUCIA DE ARRUDA SERPA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/04/2021",
+"rescisao": "",
+"bruto": 5977.7,
+"descontos": 1165.79,
+"partes": {
+"salario": 5977.7
+},
+"fg": []
+},
+{
+"nome": "VERA LUCIA LONGHINOTTI FIORENTIN",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/06/2017",
+"rescisao": "",
+"bruto": 5508.01,
+"descontos": 1057.55,
+"partes": {
+"salario": 5508.01
+},
+"fg": []
+},
+{
+"nome": "VERA LUCIA LONGHINOTTI FIORENTIN",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/09/2023",
+"rescisao": "",
+"bruto": 5287.6,
+"descontos": 1015.24,
+"partes": {
+"salario": 5287.6
+},
+"fg": []
+},
+{
+"nome": "VERA LUCIA TRINDADE",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/03/2024",
+"rescisao": "",
+"bruto": 2399.21,
+"descontos": 243.23,
+"partes": {
+"salario": 1654.63,
+"outros": 744.58
+},
+"fg": []
+},
+{
+"nome": "VERIDIANA FERREIRA FORTES",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "11/06/2012",
+"rescisao": "",
+"bruto": 3229.83,
+"descontos": 389.96,
+"partes": {
+"salario": 2002.1,
+"outros": 1227.73
+},
+"fg": []
+},
+{
+"nome": "VERONICE APARECIDA ROSA DE CAMARGO",
+"funcao": "DOMÉSTICA ESTATUTÁRIO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "27/03/2024",
+"rescisao": "",
+"bruto": 2939.03,
+"descontos": 251.86,
+"partes": {
+"salario": 1654.63,
+"outros": 1284.4
+},
+"fg": []
+},
+{
+"nome": "VIDALVINA DE OLIVEIRA BATISTA",
+"funcao": "DOMESTICA DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "08/03/1995",
+"rescisao": "",
+"bruto": 4765.63,
+"descontos": 854.76,
+"partes": {
+"salario": 2664.79,
+"outros": 2100.84
+},
+"fg": []
+},
+{
+"nome": "VIDALVINA PEREIRA",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "08/07/2002",
+"rescisao": "",
+"bruto": 1198.51,
+"descontos": 0.0,
+"partes": {
+"salario": 1198.51
+},
+"fg": []
+},
+{
+"nome": "VILMA DE OLIVEIRA",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "20/06/2012",
+"rescisao": "",
+"bruto": 3227.18,
+"descontos": 389.39,
+"partes": {
+"salario": 2002.1,
+"outros": 1225.08
+},
+"fg": []
+},
+{
+"nome": "VILSON JOSE VAZ",
+"funcao": "CC2 - COORD. SERVICOS GERAIS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Cargo em comissão",
+"admissao": "02/05/2024",
+"rescisao": "",
+"bruto": 1612.54,
+"descontos": 123.94,
+"partes": {
+"salario": 1612.54
+},
+"fg": []
+},
+{
+"nome": "VIVIANE MANICA",
+"funcao": "ASSISTENTE SOCIAL",
+"lotacao": "ASSISTÊNCIA SOCIAL",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "02/07/2012",
+"rescisao": "",
+"bruto": 8383.69,
+"descontos": 2043.33,
+"partes": {
+"salario": 4883.19,
+"outros": 3500.5
+},
+"fg": []
+},
+{
+"nome": "VOLMIR LOPES",
+"funcao": "SECRETARIOS",
+"lotacao": "GABINETE E GOVERNO",
+"regime": "Agente político",
+"admissao": "15/01/2024",
+"rescisao": "",
+"bruto": 6733.23,
+"descontos": 1507.7,
+"partes": {
+"salario": 6733.23
+},
+"fg": []
+},
+{
+"nome": "VOLMIR VANIN",
+"funcao": "OPERADOR DE MAQUINAS",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "01/03/2004",
+"rescisao": "",
+"bruto": 9745.86,
+"descontos": 2536.59,
+"partes": {
+"salario": 3491.48,
+"outros": 6254.38
+},
+"fg": []
+},
+{
+"nome": "WAGNER KLEIN",
+"funcao": "MOTORISTA",
+"lotacao": "OBRAS E SERVIÇOS URBANOS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "17/04/2013",
+"rescisao": "",
+"bruto": 5209.55,
+"descontos": 900.74,
+"partes": {
+"salario": 2929.92,
+"outros": 2279.63
+},
+"fg": []
+},
+{
+"nome": "WALDIR DOUGOKINSKI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "04/03/2019",
+"rescisao": "",
+"bruto": 2247.92,
+"descontos": 0.0,
+"partes": {
+"salario": 2247.92
+},
+"fg": []
+},
+{
+"nome": "WILSON DEBASTIANI",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/08/2017",
+"rescisao": "",
+"bruto": 3707.34,
+"descontos": 174.66,
+"partes": {
+"salario": 3707.34
+},
+"fg": []
+},
+{
+"nome": "ZAIRA DAIANA BAPTISTELLA",
+"funcao": "TECNICO DE ENFERMAGEM",
+"lotacao": "SAÚDE",
+"regime": "Não informado no PDF",
+"admissao": "01/04/2021",
+"rescisao": "",
+"bruto": 3634.06,
+"descontos": 370.24,
+"partes": {
+"salario": 2824.56,
+"outros": 809.5
+},
+"fg": []
+},
+{
+"nome": "ZELANDIA SIQUEIRA DA SILVA",
+"funcao": "MONITOR DE ESCOLA",
+"lotacao": "EDUCAÇÃO",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "21/02/2024",
+"rescisao": "",
+"bruto": 2146.99,
+"descontos": 254.25,
+"partes": {
+"salario": 1816.06,
+"outros": 330.93
+},
+"fg": []
+},
+{
+"nome": "ZELI RIBEIRO",
+"funcao": "CC6 - ASSESSOR ADMINISTRATIVO",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Cargo em comissão",
+"admissao": "11/04/2024",
+"rescisao": "",
+"bruto": 4031.46,
+"descontos": 521.78,
+"partes": {
+"salario": 4031.46
+},
+"fg": []
+},
+{
+"nome": "ZELIA CEZAROTTO",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/05/2008",
+"rescisao": "",
+"bruto": 1412.0,
+"descontos": 0.0,
+"partes": {
+"salario": 1412.0
+},
+"fg": []
+},
+{
+"nome": "ZELIA DE BARROS PRESTES SERPA",
+"funcao": "DOMESTICA",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "15/08/2012",
+"rescisao": "",
+"bruto": 3229.83,
+"descontos": 376.91,
+"partes": {
+"salario": 2002.1,
+"outros": 1227.73
+},
+"fg": []
+},
+{
+"nome": "ZELIR SANTA CATARINA",
+"funcao": "Aposentado(a)",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Aposentado",
+"admissao": "01/05/2015",
+"rescisao": "",
+"bruto": 4470.71,
+"descontos": 343.14,
+"partes": {
+"salario": 4470.71
+},
+"fg": []
+},
+{
+"nome": "ZENAIDE FATIMA DE CARVALHO DA SILVA",
+"funcao": "PROFESSOR CLT",
+"lotacao": "EDUCAÇÃO",
+"regime": "Emprego público (CLT)",
+"admissao": "07/03/1983",
+"rescisao": "",
+"bruto": 5347.83,
+"descontos": 986.1,
+"partes": {
+"salario": 2524.73,
+"outros": 2823.1
+},
+"fg": []
+},
+{
+"nome": "ZITE ELI BERTOLLO KAPPES",
+"funcao": "OFICIAL ADMINIST.",
+"lotacao": "ADMINISTRAÇÃO E OUTROS",
+"regime": "Efetivo (cargo de carreira)",
+"admissao": "05/05/1980",
+"rescisao": "",
+"bruto": 4826.71,
+"descontos": 790.71,
+"partes": {
+"salario": 2623.21,
+"outros": 2203.5
+},
+"fg": []
+}
+],
+"fora": {
+"aposentadosPensionistas": {
+"n": 0,
+"total": 0.0
+},
+"estagiariosAprendizes": {
+"n": 0,
+"total": 0.0
+}
+},
+"coletadoEm": "2026-12-14T19:13:07-03:00",
+"fonte": "https://sistema.sinsoft.com.br/portal.nonoai-rs/WebPessoal.aspx",
+"nota": "Em Nonoai a folha sai em PDF sem o tipo de vínculo, sem a secretaria e sem dizer quem recebe função gratificada (FG). Aqui, cargo em comissão (CC) é quem tem o salário-base igual a um dos valores de CC da tabela salarial do mês; efetivo é o cargo de carreira (\"EST\", \"estatutário\" ou valor da tabela de carreira); o setor foi deduzido pelo cargo. \"Outros valores do mês\" juntam adicionais, gratificações (inclusive FG), horas extras e férias. Descontos legais são a previdência e o imposto de renda, como o PDF publica. A Câmara de Vereadores tem folha própria, no botão acima.",
+"camara": null
+}
