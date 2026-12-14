@@ -97,7 +97,6 @@ jobs:
           pip install -q beautifulsoup4
           for ANO in $ATUAL $LISTA; do
             python3 -u scripts/coletar_sinsoft.py --portal camara --ano $ANO || true
-            python3 -u scripts/folha_pdf.py --ano $ANO --orgao camara || true
           done
 
       # Com os lançamentos do portal, o ano sai completo; sem eles (portal fora do ar), sai o resumo da API

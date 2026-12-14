@@ -578,6 +578,84 @@ def coletar_api(p, ano):
              num(x.get('empenhado')), num(x.get('liquidado')), num(x.get('pago'))] for x in lista]
 
 
+def ler_grade_camara(html):
+    rows, pg = linhas_grade(html, 'ASPxGridView1')
+    out = []
+    for r in rows or []:
+        if len(r) < 8 or not r[0]:
+            continue
+        nome, admissao, funcao, _horas, padrao, setor, contratual, proventos = r[:8]  # descontos (r[8]) não são usados
+        out.append({'nome': nome, 'admissao': admissao, 'funcao': funcao, 'padrao': padrao, 'setor': setor,
+                    'contratual': num(contratual), 'proventos': num(proventos)})
+    return out, pg
+
+
+def periodo_da_pagina(html):
+    s = BeautifulSoup(html, 'html.parser')
+    sel = lambda n: (s.find('select', attrs={'name': n}) or BeautifulSoup('', 'html.parser')).find('option', selected=True)  # noqa: E731
+    m, a = sel(MES_SEL), sel(ANO_SEL)
+    return (int(a.get('value')) if a else None, int(m.get('value')) if m else None)
+
+
+def coletar_folha_camara(p, ano, mes, log):
+    """Câmara: a página de servidores é uma grade HTML (nome, admissão, função, padrão, setor, valor contratual,
+    total de proventos). Lê todas as páginas da grade no período pedido (mês/ano do cabeçalho)."""
+    p.req('Inicio.aspx')
+    html = p.html('WebPessoal.aspx')
+    if periodo_da_pagina(html) != (ano, mes):
+        d = campos(html)
+        d[ANO_SEL], d[MES_SEL], d['__EVENTTARGET'] = str(ano), str(mes), ANO_SEL
+        html = p.html('WebPessoal.aspx', d)
+    if periodo_da_pagina(html) != (ano, mes):
+        raise RuntimeError(f'a página ficou em {periodo_da_pagina(html)} (pedido {ano}/{mes})')
+    g1 = PRE + 'ASPxGridView1'
+    pessoas, pg = ler_grade_camara(html)
+    _, paginas, _ = estado_grade(html, g1)
+    for n in range(1, paginas):
+        h = ir_para_pagina(p, 'WebPessoal.aspx', html, g1, n)
+        mais, _ = ler_grade_camara(h)
+        pessoas += mais
+    total = int(re.search(r'\((\d+) items\)', pg).group(1)) if pg and re.search(r'\((\d+) items\)', pg) else len(pessoas)
+    if len(pessoas) < total:
+        log(f'    ⚠ Câmara: {len(pessoas)} de {total} linhas')
+    return pessoas
+
+
+def folha_camara_para_bruto(pessoas, ano, mes):
+    """Linhas da grade → formato de ingest/pessoal.ts (FolhaBruta)."""
+    out, fora = [], {'aposentadosPensionistas': {'n': 0, 'total': 0.0}, 'estagiariosAprendizes': {'n': 0, 'total': 0.0}}
+    for x in pessoas:
+        s, f, pd = sem_acento(x['setor'].upper()), sem_acento(x['funcao'].upper()), x['padrao'].upper().replace(' ', '')
+        bruto = round(x['proventos'], 2)
+        if re.search(r'APOSENTAD|PENSIONIST|INATIV', s + ' ' + f):
+            fora['aposentadosPensionistas']['n'] += 1
+            fora['aposentadosPensionistas']['total'] += bruto
+            continue
+        if re.search(r'ESTAGI|APRENDIZ', s + ' ' + f):
+            fora['estagiariosAprendizes']['n'] += 1
+            fora['estagiariosAprendizes']['total'] += bruto
+            continue
+        if bruto <= 0:
+            continue
+        cc = re.match(r'CC0?(\d+)', pd)
+        if re.search(r'VEREADOR', s + ' ' + f):
+            regime, funcao = 'Agente político', 'Vereadores' if re.fullmatch(r'VEREADOR(ES|A)?', f) else x['funcao']
+        elif cc:
+            regime, funcao = 'Cargo em comissão', f'CC{int(cc.group(1))} - {x["funcao"]}'
+        elif re.search(r'EFETIV|PADRAO', s + ' ' + pd):
+            regime, funcao = 'Efetivo', x['funcao']
+        else:
+            regime, funcao = 'Não informado no portal', x['funcao']
+        partes = {'salario': round(min(x['contratual'], bruto), 2)}
+        if bruto - partes['salario'] > 0.004:
+            partes['outros'] = round(bruto - partes['salario'], 2)
+        out.append({'nome': x['nome'], 'funcao': funcao, 'lotacao': 'PODER LEGISLATIVO/Câmara Municipal de Vereadores',
+                    'regime': regime, 'admissao': x['admissao'], 'rescisao': '', 'bruto': bruto, 'partes': partes, 'fg': []})
+    for g in fora.values():
+        g['total'] = round(g['total'], 2)
+    return {'referencia': f'{ano}-{mes:02d}', 'pessoas': out, 'fora': fora}
+
+
 # ----------------------------------------------------------------------------- execução
 def gravar(caminho, obj):
     caminho.parent.mkdir(parents=True, exist_ok=True)
@@ -635,6 +713,41 @@ def sondar(p, ano, log):
     return 0
 
 
+def main_camara(a, raiz, hoje):
+    """Folha da Câmara (grade HTML do portal da Câmara) → 'camara' em <ano>/pessoal.json."""
+    log = lambda *x: print(*x, flush=True)  # noqa: E731
+    p = Portal(log=log)
+    # mesmo mês da folha da prefeitura (para comparar), e os vizinhos se a Câmara ainda não tiver
+    arq0 = raiz / str(a.ano) / 'pessoal.json'
+    ref = json.loads(arq0.read_text(encoding='utf-8')).get('referencia') if arq0.exists() else None
+    base = int(ref[5:7]) if ref and ref[:4] == str(a.ano) else (hoje.month if a.ano == hoje.year else 11)
+    meses = [a.mes_pessoal] if a.mes_pessoal else [base, base - 1, base + 1]
+    for mes in [m for m in meses if 1 <= m <= 12]:
+        try:
+            pessoas = coletar_folha_camara(p, a.ano, mes, log)
+        except Exception as e:  # noqa: BLE001
+            log(f'  ✖ Câmara {mes:02d}/{a.ano}: {e}')
+            p = Portal(log=log)
+            continue
+        if not pessoas:
+            log(f'  Câmara {mes:02d}/{a.ano}: grade vazia')
+            continue
+        folha = folha_camara_para_bruto(pessoas, a.ano, mes)
+        arq = raiz / str(a.ano) / 'pessoal.json'
+        if not arq.exists():
+            log(f'  ✖ {arq} não existe (leia antes a folha da prefeitura)')
+            gravar(raiz / str(a.ano) / 'camara' / 'folha.json', folha)
+            return 1
+        atual = json.loads(arq.read_text(encoding='utf-8'))
+        atual['camara'] = folha
+        arq.write_text(json.dumps(atual, ensure_ascii=False, indent=0), encoding='utf-8')
+        from collections import Counter
+        log(f'  ✓ Câmara {mes:02d}/{a.ano}: {len(folha["pessoas"])} pessoas, R$ {sum(x["bruto"] for x in folha["pessoas"]):,.2f}; '
+            f'vínculos {dict(Counter(x["regime"] for x in folha["pessoas"]))}; fora da lista {folha["fora"]}')
+        return 0
+    return 1
+
+
 def main():
     ap = argparse.ArgumentParser()
     hoje = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3)))
@@ -651,7 +764,7 @@ def main():
     raiz = Path(a.saida)
     pasta = raiz / str(a.ano) / 'camara' if a.portal == 'camara' else raiz / str(a.ano)
     if a.portal == 'camara':
-        a.so = 'pessoal'
+        return main_camara(a, raiz, hoje)
     pasta.mkdir(parents=True, exist_ok=True)
     so = set(filter(None, a.so.split(',')))
     quer = lambda k: not so or k in so  # noqa: E731
