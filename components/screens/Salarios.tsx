@@ -36,13 +36,13 @@ function Selos({ s }: { s: Servidor }) {
   );
 }
 
-function DetalheServidor({ s, p, folha, aoFechar }: { s: Servidor | null; p: Pessoal; folha: FolhaOrgao; aoFechar: () => void }) {
+function DetalheServidor({ s, p, folha, camara, aoFechar }: { s: Servidor | null; p: Pessoal; folha: FolhaOrgao; camara: boolean; aoFechar: () => void }) {
   const ds = useDados();
   const ref = `${folha.referencia}-28`;
   return (
     <Sheet aberto={!!s} aoFechar={aoFechar} titulo="Servidor"
       rodape={
-        <a href={(orgao === 'camara' ? ds.links.servidoresCamara : undefined) ?? ds.links.servidores ?? p.fonte} target="_blank" rel="noopener noreferrer"
+        <a href={(camara ? ds.links.servidoresCamara : undefined) ?? ds.links.servidores ?? p.fonte} target="_blank" rel="noopener noreferrer"
           className="flex h-12 w-full items-center justify-center gap-2 rounded-xl border border-linha text-[15px] font-bold text-marca active:bg-slate-50">
           <ExternalLink size={18} aria-hidden /> Ver no portal oficial
         </a>
@@ -331,11 +331,11 @@ function Folha({ p, folha, orgao, params }: { p: Pessoal; folha: FolhaOrgao; org
           </p>
         )}
         <p>
-          <a className="font-semibold text-marca underline underline-offset-2" href={ds.links.servidores ?? p.fonte} target="_blank" rel="noopener noreferrer">{orgao === 'camara' ? 'Servidores da Câmara no portal oficial' : 'Relação de servidores no portal oficial'}</a>.
+          <a className="font-semibold text-marca underline underline-offset-2" href={(orgao === 'camara' ? ds.links.servidoresCamara : undefined) ?? ds.links.servidores ?? p.fonte} target="_blank" rel="noopener noreferrer">{orgao === 'camara' ? 'Servidores da Câmara no portal oficial' : 'Relação de servidores no portal oficial'}</a>.
         </p>
       </footer>
 
-      <DetalheServidor s={servidor} p={p} folha={folha} aoFechar={() => setAberto(null)} />
+      <DetalheServidor s={servidor} p={p} folha={folha} camara={orgao === 'camara'} aoFechar={() => setAberto(null)} />
     </div>
   );
 }
