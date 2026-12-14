@@ -344,6 +344,60 @@ def ler_movimento(b):
     return cab, out
 
 
+def resposta(b, ct):
+    """Resumo de uma resposta que deveria ser arquivo (para o log)."""
+    if 'html' not in ct:
+        return f'arquivo {len(b)}b'
+    t = b.decode('utf-8', 'replace')
+    m = re.search(r'<title>(.*?)</title>', t, re.S)
+    erro = re.search(r'(Exception|Erro|Error)[^<]{0,160}', t)
+    return f'HTML {len(b)}b título={espacos(m.group(1)) if m else None} {erro.group(0)[:160] if erro else ""}'
+
+
+def coletar_movimento_deptos(p, ano, log, teste=False):
+    """Despesa por departamento → ficha (todos os lançamentos) de cada departamento, exportada em CSV."""
+    pag = 'Emp_Desp_OrgaoDeptoSubdepto.aspx'
+    html = p.html(pag)
+    b, cd = exportar(p, pag, html, PRE + 'ImageButton16')
+    _, deptos = tabela(ler_csv(b), 'INDICE', ('DEPTO',))
+    deptos = [d for d in deptos if re.fullmatch(r'\d+', d.get('INDICE', ''))]
+    g1 = PRE + 'ASPxGridView1'
+    vis0, _ = linhas_grade(html, 'ASPxGridView1')
+    por_pagina = len(vis0 or []) or 20
+    movimento, resumo = [], []
+    pagina_atual, base = 0, html
+    for i, d in enumerate(deptos):
+        cod, emp = d['INDICE'], num(d.get('EMPENHADO'))
+        if emp == 0 and num(d.get('LIQUIDADO')) == 0 and num(d.get('PAGO')) == 0:
+            continue
+        pg = i // por_pagina
+        if pg != pagina_atual:
+            base = ir_para_pagina(p, pag, html, g1, pg)
+            pagina_atual = pg
+        h = p.html(pag, clique(base, g1 + f'$cell{i}_5$TC$ImageButton20', focado=i, grade=g1))
+        b, ct, cd = p.req(pag, clique(h, PRE + 'ImageButton10'))
+        if 'html' in ct:
+            log(f'    ⚠ depto {cod}: {resposta(b, ct)}')
+            resumo.append({'orgao': cod, 'nome': d.get('DEPTO'), 'empenhado': emp, 'linhas': 0, 'erro': resposta(b, ct)})
+            continue
+        cab, mov = ler_movimento(b)
+        soma = round(sum(x['empenhado'] for x in mov), 2)
+        resumo.append({'orgao': cod, 'nome': d.get('DEPTO'), 'empenhado': emp, 'linhas': len(mov), 'somaEmpenhado': soma})
+        if abs(soma - emp) > 1:
+            log(f'    ⚠ depto {cod} {d.get("DEPTO")}: soma {soma:,.2f} ≠ total {emp:,.2f} ({len(mov)} linhas; colunas: {cab})')
+        for x in mov:
+            x['orgao'] = x.get('orgao') or cod
+            x['funcao'] = x.get('funcao', '')
+        movimento.extend(mov)
+        if teste:
+            log(f'    depto {cod} {d.get("DEPTO")}: {len(mov)} lançamentos; colunas: {cab}')
+            log('      ', json.dumps(mov[:2], ensure_ascii=False)[:700])
+            if i >= 1 and i < len(deptos) - 1:
+                # no teste: os dois primeiros e o último (que fica na 2ª página da grade)
+                continue
+    return movimento, resumo
+
+
 def coletar_movimento(p, ano, log, teste=False):
     """Despesa por função → ficha (todos os lançamentos) de cada função, exportada em CSV."""
     pag = 'Emp_DespFuncao.aspx'
@@ -365,7 +419,16 @@ def coletar_movimento(p, ano, log, teste=False):
         k = ordem.index(cod)
         h = p.html(pag, clique(html, g1 + f'$cell{k}_6$TC$btnDetalhes', focado=k, grade=g1))
         _, pg = linhas_grade(h, 'ASPxGridViewMovimento')
-        b, cd = exportar(p, pag, h, PRE + 'ImageButton10')
+        b = None
+        for bt in ('ImageButton10', 'ImageButton8'):
+            b0, ct, cd = p.req(pag, clique(h, PRE + bt))
+            if 'html' not in ct:
+                b = b0
+                break
+            log(f'    ⚠ função {cod} ({bt}): {resposta(b0, ct)} | grade: {pg}')
+        if b is None:
+            resumo.append({'funcao': cod, 'nome': f.get('DESCRICAO'), 'empenhado': emp, 'linhas': 0, 'erro': 'sem arquivo'})
+            continue
         cab, mov = ler_movimento(b)
         soma = round(sum(x['empenhado'] for x in mov), 2)
         info = {'funcao': cod, 'nome': f.get('DESCRICAO'), 'empenhado': emp, 'linhas': len(mov), 'somaEmpenhado': soma, 'grade': pg}
@@ -418,6 +481,9 @@ def coletar_licitacoes(p, ano, log, limite=None):
             ven, _ = linhas_grade(h, 'ASPxGridView2')
             lic['vencedores'] = [{'data': data_iso(v[0]), 'vencedor': limpo(v[1]), 'documento': documento(v[2]), 'valor': num(v[3])} for v in (ven or []) if len(v) >= 4 and v[1]]
             itens, pgi = linhas_grade(h, 'ASPxGridViewItens')
+            if not itens:
+                h2 = p.html(pag, clique(h, PRE + 'ASPxButton12', imagem=False))
+                itens, pgi = linhas_grade(h2, 'ASPxGridViewItens')
             if pgi and re.search(r'of (\d+)', pgi) and int(re.search(r'of (\d+)', pgi).group(1)) > 1:
                 lic['avisoItens'] = pgi
             lic['itens'] = [{'item': x[0], 'descricao': limpo(x[1]), 'quantidade': num(x[2]) or None, 'unidade': x[3] or None,
@@ -558,7 +624,11 @@ def main():
             gravar(pasta / 'deptos.json', {'deptos': r})
             log(f'    {len(r)} secretarias/departamentos, empenhado {sum(x["empenhado"] for x in r):,.2f}')
     if quer('movimento'):
-        r = etapa('lançamentos por função', lambda: coletar_movimento(p, a.ano, log, teste=a.teste))
+        r = etapa('lançamentos por departamento', lambda: coletar_movimento_deptos(p, a.ano, log, teste=a.teste))
+        if not r or any(x.get('erro') for x in r[1]) or a.teste:
+            r2 = etapa('lançamentos por função', lambda: coletar_movimento(p, a.ano, log, teste=a.teste))
+            if r2 and (not r or sum(x['empenhado'] for x in r2[0]) > sum(x['empenhado'] for x in r[0]) + 1):
+                r = r2
         if r:
             mov, resumo = r
             log(f'    {len(mov)} lançamentos; empenhado {sum(x["empenhado"] for x in mov):,.2f}; {len({x["empenho"] for x in mov})} empenhos')
