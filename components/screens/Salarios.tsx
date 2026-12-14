@@ -158,7 +158,7 @@ export function TelaSalarios({ params }: { params: Params }) {
       <div className="px-4 pt-5">
         <h1 className="text-[24px] font-extrabold leading-tight tracking-[-0.02em]">Salários</h1>
         {mes
-          ? <Vazio titulo={`Folha de ${nomeMes(mes)} não publicada`} texto="O portal ainda não tem a folha de pagamento deste mês. Escolha outro mês no alto da tela ou veja o ano todo." />
+          ? <Vazio titulo={`Folha de ${nomeMes(mes)} ainda não está no site`} texto="A folha deste mês entra numa das próximas atualizações, se o portal já a publicou. Enquanto isso, escolha outro mês no alto da tela ou veja o ano todo." />
           : <Vazio titulo="Salários ainda não carregados" texto="A folha de pagamento entra na próxima atualização automática dos dados." />}
       </div>
     );

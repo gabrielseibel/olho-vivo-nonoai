@@ -269,7 +269,7 @@ with sync_playwright() as p:
         for mm in (padrao['meses'][0], padrao['meses'][-1]):
             pg.goto(URL + f'/{anos["padrao"]}/{mm:02d}/salarios/', wait_until='networkidle')
             corpo = pg.locator('main').inner_text()
-            conferir('Quem recebe quanto' in corpo or 'não publicada' in corpo, f'salários de {mm:02d}/{anos["padrao"]}: nem folha nem aviso')
+            conferir('Quem recebe quanto' in corpo or 'ainda não está no site' in corpo, f'salários de {mm:02d}/{anos["padrao"]}: nem folha nem aviso')
 
     # Radar
     pg.goto(URL + '/radar/', wait_until='networkidle')
