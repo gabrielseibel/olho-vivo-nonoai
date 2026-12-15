@@ -10929,11 +10929,12 @@
 "partes": {
 "salario": 2803.81,
 "adicionais": 728.99,
-"gratificacoes": 841.14,
-"outros": 1004.33
+"gratificacoes": 1265.96,
+"outros": 579.51
 },
 "fg": [
-"Gratificação de qualidade"
+"Gratificação de qualidade",
+"Gratificação membro conselho fiscal FUNPREV"
 ]
 },
 {
@@ -11041,11 +11042,12 @@
 "partes": {
 "salario": 6168.39,
 "adicionais": 1233.68,
-"gratificacoes": 1850.52,
-"outros": 595.7
+"gratificacoes": 2275.34,
+"outros": 170.88
 },
 "fg": [
-"Gratificação de qualidade"
+"Gratificação de qualidade",
+"Gratificação membro comite investimento"
 ]
 },
 {
@@ -11135,6 +11137,7 @@
 "total": 0.0
 }
 },
-"detalhe": true
+"detalhe": true,
+"versao": 2
 }
 }

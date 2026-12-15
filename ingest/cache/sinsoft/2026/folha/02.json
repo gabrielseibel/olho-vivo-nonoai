@@ -10769,11 +10769,12 @@
 "partes": {
 "salario": 5607.62,
 "adicionais": 1009.37,
-"gratificacoes": 1682.29,
-"outros": 922.28
+"gratificacoes": 2091.93,
+"outros": 512.64
 },
 "fg": [
-"Gratificação de qualidade"
+"Gratificação de qualidade",
+"Gratificação membro comite investimento"
 ]
 },
 {
@@ -10863,6 +10864,7 @@
 "total": 0.0
 }
 },
-"detalhe": true
+"detalhe": true,
+"versao": 2
 }
 }

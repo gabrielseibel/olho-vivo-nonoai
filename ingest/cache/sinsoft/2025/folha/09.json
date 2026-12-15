@@ -10790,12 +10790,13 @@
 "bruto": 13266.63,
 "descontos": 2678.05,
 "partes": {
-"outros": 10925.67,
+"outros": 10537.01,
 "adicionais": 744.85,
-"gratificacoes": 1596.11
+"gratificacoes": 1984.77
 },
 "fg": [
-"Gratificação de qualidade"
+"Gratificação de qualidade",
+"Gratificação membro comite investimento"
 ]
 },
 {
@@ -10885,6 +10886,7 @@
 "total": 0.0
 }
 },
-"detalhe": true
+"detalhe": true,
+"versao": 2
 }
 }
