@@ -9756,5 +9756,271 @@
 "coletadoEm": "2026-12-14T19:13:05-03:00",
 "fonte": "https://sistema.sinsoft.com.br/portal.nonoai-rs/WebPessoal.aspx",
 "nota": "Em Nonoai a folha sai em PDF sem o tipo de vínculo, sem a secretaria e sem dizer quem recebe função gratificada (FG). Aqui, cargo em comissão (CC) é quem tem o salário-base igual a um dos valores de CC da tabela salarial do mês; efetivo é o cargo de carreira (\"EST\", \"estatutário\" ou valor da tabela de carreira); o setor foi deduzido pelo cargo. \"Outros valores do mês\" juntam adicionais, gratificações (inclusive FG), horas extras e férias. Descontos legais são a previdência e o imposto de renda, como o PDF publica. A Câmara de Vereadores tem folha própria, no botão acima.",
-"camara": null
+"camara": {
+"referencia": "2024-02",
+"pessoas": [
+{
+"nome": "BENILDES CASARIN ZANATTA",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"descontos": 471.23,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "CLAIRIANE TERESINHA HAHN",
+"funcao": "AGENTE LEGISLATIVO",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "03/11/2008",
+"rescisao": "",
+"bruto": 7452.13,
+"descontos": 1723.17,
+"partes": {
+"salario": 5521.12,
+"adicionais": 1435.49,
+"outros": 495.52
+},
+"fg": []
+},
+{
+"nome": "DIMAS DALE TESE DAMO",
+"funcao": "TELEFONISTA/RECEPCIONISTA",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "01/04/2019",
+"rescisao": "",
+"bruto": 3220.83,
+"descontos": 381.54,
+"partes": {
+"salario": 1866.65,
+"adicionais": 298.66,
+"gratificacoes": 560.0,
+"outros": 495.52
+},
+"fg": [
+"Gratificação de qualidade"
+]
+},
+{
+"nome": "FABRICIO TRENTIN DE MOURA",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "14/09/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"descontos": 471.23,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "JOSE ANTONIO D AGOSTINI VIGNE",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "03/08/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"descontos": 471.23,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "JULIO GOLIN",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "01/01/2000",
+"rescisao": "",
+"bruto": 2307.94,
+"descontos": 0.0,
+"partes": {
+"salario": 2307.94
+},
+"fg": []
+},
+{
+"nome": "LEOMAR BONETTI",
+"funcao": "CONTADOR",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "04/03/2008",
+"rescisao": "",
+"bruto": 14284.06,
+"descontos": 4164.38,
+"partes": {
+"salario": 7727.91,
+"gratificacoes": 3922.9,
+"adicionais": 2163.81,
+"outros": 469.44
+},
+"fg": [
+"Função gratificada",
+"Gratificação de qualidade",
+"Gratificação membro conselho FUNPREV"
+]
+},
+{
+"nome": "MANOELI PEREIRA",
+"funcao": "OFICIAL LEGISLATIVO",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "01/07/2016",
+"rescisao": "",
+"bruto": 7530.98,
+"descontos": 1696.41,
+"partes": {
+"salario": 4562.91,
+"adicionais": 547.55,
+"gratificacoes": 1925.0,
+"outros": 495.52
+},
+"fg": [
+"Gratificação de qualidade",
+"Gratificação membro comite investimento"
+]
+},
+{
+"nome": "MARCELE CASIA CAZAROTTO",
+"funcao": "Presidente da Câmara (vereador)",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 5770.57,
+"descontos": 1145.26,
+"partes": {
+"salario": 5770.57
+},
+"fg": []
+},
+{
+"nome": "MARTA REGINA PREDEBON CARESIA",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"descontos": 471.23,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "NELSO DOS SANTOS",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"descontos": 471.23,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "PAULO CESAR DALLA ROSA",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"descontos": 471.23,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "PAULO ROBERTO DA ROSA",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"descontos": 471.23,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "ROMILDA DE FÁTIMA PADILHA",
+"funcao": "SERVENTE",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "09/05/2013",
+"rescisao": "",
+"bruto": 3435.85,
+"descontos": 420.37,
+"partes": {
+"salario": 2107.23,
+"adicionais": 727.74,
+"gratificacoes": 105.36,
+"outros": 495.52
+},
+"fg": [
+"Gratificação de qualidade"
+]
+},
+{
+"nome": "SERGIO LUIZ MONTAGNA",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 3846.57,
+"descontos": 471.23,
+"partes": {
+"salario": 3846.57
+},
+"fg": []
+},
+{
+"nome": "SILVANA TERESINHA MAGRI FARIAS",
+"funcao": "CC3 - ASSESSOR JURIDICO",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Cargo em comissão",
+"admissao": "03/01/2022",
+"rescisao": "",
+"bruto": 4643.62,
+"descontos": 555.6,
+"partes": {
+"salario": 4148.1,
+"outros": 495.52
+},
+"fg": []
+}
+],
+"fora": {
+"aposentadosPensionistas": {
+"n": 0,
+"total": 0.0
+},
+"estagiariosAprendizes": {
+"n": 0,
+"total": 0.0
+}
+},
+"detalhe": true,
+"versao": 2
+}
 }
