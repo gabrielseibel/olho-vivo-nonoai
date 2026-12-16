@@ -10010,5 +10010,286 @@
 "coletadoEm": "2026-12-14T19:13:03-03:00",
 "fonte": "https://sistema.sinsoft.com.br/portal.nonoai-rs/WebPessoal.aspx",
 "nota": "Em Nonoai a folha sai em PDF sem o tipo de vínculo, sem a secretaria e sem dizer quem recebe função gratificada (FG). Aqui, cargo em comissão (CC) é quem tem o salário-base igual a um dos valores de CC da tabela salarial do mês; efetivo é o cargo de carreira (\"EST\", \"estatutário\" ou valor da tabela de carreira); o setor foi deduzido pelo cargo. \"Outros valores do mês\" juntam adicionais, gratificações (inclusive FG), horas extras e férias. Descontos legais são a previdência e o imposto de renda, como o PDF publica. A Câmara de Vereadores tem folha própria, no botão acima.",
-"camara": null
+"camara": {
+"referencia": "2025-03",
+"pessoas": [
+{
+"nome": "ALTAIR TORRES DE ALMEIDA",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "04/02/2025",
+"rescisao": "",
+"bruto": 4692.82,
+"descontos": 732.6,
+"partes": {
+"salario": 4692.82
+},
+"fg": []
+},
+{
+"nome": "ANTONIA LINDJA PATTE",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 4692.82,
+"descontos": 732.6,
+"partes": {
+"salario": 4692.82
+},
+"fg": []
+},
+{
+"nome": "CARLOS GOSCH",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 4692.82,
+"descontos": 732.6,
+"partes": {
+"salario": 4692.82
+},
+"fg": []
+},
+{
+"nome": "CLAIRIANE TERESINHA HAHN",
+"funcao": "AGENTE LEGISLATIVO",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "03/11/2008",
+"rescisao": "",
+"bruto": 8009.21,
+"descontos": 1924.39,
+"partes": {
+"salario": 5852.41,
+"adicionais": 1638.67,
+"outros": 518.13
+},
+"fg": []
+},
+{
+"nome": "CLAUDIO ROBERTO OLIVAES LINHARES",
+"funcao": "CC3 - ASSESSOR JURIDICO",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Cargo em comissão",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 4915.13,
+"descontos": 624.63,
+"partes": {
+"salario": 4397.0,
+"outros": 518.13
+},
+"fg": []
+},
+{
+"nome": "DIMAS DALE TESE DAMO",
+"funcao": "TELEFONISTA/RECEPCIONISTA",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "01/04/2019",
+"rescisao": "",
+"bruto": 3739.38,
+"descontos": 480.77,
+"partes": {
+"salario": 2176.52,
+"adicionais": 391.77,
+"gratificacoes": 652.96,
+"outros": 518.13
+},
+"fg": [
+"Gratificação de qualidade"
+]
+},
+{
+"nome": "GERCI CARESIA SCHIO",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "04/02/2025",
+"rescisao": "",
+"bruto": 4692.82,
+"descontos": 732.6,
+"partes": {
+"salario": 4692.82
+},
+"fg": []
+},
+{
+"nome": "JOZOE RIBEIRO DE MELO",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 4692.82,
+"descontos": 732.6,
+"partes": {
+"salario": 4692.82
+},
+"fg": []
+},
+{
+"nome": "JULIO GOLIN",
+"funcao": "Pensionista",
+"lotacao": "APOSENTADOS E PENSIONISTAS",
+"regime": "Pensionista",
+"admissao": "01/01/2000",
+"rescisao": "",
+"bruto": 2815.69,
+"descontos": 0.0,
+"partes": {
+"salario": 2815.69
+},
+"fg": []
+},
+{
+"nome": "LEOMAR BONETTI",
+"funcao": "CONTADOR",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "04/03/2008",
+"rescisao": "",
+"bruto": 15321.35,
+"descontos": 4534.81,
+"partes": {
+"salario": 8191.61,
+"gratificacoes": 4154.13,
+"adicionais": 2457.48,
+"outros": 518.13
+},
+"fg": [
+"Função gratificada",
+"Gratificação de qualidade",
+"Gratificação membro conselho FUNPREV"
+]
+},
+{
+"nome": "MANOELI PEREIRA",
+"funcao": "OFICIAL LEGISLATIVO",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "01/07/2016",
+"rescisao": "",
+"bruto": 7871.64,
+"descontos": 1833.15,
+"partes": {
+"salario": 4836.7,
+"adicionais": 677.14,
+"gratificacoes": 1821.76,
+"outros": 536.04
+},
+"fg": [
+"Gratificação de qualidade",
+"Gratificação membro comite investimento"
+]
+},
+{
+"nome": "MARCELE CASIA CAZAROTTO",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 4692.82,
+"descontos": 732.6,
+"partes": {
+"salario": 4692.82
+},
+"fg": []
+},
+{
+"nome": "MARTA REGINA PREDEBON CARESIA",
+"funcao": "Presidente da Câmara (vereador)",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 7040.1,
+"descontos": 1616.54,
+"partes": {
+"salario": 7040.1
+},
+"fg": []
+},
+{
+"nome": "PAULO ROBERTO DA ROSA",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 4692.82,
+"descontos": 732.6,
+"partes": {
+"salario": 4692.82
+},
+"fg": []
+},
+{
+"nome": "PAULO RODRIGUES",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 4692.82,
+"descontos": 732.6,
+"partes": {
+"salario": 4692.82
+},
+"fg": []
+},
+{
+"nome": "ROMILDA DE FÁTIMA PADILHA",
+"funcao": "SERVENTE",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "09/05/2013",
+"rescisao": "",
+"bruto": 3679.58,
+"descontos": 467.91,
+"partes": {
+"salario": 2233.68,
+"adicionais": 816.09,
+"gratificacoes": 111.68,
+"outros": 518.13
+},
+"fg": [
+"Gratificação de qualidade"
+]
+},
+{
+"nome": "TALITA RIZZI",
+"funcao": "CC2 - ASSISTENTE DE COMUNICAÇÃO",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Cargo em comissão",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 3156.33,
+"descontos": 214.66,
+"partes": {
+"salario": 2638.2,
+"outros": 518.13
+},
+"fg": []
+}
+],
+"fora": {
+"aposentadosPensionistas": {
+"n": 0,
+"total": 0.0
+},
+"estagiariosAprendizes": {
+"n": 0,
+"total": 0.0
+}
+},
+"detalhe": true,
+"versao": 2
+}
 }

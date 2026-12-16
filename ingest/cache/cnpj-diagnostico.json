@@ -1,10 +1,6 @@
 {
- "em": "2026-12-15T15:54:09.201Z",
+ "em": "2026-12-16T08:22:01.052Z",
  "consultados": 179,
- "faltavam": 10,
- "provedores": {
-  "brasilapi": {
-   "200": 10
-  }
- }
+ "faltavam": 0,
+ "provedores": {}
 }
