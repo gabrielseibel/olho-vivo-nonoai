@@ -118,6 +118,11 @@ jobs:
             fi
           done
 
+      - name: Receitas em todos os anos e meses do site
+        if: steps.hoje.outputs.pular != '1'
+        continue-on-error: true
+        run: npx tsx ingest/aplicar-receitas.ts
+
       - name: Guardar no repositório
         if: always() && steps.hoje.outputs.pular != '1'
         run: |
