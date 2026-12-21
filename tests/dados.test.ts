@@ -50,3 +50,11 @@ test('datas estimadas seguem a numeração dos empenhos', () => {
   assert.ok(d[0] < d[1] && d[1] < d[2], d.join(' '));
   assert.ok(d.every((x) => x.startsWith('2026-')));
 });
+
+import { nomeVinculo } from '../ingest/sources/sinsoft';
+test('recurso vinculado do portal vira nome', () => {
+  assert.equal(nomeVinculo(['-40']), 'Saúde: parte dos impostos reservada à saúde (ASPS)');
+  assert.equal(nomeVinculo(['', '-1']), 'Recursos livres da prefeitura (impostos e repasses sem destino fixo)');
+  assert.equal(nomeVinculo(['4090']), 'Verba com destino definido (recurso vinculado nº 4090)');
+  assert.equal(nomeVinculo(['', null]), null);
+});

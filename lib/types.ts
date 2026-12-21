@@ -224,6 +224,34 @@ export interface PessoalResumo {
 /** Arquivo carregado só quando a pessoa abre um gasto com itens. */
 export interface DadosCompras { compras: Record<string, Compra>; fotos: Record<string, FotoCredito> }
 
+// ---- receitas: de onde vem o dinheiro (Tesouro Nacional, Siconfi) ----
+export interface ItemReceita {
+  nome: string;
+  valor: number;
+  /** explicação curta do que é */
+  nota?: string;
+}
+export interface GrupoReceita {
+  id: 'federal' | 'estadual' | 'fundeb' | 'proprios' | 'obras' | 'previdencia' | 'emprestimos' | 'outras';
+  nome: string;
+  valor: number;
+  itens: ItemReceita[];
+}
+export interface Receitas {
+  ano: number;
+  /** meses somados (1 a 12); no ano todo, de janeiro até o último mês entregue ao Tesouro */
+  meses: number[];
+  /** receita realizada, antes das deduções */
+  bruto: number;
+  /** parte retida (principalmente para o FUNDEB, que volta como FUNDEB) */
+  deducoes: number;
+  /** bruto − deduções: o que ficou com o município */
+  total: number;
+  grupos: GrupoReceita[];
+  mensal: { mes: number; valor: number }[];
+  fonte: string;
+}
+
 export interface Dataset {
   geradoEm: string;
   /** até quando vão os dados na fonte (ex.: "Base de dados atualizada até" do portal) */
@@ -241,6 +269,8 @@ export interface Dataset {
   /** só na exportação: vão para arquivos separados (compras.json, pessoal.json) */
   compras?: Record<string, Compra>;
   pessoal?: Pessoal | null;
+  /** de onde vem o dinheiro (pode faltar em anos sem dados no Tesouro) */
+  receitas?: Receitas | null;
   fotos?: Record<string, FotoCredito>;
   pessoalResumo?: PessoalResumo | null;
   /** no resumo.json (primeira tela): quantas empresas há no total, já que só vêm as 5 maiores */

@@ -148,6 +148,15 @@ with sync_playwright() as p:
     pg.wait_for_timeout(500)
     conferir(dialogo.count() == 0, 'Voltar depois de fechar pelo X reabriu a gaveta')
 
+    # De onde vem o dinheiro (receitas do Tesouro): abre um grupo e mostra os itens
+    pg.goto(URL + '/', wait_until='networkidle')
+    _rec = json.load(open(f'public/dados/{_ANOS["padrao"]}/resumo.json')).get('receitas')
+    if _rec:
+        expect(pg.get_by_role('heading', name='De onde vem o dinheiro')).to_be_visible(timeout=10000)
+        _g = _rec['grupos'][0]
+        pg.locator('details summary', has_text=_g['nome']).first.click()
+        expect(pg.locator('details[open]').get_by_text(_g['itens'][0]['nome'], exact=True).first).to_be_visible()
+
     # Navegação pela barra de baixo
     pg.goto(URL + '/', wait_until='networkidle')
     pg.locator('nav[aria-label="Seções"] a', has_text='Gastos').click()

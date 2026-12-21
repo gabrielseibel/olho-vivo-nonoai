@@ -100,6 +100,12 @@ jobs:
           pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null 2>&1
           python3 -u scripts/camara_folha.py --anos $ANOS --limite-min 30 || true
 
+      - name: Receitas (Tesouro Nacional, Siconfi)
+        if: steps.hoje.outputs.pular != '1'
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python3 -u scripts/receitas_siconfi.py --anos 2024 2025 2026
+
       # Com os lançamentos do portal, o ano sai completo; sem eles (portal fora do ar), sai o resumo da API
       # de dados abertos, que é trocado pelo completo na primeira coleta que der certo.
       - name: Montar os dados do site

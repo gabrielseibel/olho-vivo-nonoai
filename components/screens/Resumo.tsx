@@ -7,6 +7,7 @@ import { brl, brlCurto, dataLonga, diaMes, int, maiuscula, MESES_CURTOS, nomeMes
 import { CATEGORIAS } from '../labels';
 import { useNav } from '../nav';
 import { Barra, Cartao, cx, IconeCategoria, Titulo } from '../ui';
+import { SecaoReceitas } from './Receitas';
 
 function Destaque() {
   const { resumo: r, qualidade: q, fornecedores, totalFornecedores } = useDados();
@@ -120,6 +121,8 @@ export function TelaResumo() {
     <div className="space-y-6 px-4 pt-5">
       <Destaque />
       {!r.periodo && <MesAMes />}
+
+      <SecaoReceitas />
 
       <section aria-labelledby="categorias">
         <Titulo id="categorias">Para onde vai o dinheiro</Titulo>

@@ -11,6 +11,7 @@ import { DIR_SINSOFT, cnpjsPorNome, lerMeta, montarBundleSinsoft } from './sourc
 import { gravarArquivos, idsDosFornecedores, mesesComGastos, paraDataset } from './export';
 import { lerPessoalSinsoft } from './pessoal-sinsoft';
 import { existsSync, readdirSync, rmSync } from 'node:fs';
+import { lerReceitas } from './receitas';
 import { gravarAnos } from './anos';
 
 const args = process.argv.slice(2);
@@ -50,6 +51,8 @@ async function main() {
   ds.geradoEm = geradoEm;
   ds.dadosAte = meta.ate && meta.ate.slice(0, 4) === String(ano) ? meta.ate : null;
   ds.pessoal = lerPessoalSinsoft(ano, undefined, undefined, hojeIso);
+  ds.receitas = lerReceitas(ano);
+  console.log(ds.receitas ? `    receitas: ${ds.receitas.meses.length} meses, R$ ${ds.receitas.total.toLocaleString('pt-BR')}` : '    receitas: sem dados');
   console.log(ds.pessoal ? `    servidores: ${ds.pessoal.servidores.length} pessoas (folha ${ds.pessoal.referencia})` : '    servidores: sem dados');
   if (ds.gastos.length < 100) {
     console.error(`✖ Só ${ds.gastos.length} gastos com data. ${saida} mantido como estava.`);
@@ -67,6 +70,7 @@ async function main() {
     dm.geradoEm = geradoEm;
     dm.dadosAte = m === meses.at(-1) ? ds.dadosAte : null;
     dm.pessoal = lerPessoalSinsoft(ano, m);
+    dm.receitas = lerReceitas(ano, m);
     gravarArquivos(dm, `${saida}/${String(m).padStart(2, '0')}`);
   }
   console.log(`    meses: ${meses.length} (${meses.map((m) => String(m).padStart(2, '0')).join(' ')})`);

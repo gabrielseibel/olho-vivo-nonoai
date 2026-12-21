@@ -64,6 +64,23 @@ export function lerApiComoMovimento(ano: number, dir = DIR_SINSOFT) {
 
 export const lerMeta = (ano: number, dir = DIR_SINSOFT) => ler<MetaSinsoft>(join(dir, String(ano), 'meta.json'));
 
+// ---------------------------------------------------------------- de onde veio o dinheiro
+// O portal publica só o código do recurso vinculado (tabela do TCE-RS; o sinal de menos que aparece em parte
+// das linhas não muda o recurso). Os códigos padrão do TCE-RS têm nome; os outros são verbas com destino
+// definido (convênios e programas) que o portal não descreve.
+const VINCULOS: Record<number, string> = {
+  1: 'Recursos livres da prefeitura (impostos e repasses sem destino fixo)',
+  20: 'Educação: parte dos impostos reservada ao ensino (MDE)',
+  31: 'FUNDEB (fundo da educação básica)',
+  40: 'Saúde: parte dos impostos reservada à saúde (ASPS)',
+};
+export function nomeVinculo(vinculos: (string | null | undefined)[]): string | null {
+  // "-40" e "40" são o mesmo recurso 0040; "-1" é o 0001 (recurso livre)
+  const v = vinculos.map((x) => Math.abs(Number(String(x ?? '').trim()))).find((n) => Number.isInteger(n) && n > 0);
+  if (v === undefined) return null;
+  return VINCULOS[v] ?? `Verba com destino definido (recurso vinculado nº ${v})`;
+}
+
 // ---------------------------------------------------------------- nomes, CNPJ e tipo do credor
 /** Chave de comparação de nomes: sem acento, sem pontuação, sem "LTDA/ME/EPP…", só os 28 primeiros caracteres
  *  (o portal corta os nomes em 40). */
@@ -294,7 +311,7 @@ export function montarBundleSinsoft(e: EntradaSinsoft): Bundle {
       credorNome: fornecedores.get(id)!.nome,
       descricaoOriginal,
       descricao,
-      fonteRecurso: base.vinculo && base.vinculo !== '-1' ? base.vinculo : null,
+      fonteRecurso: nomeVinculo(ls.map((x) => x.vinculo)),
       secretaria,
       elemento: base.rubrica,
       categoria,
