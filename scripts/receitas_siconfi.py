@@ -3,9 +3,11 @@
 Tesouro Nacional (Siconfi). Fonte pública e igual para todas as cidades:
 https://apidatalake.tesouro.gov.br/ords/siconfi/tt/msc_orcamentaria
 
-Grava ingest/cache/receitas/AAAA-MM.json com a receita realizada no mês por natureza de receita
-(contas 6.2.1.2) e as deduções (contas 6.2.1.3, como a parte retida para o FUNDEB). Meses que o município
-ainda não entregou ficam de fora e são buscados de novo na próxima rodada.
+Grava ingest/cache/receitas/AAAA-MM.json com a receita realizada de janeiro até o mês (saldo acumulado),
+por natureza de receita (contas 6.2.1.2), e as deduções (contas 6.2.1.3, como a parte retida para o FUNDEB).
+O valor do mês sai da diferença entre dois meses seguidos. Usa o saldo acumulado porque nem toda prefeitura
+preenche certo a movimentação do mês (em Nonoai, 2024 e 2025 vieram acumulados nesse campo).
+Meses que o município ainda não entregou ficam de fora e são buscados de novo na próxima rodada.
 
 Uso: python3 scripts/receitas_siconfi.py --anos 2024 2025 2026
 """
@@ -16,7 +18,7 @@ from pathlib import Path
 
 API = 'https://apidatalake.tesouro.gov.br/ords/siconfi/tt/msc_orcamentaria'
 DIR = Path('ingest/cache/receitas')
-VERSAO = 1
+VERSAO = 2
 
 
 def ibge_do_config():
@@ -30,7 +32,7 @@ def baixar(ibge, ano, mes):
     itens, off = [], 0
     while True:
         q = urllib.parse.urlencode({'id_ente': ibge, 'an_referencia': ano, 'me_referencia': mes, 'co_tipo_matriz': 'MSCC',
-                                    'classe_conta': 6, 'id_tv': 'period_change', 'offset': off})
+                                    'classe_conta': 6, 'id_tv': 'ending_balance', 'offset': off})
         for tentativa in range(4):
             try:
                 with urllib.request.urlopen(urllib.request.Request(f'{API}?{q}', headers={'Accept': 'application/json'}), timeout=90) as r:
@@ -48,7 +50,7 @@ def baixar(ibge, ano, mes):
 
 
 def resumir(itens):
-    """{natureza: [realizada, deducoes]} com o sinal contábil já aplicado."""
+    """{natureza: [realizada, deducoes]} acumulados no ano, com o sinal contábil já aplicado."""
     nat = defaultdict(lambda: [0.0, 0.0])
     for x in itens:
         conta, n = str(x.get('conta_contabil') or ''), str(x.get('natureza_receita') or '')
@@ -87,9 +89,9 @@ def main():
                 continue
             total = sum(v[0] for k, v in nat.items() if not k.startswith(('7', '8')))
             ded = sum(v[1] for v in nat.values())
-            arq.write_text(json.dumps({'versao': VERSAO, 'ibge': ibge, 'ano': ano, 'mes': mes, 'fonte': API,
+            arq.write_text(json.dumps({'versao': VERSAO, 'acumulado': True, 'ibge': ibge, 'ano': ano, 'mes': mes, 'fonte': API,
                                        'naturezas': nat}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-            print(f'{ano}-{mes:02d}: {len(nat)} naturezas, receita R$ {total:,.2f}, deduções R$ {ded:,.2f}', flush=True)
+            print(f'{ano}-{mes:02d}: {len(nat)} naturezas, acumulado no ano R$ {total:,.2f}, deduções R$ {ded:,.2f}', flush=True)
 
 
 if __name__ == '__main__':

@@ -75,7 +75,7 @@ export function classificarReceita(natureza: string): { grupo: Grupo; nome: stri
   return null;
 }
 
-interface MesArq { ano: number; mes: number; naturezas: Record<string, [number, number]> }
+interface MesArq { ano: number; mes: number; acumulado?: boolean; naturezas: Record<string, [number, number]> }
 
 const r2 = (v: number) => Math.round(v * 100) / 100;
 
@@ -93,32 +93,60 @@ export function mesesComReceita(ano: number, dir = DIR_RECEITAS): number[] {
     .sort((a, b) => a - b);
 }
 
+type Mapa = Record<string, [number, number]>;
+const VAZIO: Mapa = {};
+
+/** valores de janeiro até o mês (os arquivos guardam o saldo acumulado no ano) */
+function acumulado(ano: number, mes: number, dir: string): Mapa | null {
+  if (mes === 0) return VAZIO;
+  const m = lerMes(ano, mes, dir);
+  return m?.acumulado ? m.naturezas : null; // arquivo da versão antiga (valor do mês): ignorado até ser baixado de novo
+}
+
+/** o que entrou entre o fim do mês `de` (0 = início do ano) e o fim do mês `ate` */
+function diferenca(fim: Mapa, ini: Mapa): Mapa {
+  const out: Mapa = {};
+  for (const k of new Set([...Object.keys(fim), ...Object.keys(ini)])) {
+    const [a, b] = fim[k] ?? [0, 0];
+    const [c, d] = ini[k] ?? [0, 0];
+    out[k] = [a - c, b - d];
+  }
+  return out;
+}
+
 /** Receitas do ano (de janeiro ao último mês entregue) ou de um mês. null quando não há dados. */
 export function lerReceitas(ano: number, mes?: number, dir = DIR_RECEITAS): Receitas | null {
-  const todos = mesesComReceita(ano, dir);
-  const meses = mes ? todos.filter((m) => m === mes) : todos;
-  if (!meses.length) return null;
+  const disponiveis = mesesComReceita(ano, dir).filter((m) => lerMes(ano, m, dir)?.acumulado);
+  if (!disponiveis.length) return null;
+  const ult = mes ?? disponiveis[disponiveis.length - 1];
+  const fim = acumulado(ano, ult, dir);
+  const ini = acumulado(ano, mes ? mes - 1 : 0, dir);
+  if (!fim || !ini) return null;
+  const naturezas = diferenca(fim, ini);
+
   const grupos = new Map<Grupo, Map<string, { valor: number; nota?: string }>>();
-  const mensal = new Map<number, number>();
   let bruto = 0;
   let deducoes = 0;
-  for (const m of meses) {
-    const arq = lerMes(ano, m, dir);
-    if (!arq) continue;
-    let doMes = 0;
-    for (const [nat, [real, ded]] of Object.entries(arq.naturezas)) {
-      const c = classificarReceita(nat);
-      if (!c) continue;
-      bruto += real;
-      deducoes += ded;
-      doMes += real - ded;
-      const g = grupos.get(c.grupo) ?? new Map();
-      const it = g.get(c.nome) ?? { valor: 0, nota: c.nota };
-      it.valor += real;
-      g.set(c.nome, it);
-      grupos.set(c.grupo, g);
-    }
-    mensal.set(m, r2(doMes));
+  for (const [nat, [real, ded]] of Object.entries(naturezas)) {
+    const c = classificarReceita(nat);
+    if (!c) continue;
+    bruto += real;
+    deducoes += ded;
+    const g = grupos.get(c.grupo) ?? new Map();
+    const it = g.get(c.nome) ?? { valor: 0, nota: c.nota };
+    it.valor += real;
+    g.set(c.nome, it);
+    grupos.set(c.grupo, g);
+  }
+  // mês a mês: diferença entre meses seguidos que estejam no Tesouro
+  const mensal: { mes: number; valor: number }[] = [];
+  for (const m of disponiveis.filter((x) => x <= ult && (!mes || x === mes))) {
+    const a = acumulado(ano, m, dir);
+    const b = acumulado(ano, m - 1, dir);
+    if (!a || !b) continue;
+    let v = 0;
+    for (const [nat, [real, ded]] of Object.entries(diferenca(a, b))) if (classificarReceita(nat)) v += real - ded;
+    mensal.push({ mes: m, valor: r2(v) });
   }
   const lista: GrupoReceita[] = [...grupos.entries()]
     .map(([id, itens]) => ({
@@ -134,12 +162,12 @@ export function lerReceitas(ano: number, mes?: number, dir = DIR_RECEITAS): Rece
     .sort((a, b) => b.valor - a.valor);
   return {
     ano,
-    meses,
+    meses: mes ? [mes] : Array.from({ length: ult }, (_, i) => i + 1),
     bruto: r2(bruto),
     deducoes: r2(deducoes),
     total: r2(bruto - deducoes),
     grupos: lista,
-    mensal: meses.map((m) => ({ mes: m, valor: mensal.get(m) ?? 0 })),
+    mensal,
     fonte: FONTE,
   };
 }
