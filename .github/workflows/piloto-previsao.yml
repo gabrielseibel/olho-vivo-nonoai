@@ -1,0 +1,33 @@
+name: Piloto de previsão (TimesFM 2.5)
+on:
+  push:
+    branches: [piloto-previsao]
+permissions:
+  contents: write
+jobs:
+  prever:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dados das três prefeituras
+        run: |
+          mkdir repos
+          for c in nonoai gaurama cordilheira-alta; do git clone -q --depth 1 https://github.com/gabrielseibel/olho-vivo-$c repos/olho-vivo-$c; done
+      - name: Instalar
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "timesfm[torch]==3.0.2"
+      - name: Testar e prever
+        run: |
+          set -o pipefail
+          REPOS=repos python3 previsao/piloto.py 2>&1 | tee previsao/resultado.log
+
+      - name: Guardar o resultado nesta ramificação
+        if: always()
+        run: |
+          mv resultado.json previsao/ 2>/dev/null || true
+          git config user.name "olho-vivo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add previsao
+          git commit -qm "piloto: resultado" && git push -q origin HEAD:piloto-previsao
