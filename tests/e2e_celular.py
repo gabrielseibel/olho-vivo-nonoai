@@ -157,6 +157,24 @@ with sync_playwright() as p:
         pg.locator('details summary', has_text=_g['nome']).first.click()
         expect(pg.locator('details[open]').get_by_text(_g['itens'][0]['nome'], exact=True).first).to_be_visible()
 
+    # O que a lei exige e gasto por área (relatórios fiscais do Tesouro): só no ano inteiro
+    _con = json.load(open(f'public/dados/{_ANOS["padrao"]}/resumo.json')).get('contas')
+    if _con:
+        pg.goto(URL + '/', wait_until='networkidle')
+        if _con['indicadores']:
+            expect(pg.get_by_role('heading', name='O que a lei exige')).to_be_visible(timeout=10000)
+            expect(pg.get_by_text(_con['indicadores'][0]['regra'], exact=True).first).to_be_visible()
+        if _con['areas']:
+            expect(pg.get_by_role('heading', name='Orçamento e gasto por área')).to_be_visible()
+            expect(pg.get_by_text(_con['areas'][0]['nome'], exact=True).first).to_be_visible()
+        if _con['investimentos']:
+            pg.get_by_role('link', name='Obras, máquinas e equipamentos').first.click()
+            pg.wait_for_url('**/gastos/**')
+            conferir('c=obras' in pg.url, f'link de obras não filtrou os gastos: {pg.url}')
+        if _MESES:
+            pg.goto(URL + f'/{_ANOS["padrao"]}/{_MESES[-1]:02d}/', wait_until='networkidle')
+            conferir(pg.get_by_role('heading', name='O que a lei exige').count() == 0, 'as regras da lei apareceram na tela de um mês')
+
     # Navegação pela barra de baixo
     pg.goto(URL + '/', wait_until='networkidle')
     pg.locator('nav[aria-label="Seções"] a', has_text='Gastos').click()
@@ -178,9 +196,15 @@ with sync_playwright() as p:
     # Link compartilhado de um gasto com itens e foto (só quando a fonte traz os itens das compras)
     _compras = json.load(open(f'public/dados/{_ANOS["padrao"]}/compras.json')).get('compras') or {}
     if _compras:
-        pg.goto(URL + '/gastos/?e=2026-8194', wait_until='networkidle')
+        # um gasto ligado a uma compra com itens (de preferência com foto); os dados mudam a cada coleta
+        _ext = json.load(open(f'public/dados/{_ANOS["padrao"]}/extrato.json'))['gastosC']
+        _ic, _in = _ext['chaves'].index('compraId'), _ext['chaves'].index('numero')
+        _cands = [(l[_in], _ext['dic']['compraId'][l[_ic]]) for l in _ext['linhas'] if l[_ic] is not None and _ext['dic']['compraId'][l[_ic]] in _compras]
+        _cands.sort(key=lambda c: not any(len(i) > 5 and i[5] for i in _compras[c[1]]['itens']))
+        _num, _cid = _cands[0]
+        pg.goto(URL + f'/gastos/?e={_ANOS["padrao"]}-{_num}', wait_until='networkidle')
         expect(dialogo.get_by_text('Itens comprados')).to_be_visible(timeout=10000)
-        expect(dialogo.get_by_text('1.000 unidades × R$ 10,40')).to_be_visible()
+        expect(dialogo.get_by_text(_compras[_cid]['itens'][0][0][:40]).first).to_be_visible()
         foto = dialogo.locator('img[alt^="Imagem ilustrativa"]').first
         if foto.count():
             foto.scroll_into_view_if_needed()

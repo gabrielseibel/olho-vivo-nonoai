@@ -11,6 +11,7 @@ import { DIR_SINSOFT, cnpjsPorNome, lerMeta, montarBundleSinsoft } from './sourc
 import { gravarArquivos, idsDosFornecedores, mesesComGastos, paraDataset } from './export';
 import { lerPessoalSinsoft } from './pessoal-sinsoft';
 import { existsSync, readdirSync, rmSync } from 'node:fs';
+import { lerContas } from './contas';
 import { lerReceitas } from './receitas';
 import { gravarAnos } from './anos';
 
@@ -52,6 +53,7 @@ async function main() {
   ds.dadosAte = meta.ate && meta.ate.slice(0, 4) === String(ano) ? meta.ate : null;
   ds.pessoal = lerPessoalSinsoft(ano, undefined, undefined, hojeIso);
   ds.receitas = lerReceitas(ano);
+  ds.contas = lerContas(ano);
   console.log(ds.receitas ? `    receitas: ${ds.receitas.meses.length} meses, R$ ${ds.receitas.total.toLocaleString('pt-BR')}` : '    receitas: sem dados');
   console.log(ds.pessoal ? `    servidores: ${ds.pessoal.servidores.length} pessoas (folha ${ds.pessoal.referencia})` : '    servidores: sem dados');
   if (ds.gastos.length < 100) {

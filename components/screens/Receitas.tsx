@@ -11,6 +11,7 @@ const COR: Record<GrupoReceita['id'], string> = {
   estadual: '#0F8A6A',
   fundeb: '#7A4FC2',
   proprios: '#C2410C',
+  emendas: '#BE185D',
   obras: '#A16207',
   previdencia: '#475569',
   emprestimos: '#9F1239',

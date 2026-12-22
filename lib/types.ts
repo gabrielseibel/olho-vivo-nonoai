@@ -237,7 +237,7 @@ export interface ItemReceita {
   nota?: string;
 }
 export interface GrupoReceita {
-  id: 'federal' | 'estadual' | 'fundeb' | 'proprios' | 'obras' | 'previdencia' | 'emprestimos' | 'outras';
+  id: 'federal' | 'estadual' | 'fundeb' | 'proprios' | 'emendas' | 'obras' | 'previdencia' | 'emprestimos' | 'outras';
   nome: string;
   valor: number;
   itens: ItemReceita[];
@@ -255,6 +255,41 @@ export interface Receitas {
   grupos: GrupoReceita[];
   mensal: { mes: number; valor: number }[];
   fonte: string;
+}
+
+// ---- contas: regras da lei e gasto por área (relatórios fiscais RREO e RGF no Tesouro Nacional) ----
+export interface IndicadorConta {
+  id: 'saude' | 'educacao' | 'fundeb' | 'pessoal';
+  nome: string;
+  /** a regra em uma frase ("Pelo menos 15% dos impostos") */
+  regra: string;
+  /** mínimo a cumprir (saúde, educação, FUNDEB) ou limite máximo (pessoal) */
+  tipo: 'minimo' | 'maximo';
+  pct: number;
+  referencia: number;
+  /** pessoal: limites de alerta e prudencial, antes do máximo */
+  marcas?: number[];
+  valor: number | null;
+  /** "de janeiro a outubro de 2026", "nos 12 meses até junho de 2026" */
+  periodo: string;
+  situacao: 'ok' | 'parcial' | 'atencao' | 'fora';
+  texto: string;
+}
+export interface AreaGasto { nome: string; oficial: string; valor: number; pct: number }
+export interface Contas {
+  ano: number;
+  /** último bimestre do RREO entregue (6 = ano fechado) */
+  bimestre: number | null;
+  indicadores: IndicadorConta[];
+  /** o relatório veio sem os percentuais de saúde e educação */
+  semSaudeEducacao: boolean;
+  /** resultado: arrecadado − empenhado, só no ano fechado */
+  orcamento: { periodo: string; previsto: number; arrecadado: number; empenhado: number; liquidado: number; pago: number; resultado: number | null; restosAPagar: number | null } | null;
+  investimentos: { periodo: string; empenhado: number; liquidado: number; pct: number } | null;
+  areas: AreaGasto[];
+  totalAreas: number;
+  fonte: string;
+  baixadoEm: string;
 }
 
 export interface Dataset {
@@ -276,6 +311,8 @@ export interface Dataset {
   pessoal?: Pessoal | null;
   /** de onde vem o dinheiro (pode faltar em anos sem dados no Tesouro) */
   receitas?: Receitas | null;
+  /** regras da lei, investimentos e gasto por área (só no ano inteiro) */
+  contas?: Contas | null;
   fotos?: Record<string, FotoCredito>;
   pessoalResumo?: PessoalResumo | null;
   /** no resumo.json (primeira tela): quantas empresas há no total, já que só vêm as 5 maiores */

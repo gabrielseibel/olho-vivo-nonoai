@@ -7,6 +7,7 @@ import { brl, brlCurto, dataLonga, diaMes, int, maiuscula, MESES_CURTOS, nomeMes
 import { CATEGORIAS } from '../labels';
 import { useNav } from '../nav';
 import { Barra, Cartao, cx, IconeCategoria, Titulo } from '../ui';
+import { SecaoContas } from './Contas';
 import { SecaoReceitas } from './Receitas';
 
 function Destaque() {
@@ -83,8 +84,8 @@ function MesAMes() {
   const dif = r.mes.anteriorMesmoMes ? (100 * (parcial - r.mes.anteriorMesmoMes)) / r.mes.anteriorMesmoMes : 0;
   return (
     <Cartao className="p-4">
-      <div className="flex items-start justify-between gap-3">
-        <div>
+      <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-1">
+        <div className="min-w-0">
           <p className="text-[14px] font-semibold text-suave">{aprox ? `Em ${nomeMes(r.mes.mes)}, estimado` : r.ano < Number(r.atualizadoEm.slice(0, 4)) ? `Em ${nomeMes(r.mes.mes)} de ${r.ano}` : `Em ${nomeMes(r.mes.mes)}, até o dia ${Number((r.anterior.ate ?? r.ultimoGasto).slice(8, 10))}`}{entregue ? ' (já entregue)' : ''}</p>
           <p className="num mt-0.5 text-[26px] font-extrabold tracking-[-0.02em]">{brl(r.mes.total)}</p>
         </div>
@@ -160,6 +161,8 @@ export function TelaResumo() {
           </ul>
         </Cartao>
       </section>
+
+      <SecaoContas />
 
       <Link aba="gastos" params={{ filtro: 'sem-licitacao' }} className="block rounded-2xl border border-[#F5D58A] bg-atencao-fundo p-4 active:brightness-95">
         <p className="text-[14px] font-semibold text-[#7A3E06]">Compras sem licitação</p>

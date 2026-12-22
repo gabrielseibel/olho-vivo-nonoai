@@ -106,6 +106,12 @@ jobs:
         timeout-minutes: 15
         run: python3 -u scripts/receitas_siconfi.py --anos 2024 2025 2026
 
+      - name: Contas (relatórios fiscais no Tesouro Nacional)
+        if: steps.hoje.outputs.pular != '1'
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python3 -u scripts/contas_siconfi.py --anos 2024 2025 2026
+
       # Com os lançamentos do portal, o ano sai completo; sem eles (portal fora do ar), sai o resumo da API
       # de dados abertos, que é trocado pelo completo na primeira coleta que der certo.
       - name: Montar os dados do site
@@ -118,7 +124,7 @@ jobs:
             fi
           done
 
-      - name: Receitas em todos os anos e meses do site
+      - name: Receitas e contas em todos os anos e meses do site
         if: steps.hoje.outputs.pular != '1'
         continue-on-error: true
         run: npx tsx ingest/aplicar-receitas.ts
