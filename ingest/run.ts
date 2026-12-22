@@ -12,6 +12,7 @@ import { gravarArquivos, idsDosFornecedores, mesesComGastos, paraDataset } from 
 import { lerPessoalSinsoft } from './pessoal-sinsoft';
 import { existsSync, readdirSync, rmSync } from 'node:fs';
 import { lerContas } from './contas';
+import { lerEleitos } from './eleitos';
 import { lerReceitas } from './receitas';
 import { gravarAnos } from './anos';
 
@@ -54,6 +55,7 @@ async function main() {
   ds.pessoal = lerPessoalSinsoft(ano, undefined, undefined, hojeIso);
   ds.receitas = lerReceitas(ano);
   ds.contas = lerContas(ano);
+  ds.eleitos = lerEleitos(ano);
   console.log(ds.receitas ? `    receitas: ${ds.receitas.meses.length} meses, R$ ${ds.receitas.total.toLocaleString('pt-BR')}` : '    receitas: sem dados');
   console.log(ds.pessoal ? `    servidores: ${ds.pessoal.servidores.length} pessoas (folha ${ds.pessoal.referencia})` : '    servidores: sem dados');
   if (ds.gastos.length < 100) {

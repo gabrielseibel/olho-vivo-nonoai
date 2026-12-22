@@ -1,0 +1,171 @@
+{
+ "ano": 2024,
+ "municipio": "Nonoai",
+ "uf": "RS",
+ "codigoTse": "87572",
+ "fonte": "Tribunal Superior Eleitoral (TSE), Repositório de Dados Eleitorais: candidaturas, votação por município e bens declarados de 2024",
+ "baixadoEm": "2026-12-22",
+ "prefeitos": [
+  {
+   "nome": "Adriane Perin de Oliveira",
+   "nomeUrna": "Adriane",
+   "partido": "PP",
+   "numero": "11",
+   "votos": 5025,
+   "eleito": true,
+   "situacao": "Eleito",
+   "bens": 200390.02,
+   "pct": 65.35,
+   "vice": {
+    "nome": "Décimo Pedro Vassoler de Melo",
+    "nomeUrna": "Decimo Melo",
+    "partido": "PL",
+    "bens": 1270000.0
+   },
+   "coligacao": "Nonoai pra você, preparada para todos"
+  },
+  {
+   "nome": "Marcos Antonio Casagrande",
+   "nomeUrna": "Dentista Marcos",
+   "partido": "REPUBLICANOS",
+   "numero": "10",
+   "votos": 1951,
+   "eleito": false,
+   "situacao": "Não eleito",
+   "bens": 900000.0,
+   "pct": 25.37,
+   "vice": {
+    "nome": "Antonio Caresia",
+    "nomeUrna": "Irmão Caresia",
+    "partido": "REPUBLICANOS",
+    "bens": 780.0
+   },
+   "coligacao": ""
+  },
+  {
+   "nome": "Nelso dos Santos",
+   "nomeUrna": "Professor Nelso",
+   "partido": "PT",
+   "numero": "13",
+   "votos": 713,
+   "eleito": false,
+   "situacao": "Não eleito",
+   "bens": 286000.0,
+   "pct": 9.27,
+   "vice": {
+    "nome": "Marino Modesti",
+    "nomeUrna": "Marino",
+    "partido": "PT",
+    "bens": 1406669.62
+   },
+   "coligacao": ""
+  }
+ ],
+ "vereadores": [
+  {
+   "nome": "Luciana Zanovello",
+   "nomeUrna": "Lu Zanovello",
+   "partido": "PP",
+   "numero": "11122",
+   "votos": 608,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 333496.65
+  },
+  {
+   "nome": "Paulo Roberto da Rosa",
+   "nomeUrna": "Paulo Paiakan",
+   "partido": "PP",
+   "numero": "11555",
+   "votos": 542,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 394626.75
+  },
+  {
+   "nome": "Paulo Rodrigues",
+   "nomeUrna": "Paulo Rodrigues",
+   "partido": "PP",
+   "numero": "11222",
+   "votos": 433,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 392504.09
+  },
+  {
+   "nome": "Jildo Nei de Borba",
+   "nomeUrna": "Nei Borba",
+   "partido": "PL",
+   "numero": "22038",
+   "votos": 406,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 425000.0
+  },
+  {
+   "nome": "Jozoe Ribeiro de Melo",
+   "nomeUrna": "Dr Jozoe Melo",
+   "partido": "PL",
+   "numero": "22000",
+   "votos": 365,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 250000.0
+  },
+  {
+   "nome": "Antonia Lindjá Patte",
+   "nomeUrna": "Antonia Patte",
+   "partido": "PP",
+   "numero": "11211",
+   "votos": 355,
+   "eleito": true,
+   "situacao": "Eleito pela média",
+   "bens": 265000.0
+  },
+  {
+   "nome": "Marta Regina Predebon Caresia",
+   "nomeUrna": "Marta Regina",
+   "partido": "PP",
+   "numero": "11600",
+   "votos": 349,
+   "eleito": true,
+   "situacao": "Eleito pela média",
+   "bens": 47920.62
+  },
+  {
+   "nome": "Carlos Gosch",
+   "nomeUrna": "Tilo Gosch",
+   "partido": "PL",
+   "numero": "22344",
+   "votos": 331,
+   "eleito": true,
+   "situacao": "Eleito pela média",
+   "bens": 805000.0
+  },
+  {
+   "nome": "Marcele Casia Cazarotto",
+   "nomeUrna": "Marcele da Radio Sul",
+   "partido": "PDT",
+   "numero": "12333",
+   "votos": 232,
+   "eleito": true,
+   "situacao": "Eleito pela média",
+   "bens": 44000.0
+  }
+ ],
+ "vereadoresPorPartido": [
+  [
+   "PP",
+   5
+  ],
+  [
+   "PL",
+   3
+  ],
+  [
+   "PDT",
+   1
+  ]
+ ],
+ "candidatosVereador": 53
+}

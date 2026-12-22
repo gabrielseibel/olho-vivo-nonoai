@@ -8,6 +8,7 @@ import { CATEGORIAS } from '../labels';
 import { useNav } from '../nav';
 import { Barra, Cartao, cx, IconeCategoria, Titulo } from '../ui';
 import { SecaoContas } from './Contas';
+import { SecaoEleitos } from './Eleitos';
 import { SecaoReceitas } from './Receitas';
 
 function Destaque() {
@@ -216,6 +217,8 @@ export function TelaResumo() {
         </span>
         <ChevronRight size={20} className="shrink-0 text-suave" aria-hidden />
       </Link>
+
+      <SecaoEleitos />
 
       <section aria-labelledby="ultimos">
         <Titulo id="ultimos" acao={<Link aba="gastos" className="text-[14px] font-semibold text-marca">Ver extrato</Link>}>Últimos gastos</Titulo>

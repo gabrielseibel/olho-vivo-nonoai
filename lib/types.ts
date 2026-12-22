@@ -292,6 +292,31 @@ export interface Contas {
   baixadoEm: string;
 }
 
+// ---- eleitos na última eleição municipal (TSE) ----
+export interface Candidato {
+  nome: string;
+  nomeUrna: string;
+  partido: string;
+  numero: string;
+  votos: number;
+  eleito: boolean;
+  situacao: string;
+  /** total de bens declarados ao TSE no registro da candidatura */
+  bens: number;
+  pct?: number;
+  coligacao?: string;
+  vice?: { nome: string; nomeUrna: string; partido: string; bens: number } | null;
+}
+export interface Eleitos {
+  ano: number;
+  mandato: [number, number];
+  fonte: string;
+  prefeitos: Candidato[];
+  vereadores: Candidato[];
+  vereadoresPorPartido: [string, number][];
+  candidatosVereador: number;
+}
+
 export interface Dataset {
   geradoEm: string;
   /** até quando vão os dados na fonte (ex.: "Base de dados atualizada até" do portal) */
@@ -313,6 +338,8 @@ export interface Dataset {
   receitas?: Receitas | null;
   /** regras da lei, investimentos e gasto por área (só no ano inteiro) */
   contas?: Contas | null;
+  /** prefeito, vice e vereadores da eleição cujo mandato inclui o ano (só no ano inteiro) */
+  eleitos?: Eleitos | null;
   fotos?: Record<string, FotoCredito>;
   pessoalResumo?: PessoalResumo | null;
   /** no resumo.json (primeira tela): quantas empresas há no total, já que só vêm as 5 maiores */

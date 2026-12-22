@@ -175,6 +175,21 @@ with sync_playwright() as p:
             pg.goto(URL + f'/{_ANOS["padrao"]}/{_MESES[-1]:02d}/', wait_until='networkidle')
             conferir(pg.get_by_role('heading', name='O que a lei exige').count() == 0, 'as regras da lei apareceram na tela de um mês')
 
+    # Quem foi eleito (TSE): prefeito, vice e vereadores, só no ano inteiro
+    _ele = json.load(open(f'public/dados/{_ANOS["padrao"]}/resumo.json')).get('eleitos')
+    if _ele:
+        pg.goto(URL + '/', wait_until='networkidle')
+        expect(pg.get_by_role('heading', name='Quem foi eleito')).to_be_visible(timeout=10000)
+        _pref = next(p for p in _ele['prefeitos'] if p['eleito'])
+        expect(pg.get_by_text(_pref['nomeUrna'], exact=True).first).to_be_visible()
+        if len(_ele['vereadores']) > 5:
+            _ult = _ele['vereadores'][-1]['nomeUrna']
+            pg.get_by_text(f'Ver os outros {len(_ele["vereadores"]) - 5}').click()
+            expect(pg.get_by_text(_ult).first).to_be_visible()
+        if _MESES:
+            pg.goto(URL + f'/{_ANOS["padrao"]}/{_MESES[-1]:02d}/', wait_until='networkidle')
+            conferir(pg.get_by_role('heading', name='Quem foi eleito').count() == 0, 'os eleitos apareceram na tela de um mês')
+
     # Navegação pela barra de baixo
     pg.goto(URL + '/', wait_until='networkidle')
     pg.locator('nav[aria-label="Seções"] a', has_text='Gastos').click()
