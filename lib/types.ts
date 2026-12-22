@@ -128,7 +128,12 @@ export interface Resumo {
   transferido: number;
   qtd: number;
   porHabitante: number;
-  anterior: { ano: number; mesmoPeriodo: number; variacaoPct: number; total: number; mensal: boolean };
+  anterior: {
+    ano: number; mesmoPeriodo: number; variacaoPct: number; total: number; mensal: boolean;
+    /** quando os dois anos vêm de fontes diferentes, a comparação (aqui, em `mes` e em `porMes`) usa só o que já foi
+     *  entregue (liquidado), pela mesma fonte e até o mesmo dia (`ate`, AAAA-MM-DD) nos dois anos */
+    base?: 'entregue'; atual?: number; ate?: string;
+  };
   mes: { mes: number; total: number; anteriorMesmoMes: number };
   porMes: { mes: number; atual: number; anterior: number }[];
   porCategoria: { categoria: Categoria; valor: number; pct: number; qtd: number }[];

@@ -12,7 +12,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Categoria, Qualidade, TipoCredor } from '../../lib/types';
-import type { Bundle, CnpjInfo, Contrato, Diaria, Empenho, Fornecedor, Item, Licitacao } from '../types';
+import type { Bundle, CnpjInfo, ComparacaoEntregue, Contrato, Diaria, Empenho, Fornecedor, Item, Licitacao } from '../types';
 import { categorizar, itemComparavel } from '../categorize';
 import { centavos, hashCurto, limparDescricao, nomeEmpresa, ocultarPacientes, onlyDigits, semAcento } from '../normalize';
 import { detectarAlertas } from '../rules';
@@ -235,6 +235,30 @@ export function mensalDoAno(ano: number, dir = DIR_SINSOFT) {
   return { mensal: porMes.map((m) => ({ ...m, valor: centavos(m.valor) })), total: centavos(total) };
 }
 
+/**
+ * Comparação justa com o ano anterior quando as fontes são diferentes. O ano com lançamentos do portal soma tudo o que
+ * foi empenhado (inclusive o que ainda não foi entregue), na data do empenho; o ano que só tem a API soma na data da
+ * liquidação. Aí os dois anos são comparados pela API: valor liquidado, até o mesmo dia do ano.
+ */
+export function compararEntregue(ano: number, hoje: string, dir = DIR_SINSOFT): ComparacaoEntregue | null {
+  const tem = (a: number, arq: string) => existsSync(join(dir, String(a), arq));
+  if (!tem(ano, 'movimento.json') || !tem(ano, 'api.json') || tem(ano - 1, 'movimento.json') || !tem(ano - 1, 'api.json')) return null;
+  const liquidacoes = (a: number) => lerApiComoMovimento(a, dir).filter((x) => x.liquidado && x.data?.startsWith(String(a)));
+  const doAno = liquidacoes(ano);
+  const doAnterior = liquidacoes(ano - 1);
+  if (!doAno.length || !doAnterior.length) return null;
+  const ultima = (datas: (string | null)[]) => datas.filter((d) => d?.startsWith(String(ano))).sort().at(-1)!;
+  // último dia presente nas duas coletas do ano (se uma delas atrasar, o corte recua junto)
+  const ate = ano < Number(hoje.slice(0, 4)) ? `${ano}-12-31`
+    : [ultima(doAno.map((x) => x.data)), ultima(lerMovimento(ano, dir).map((x) => x.data))].sort()[0];
+  const somar = (ls: Lanc[], fim: string) => {
+    const m = Array<number>(12).fill(0);
+    for (const x of ls) if (x.data!.slice(5) <= fim) m[Number(x.data!.slice(5, 7)) - 1] += x.liquidado;
+    return m.map(centavos);
+  };
+  return { ate, atual: somar(doAno, ate.slice(5)), anterior: somar(doAnterior, ate.slice(5)), anteriorInteiro: somar(doAnterior, '12-31') };
+}
+
 export function montarBundleSinsoft(e: EntradaSinsoft): Bundle {
   const dir = e.dir ?? DIR_SINSOFT;
   const pasta = join(dir, String(e.ano));
@@ -402,6 +426,7 @@ export function montarBundleSinsoft(e: EntradaSinsoft): Bundle {
     diarias,
     alertas,
     historicoAnterior: anterior.mensal,
+    comparacaoEntregue: compararEntregue(e.ano, e.hoje, dir),
     anteriorTotal: anterior.total,
     qualidade,
   };

@@ -170,6 +170,11 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
   const fracao = Math.min(1, diaAtual / diasNoMes);
   const mesmoPeriodo = doMes ? antMes(doMes) * fracao
     : Array.from({ length: mesAtual - 1 }, (_, i) => antMes(i + 1)).reduce((a, c) => a + c, 0) + antMes(mesAtual) * fracao;
+  // fontes diferentes nos dois anos: compara só o que já foi entregue, até o mesmo dia
+  const ce = b.comparacaoEntregue ?? null;
+  const mesCorte = ce ? mesDe(ce.ate) : 0;
+  const somaCe = (v: number[]) => (doMes ? v[doMes - 1] : v.reduce((a, c) => a + c, 0));
+  const mesCe = doMes ?? mesCorte;
   const cats = new Map<F.Categoria, { valor: number; qtd: number }>();
   for (const g of gastos) {
     const c = cats.get(g.categoria) ?? { valor: 0, qtd: 0 };
@@ -190,15 +195,24 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
     transferido: r2(gastos.reduce((s, g) => s + g.transferido, 0)),
     qtd: gastos.length,
     porHabitante: r2(total / MUNICIPIO.populacao),
-    anterior: {
+    anterior: ce ? {
+      ano: ano - 1,
+      mesmoPeriodo: r2(somaCe(ce.anterior)),
+      variacaoPct: somaCe(ce.anterior) ? r1((100 * (somaCe(ce.atual) - somaCe(ce.anterior))) / somaCe(ce.anterior)) : 0,
+      total: r2(somaCe(ce.anteriorInteiro)),
+      mensal: true,
+      base: 'entregue',
+      atual: r2(somaCe(ce.atual)),
+      ate: ce.ate,
+    } : {
       ano: ano - 1,
       mesmoPeriodo: r2(mesmoPeriodo),
       variacaoPct: mesmoPeriodo ? r1((100 * (total - mesmoPeriodo)) / mesmoPeriodo) : 0,
       total: r2(doMes ? antMes(doMes) : b.anteriorTotal || anterior.reduce((s, h) => s + h.valor, 0)),
       mensal: anterior.some((h) => h.valor > 0),
     },
-    mes: { mes: mesAtual, total: r2(porMesAtual[mesAtual - 1]), anteriorMesmoMes: r2(antMes(mesAtual) * fracao) },
-    porMes: porMesAtual.map((v, i) => ({ mes: i + 1, atual: r2(v), anterior: r2(antMes(i + 1)) })).filter((m) => (doMes ? m.mes === doMes : m.mes <= mesAtual)),
+    mes: ce ? { mes: mesCe, total: ce.atual[mesCe - 1], anteriorMesmoMes: ce.anterior[mesCe - 1] } : { mes: mesAtual, total: r2(porMesAtual[mesAtual - 1]), anteriorMesmoMes: r2(antMes(mesAtual) * fracao) },
+    porMes: ce ? ce.atual.map((v, i) => ({ mes: i + 1, atual: v, anterior: ce.anteriorInteiro[i] })).filter((m) => (doMes ? m.mes === doMes : m.mes <= mesCorte)) : porMesAtual.map((v, i) => ({ mes: i + 1, atual: r2(v), anterior: r2(antMes(i + 1)) })).filter((m) => (doMes ? m.mes === doMes : m.mes <= mesAtual)),
     porCategoria: [...cats.entries()]
       .map(([categoria, c]) => ({ categoria, valor: r2(c.valor), qtd: c.qtd, pct: r1((100 * c.valor) / total) }))
       .sort((a, c) => c.valor - a.valor),

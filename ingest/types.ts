@@ -220,6 +220,15 @@ export interface Bundle {
   diarias: Diaria[];
   alertas: Alerta[];
   historicoAnterior: { mes: number; valor: number }[]; // totais mensais do ano anterior
+  /** valores liquidados por mês nos dois anos, na mesma fonte e até o mesmo dia (só quando os empenhos não são comparáveis) */
+  comparacaoEntregue?: ComparacaoEntregue | null;
   anteriorTotal: number;                                // total empenhado no ano anterior
   qualidade: import('../lib/types').Qualidade;
+}
+
+export interface ComparacaoEntregue {
+  ate: string;                 // AAAA-MM-DD do ano atual; o ano anterior é cortado no mesmo dia e mês
+  atual: number[];             // 12 meses
+  anterior: number[];          // 12 meses, cortado em `ate`
+  anteriorInteiro: number[];   // 12 meses, sem corte
 }

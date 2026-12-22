@@ -15,6 +15,7 @@ function Destaque() {
   const sobe = r.anterior.variacaoPct >= 0;
   const mes = r.periodo?.mes ?? null;
   const completo = mes ? !!r.periodo?.fechado : r.ano < Number(r.atualizadoEm.slice(0, 4));
+  const entregue = r.anterior.base === 'entregue';
   const comparado = mes ? `${nomeMes(mes)} de ${r.anterior.ano}` : String(r.anterior.ano);
   const [inteiro, resto] = (r.total >= 1e6 ? (r.total / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) : int(r.total)).split(',');
   return (
@@ -32,8 +33,14 @@ function Destaque() {
       <p className="num mt-1.5 text-[14px] text-white/70">{brl(r.total)} em {int(r.qtd)} gastos</p>
       {!aprox && r.anterior.mesmoPeriodo > 0 && (
         <p className="mt-4 inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13.5px] font-semibold" style={{ background: 'rgba(255,255,255,.13)' }}>
-          {sobe ? <TrendingUp size={16} aria-hidden /> : <TrendingDown size={16} aria-hidden />}
-          {sobe ? '+' : ''}{pct(r.anterior.variacaoPct)} {completo ? 'que em' : 'que no mesmo período de'} {comparado}
+          {sobe ? <TrendingUp size={16} className="shrink-0" aria-hidden /> : <TrendingDown size={16} className="shrink-0" aria-hidden />}
+          {entregue ? <span>Gasto entregue: {sobe ? '+' : ''}{pct(r.anterior.variacaoPct)} {completo ? 'sobre' : 'sobre o mesmo período de'} {comparado}</span>
+            : <>{sobe ? '+' : ''}{pct(r.anterior.variacaoPct)} {completo ? 'que em' : 'que no mesmo período de'} {comparado}</>}
+        </p>
+      )}
+      {!aprox && entregue && r.anterior.mesmoPeriodo > 0 && (
+        <p className="num mt-2 text-[12.5px] leading-snug text-white/70">
+          Entregue{completo ? '' : ` até ${diaMes(r.anterior.ate!)}`}: {brlCurto(r.anterior.atual!)} em {r.ano} e {brlCurto(r.anterior.mesmoPeriodo)} em {r.anterior.ano}. O valor reservado não é comparado porque os dados de {r.anterior.ano} seguem outro critério.
         </p>
       )}
       {aprox && r.anterior.total > 0 && (
@@ -69,6 +76,7 @@ function Destaque() {
 
 function MesAMes() {
   const { resumo: r, qualidade: q } = useDados();
+  const entregue = r.anterior.base === 'entregue';
   const aprox = q.datas === 'aproximadas';
   const max = Math.max(...r.porMes.flatMap((m) => [m.atual, m.anterior]));
   const parcial = r.mes.total;
@@ -77,7 +85,7 @@ function MesAMes() {
     <Cartao className="p-4">
       <div className="flex items-start justify-between gap-3">
         <div>
-          <p className="text-[14px] font-semibold text-suave">{aprox ? `Em ${nomeMes(r.mes.mes)}, estimado` : r.ano < Number(r.atualizadoEm.slice(0, 4)) ? `Em ${nomeMes(r.mes.mes)} de ${r.ano}` : `Em ${nomeMes(r.mes.mes)}, até o dia ${Number(r.ultimoGasto.slice(8, 10))}`}</p>
+          <p className="text-[14px] font-semibold text-suave">{aprox ? `Em ${nomeMes(r.mes.mes)}, estimado` : r.ano < Number(r.atualizadoEm.slice(0, 4)) ? `Em ${nomeMes(r.mes.mes)} de ${r.ano}` : `Em ${nomeMes(r.mes.mes)}, até o dia ${Number((r.anterior.ate ?? r.ultimoGasto).slice(8, 10))}`}{entregue ? ' (já entregue)' : ''}</p>
           <p className="num mt-0.5 text-[26px] font-extrabold tracking-[-0.02em]">{brl(r.mes.total)}</p>
         </div>
         {!aprox && r.mes.anteriorMesmoMes > 0 && (
@@ -102,6 +110,7 @@ function MesAMes() {
         {r.anterior.mensal && <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-slate-200" />{r.anterior.ano}</span>}
         <span>{aprox && q.notaDatas ? q.notaDatas : aprox
           ? `Meses estimados pela numeração dos empenhos e pelas datas das licitações${q.erroP90Dias != null ? ` (em teste, 9 de cada 10 datas ficaram a até ${q.erroP90Dias} ${q.erroP90Dias === 1 ? 'dia' : 'dias'} da real)` : ''}. Janeiro concentra reservas feitas para o ano inteiro, como energia e contratos.`
+          : entregue ? `Valores já entregues (liquidados) nos dois anos, com ${r.anterior.ano} inteiro em cinza. Dezembro costuma subir por causa do 13º salário.`
           : 'Dezembro costuma subir por causa do 13º salário.'}</span>
       </div>
     </Cartao>

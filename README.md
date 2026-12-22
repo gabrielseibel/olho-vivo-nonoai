@@ -37,6 +37,10 @@ várias páginas são paginadas por postback.
 | Informações dos servidores | Folha publicada em PDF (o coletor baixa os arquivos; a leitura do PDF para a aba Salários ainda falta). |
 | API de dados abertos (`solucoes.sinsoft.com.br`) | Pagamentos por empenho. Usada nos anos anteriores, em que as páginas de despesa do portal dão erro: aí o site mostra valores e datas de liquidação, sem secretaria nem descrição. |
 
+**Comparação com o ano anterior.** 2024 e 2025 só têm a API, que soma cada despesa na data da liquidação; 2026 soma os
+empenhos (inclusive o que ainda não foi entregue). Para não misturar os critérios, o selo, o gráfico mensal e as páginas
+de mês de 2026 comparam só o valor **liquidado**, pela API nos dois anos e até o mesmo dia (`compararEntregue`).
+
 O portal **não** traz o CNPJ do credor nem uma descrição do empenho (o histórico é o nome do credor). O site
 descreve cada gasto pelo objeto da licitação ligada ou, sem ela, pelo tipo de despesa e o programa/atividade.
 Credor sem CNPJ conhecido e sem sinal de empresa no nome aparece como "Pessoa física".
