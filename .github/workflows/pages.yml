@@ -114,6 +114,15 @@ jobs:
 
       # Com os lançamentos do portal, o ano sai completo; sem eles (portal fora do ar), sai o resumo da API
       # de dados abertos, que é trocado pelo completo na primeira coleta que der certo.
+      - name: Emendas, votações e educação (Portal da Transparência, Câmara, Senado e SIOPE)
+        if: steps.hoje.outputs.pular != '1'
+        continue-on-error: true
+        timeout-minutes: 30
+        run: |
+          python3 -u scripts/emendas_cgu.py || echo "emendas: Portal da Transparência não respondeu, ficam as já baixadas"
+          timeout 1200 python3 -u scripts/camara_votacoes.py --anos $(( $(date +%Y) - 1 )) $(date +%Y) || echo "votações: Câmara não respondeu, ficam as já baixadas"
+          timeout 300 python3 -u scripts/siope_fnde.py --anos 2024 2025 2026 || echo "SIOPE: FNDE não respondeu, ficam os já baixados"
+
       - name: Montar os dados do site
         if: steps.hoje.outputs.pular != '1'
         run: |

@@ -1,0 +1,931 @@
+{
+ "versao": 1,
+ "ano": 2026,
+ "fonte": "Câmara dos Deputados (dados abertos: deputados e votações do Plenário) e Senado Federal (senadores em exercício)",
+ "baixadoEm": "2026-12-22",
+ "votacoesPlenario": 174,
+ "parlamentares": {
+  "AFONSO HAMM": {
+   "cargo": "deputado",
+   "id": 136811,
+   "nome": "Afonso Hamm",
+   "partido": "PP",
+   "uf": "RS",
+   "votou": 132,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "AFONSO MOTTA": {
+   "cargo": "deputado",
+   "id": 178835,
+   "nome": "Afonso Motta",
+   "partido": "PDT",
+   "uf": "RS",
+   "votou": 142,
+   "ultimos": [
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 298; Não: 154; Abstenção: 2; Total: 454.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "ALCEU MOREIRA": {
+   "cargo": "deputado",
+   "id": 160559,
+   "nome": "Alceu Moreira",
+   "partido": "MDB",
+   "uf": "RS",
+   "votou": 173,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "ALEXANDRE LINDENMEYER": {
+   "cargo": "deputado",
+   "id": 220554,
+   "nome": "Alexandre Lindenmeyer",
+   "partido": "PT",
+   "uf": "RS",
+   "votou": 137,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-15",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento. Sim: 252; Não: 167; Abstenção: 2; Total: 421.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-15",
+     "voto": "Sim",
+     "votacao": "Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "ANY ORTIZ": {
+   "cargo": "deputado",
+   "id": 220549,
+   "nome": "Any Ortiz",
+   "partido": "CIDADANIA",
+   "uf": "RS",
+   "votou": 155,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento. Sim: 79; Não: 240; Total: 319.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "BIBO NUNES": {
+   "cargo": "deputado",
+   "id": 204388,
+   "nome": "Bibo Nunes",
+   "partido": "PL",
+   "uf": "RS",
+   "votou": 155,
+   "ultimos": [
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 79; Não: 240; Total: 319.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "CARLOS GOMES": {
+   "cargo": "deputado",
+   "id": 178962,
+   "nome": "Carlos Gomes",
+   "partido": "REPUBLICANOS",
+   "uf": "RS",
+   "votou": 149,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "CAROLINE DE TONI": {
+   "cargo": "deputado",
+   "id": 204369,
+   "nome": "Caroline de Toni",
+   "partido": "PL",
+   "uf": "SC",
+   "votou": 104,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 79; Não: 240; Total: 319.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "COBALCHINI": {
+   "cargo": "deputado",
+   "id": 98148,
+   "nome": "Cobalchini",
+   "partido": "MDB",
+   "uf": "SC",
+   "votou": 129,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "COVATTI FILHO": {
+   "cargo": "deputado",
+   "id": 178963,
+   "nome": "Covatti Filho",
+   "partido": "PP",
+   "uf": "RS",
+   "votou": 98,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 298; Não: 154; Abstenção: 2; Total: 454.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-15",
+     "voto": "Sim",
+     "votacao": "Aprovado o Requerimento. Sim: 252; Não: 167; Abstenção: 2; Total: 421.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-15",
+     "voto": "Não",
+     "votacao": "Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "DANIEL TRZECIAK": {
+   "cargo": "deputado",
+   "id": 204409,
+   "nome": "Daniel Trzeciak",
+   "partido": "PSDB",
+   "uf": "RS",
+   "votou": 153,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "DANRLEI DE DEUS HINTERHOLZ": {
+   "cargo": "deputado",
+   "id": 160552,
+   "nome": "Danrlei de Deus Hinterholz",
+   "partido": "PSD",
+   "uf": "RS",
+   "votou": 103,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-15",
+     "voto": "Não",
+     "votacao": "Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-15",
+     "voto": "Sim",
+     "votacao": "Rejeitada a Emenda de Plenário n. 8. Sim: 115; Não: 161; Total: 276.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-15",
+     "voto": "Sim",
+     "votacao": "Rejeitadas as Emendas de Plenário ao Substitutivo. Sim: 102; Não: 326; Total: 428.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "ESPERIDIAO AMIN": {
+   "cargo": "senador",
+   "id": "22",
+   "nome": "Esperidião Amin",
+   "partido": "PP",
+   "uf": "SC"
+  },
+  "FILIPE BARROS": {
+   "cargo": "deputado",
+   "id": 204411,
+   "nome": "Filipe Barros",
+   "partido": "PL",
+   "uf": "PR",
+   "votou": 125,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "GEOVANIA DE SA": {
+   "cargo": "deputado",
+   "id": 178966,
+   "nome": "Geovania de Sá",
+   "partido": "PSDB",
+   "uf": "SC",
+   "votou": 148,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "GIOVANI CHERINI": {
+   "cargo": "deputado",
+   "id": 160673,
+   "nome": "Giovani Cherini",
+   "partido": "PL",
+   "uf": "RS",
+   "votou": 151,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-15",
+     "voto": "Não",
+     "votacao": "Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "HAMILTON MOURAO": {
+   "cargo": "senador",
+   "id": "6341",
+   "nome": "Hamilton Mourão",
+   "partido": "REPUBLICANOS",
+   "uf": "RS"
+  },
+  "HEITOR SCHUCH": {
+   "cargo": "deputado",
+   "id": 178964,
+   "nome": "Heitor Schuch",
+   "partido": "PSB",
+   "uf": "RS",
+   "votou": 114,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Abstenção",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "IVETE DA SILVEIRA": {
+   "cargo": "senador",
+   "id": "6010",
+   "nome": "Ivete da Silveira",
+   "partido": "MDB",
+   "uf": "SC"
+  },
+  "JORGE SEIF": {
+   "cargo": "senador",
+   "id": "6342",
+   "nome": "Jorge Seif",
+   "partido": "PL",
+   "uf": "SC"
+  },
+  "LUIS CARLOS HEINZE": {
+   "cargo": "senador",
+   "id": "1186",
+   "nome": "Luis Carlos Heinze",
+   "partido": "PP",
+   "uf": "RS"
+  },
+  "LUIZ CARLOS BUSATO": {
+   "cargo": "deputado",
+   "id": 141485,
+   "nome": "Luiz Carlos Busato",
+   "partido": "UNIÃO",
+   "uf": "RS",
+   "votou": 164,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "MARCON": {
+   "cargo": "deputado",
+   "id": 160535,
+   "nome": "Marcon",
+   "partido": "PT",
+   "uf": "RS",
+   "votou": 155,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "OSMAR TERRA": {
+   "cargo": "deputado",
+   "id": 73692,
+   "nome": "Osmar Terra",
+   "partido": "MDB",
+   "uf": "RS",
+   "votou": 143,
+   "ultimos": [
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 298; Não: 154; Abstenção: 2; Total: 454.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-15",
+     "voto": "Sim",
+     "votacao": "Aprovado o Requerimento. Sim: 252; Não: 167; Abstenção: 2; Total: 421.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "PAULO PAIM": {
+   "cargo": "senador",
+   "id": "825",
+   "nome": "Paulo Paim",
+   "partido": "PT",
+   "uf": "RS"
+  },
+  "PEDRO UCZAI": {
+   "cargo": "deputado",
+   "id": 160604,
+   "nome": "Pedro Uczai",
+   "partido": "PT",
+   "uf": "SC",
+   "votou": 152,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "POMPEO DE MATTOS": {
+   "cargo": "deputado",
+   "id": 73486,
+   "nome": "Pompeo de Mattos",
+   "partido": "PDT",
+   "uf": "RS",
+   "votou": 157,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "SANDERSON": {
+   "cargo": "deputado",
+   "id": 204416,
+   "nome": "Sanderson",
+   "partido": "PL",
+   "uf": "RS",
+   "votou": 164,
+   "ultimos": [
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 400; Não: 13; Abstenção: 1; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-21",
+     "voto": "Sim",
+     "votacao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+     "proposicao": ""
+    },
+    {
+     "data": "2026-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398.",
+     "proposicao": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,931 @@
+{
+ "versao": 1,
+ "ano": 2025,
+ "fonte": "Câmara dos Deputados (dados abertos: deputados e votações do Plenário) e Senado Federal (senadores em exercício)",
+ "baixadoEm": "2026-12-22",
+ "votacoesPlenario": 429,
+ "parlamentares": {
+  "AFONSO HAMM": {
+   "cargo": "deputado",
+   "id": 136811,
+   "nome": "Afonso Hamm",
+   "partido": "PP",
+   "uf": "RS",
+   "votou": 335,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "AFONSO MOTTA": {
+   "cargo": "deputado",
+   "id": 178835,
+   "nome": "Afonso Motta",
+   "partido": "PDT",
+   "uf": "RS",
+   "votou": 364,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Sim",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Suprimido o texto. Sim: 221; Não: 242; Abstenção: 2; Total: 465.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "ALCEU MOREIRA": {
+   "cargo": "deputado",
+   "id": 160559,
+   "nome": "Alceu Moreira",
+   "partido": "MDB",
+   "uf": "RS",
+   "votou": 379,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "ALEXANDRE LINDENMEYER": {
+   "cargo": "deputado",
+   "id": 220554,
+   "nome": "Alexandre Lindenmeyer",
+   "partido": "PT",
+   "uf": "RS",
+   "votou": 310,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Sim",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Suprimido o texto. Sim: 221; Não: 242; Abstenção: 2; Total: 465.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "ANY ORTIZ": {
+   "cargo": "deputado",
+   "id": 220549,
+   "nome": "Any Ortiz",
+   "partido": "CIDADANIA",
+   "uf": "RS",
+   "votou": 397,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Suprimido o texto. Sim: 221; Não: 242; Abstenção: 2; Total: 465.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "BIBO NUNES": {
+   "cargo": "deputado",
+   "id": 204388,
+   "nome": "Bibo Nunes",
+   "partido": "PL",
+   "uf": "RS",
+   "votou": 405,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "CARLOS GOMES": {
+   "cargo": "deputado",
+   "id": 178962,
+   "nome": "Carlos Gomes",
+   "partido": "REPUBLICANOS",
+   "uf": "RS",
+   "votou": 6,
+   "ultimos": [
+    {
+     "data": "2025-11-12",
+     "voto": "Não",
+     "votacao": "Rejeitada a Emenda de Plenário nº 6. Sim: 148; Não: 215; Total: 363.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-11-12",
+     "voto": "Sim",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 18, de 2021, adotada pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 348; Não: 100; Abstenção: 1; Total: 449.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-11-12",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento de Urgência (Art. 155 do RICD). Sim: 72; Não: 350; Abstenção: 4; Total: 426.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-11-12",
+     "voto": "Sim",
+     "votacao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 300; Não: 114; Total: 414.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-11-12",
+     "voto": "Sim",
+     "votacao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 323; Não: 86; Total: 409.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "CAROLINE DE TONI": {
+   "cargo": "deputado",
+   "id": 204369,
+   "nome": "Caroline de Toni",
+   "partido": "PL",
+   "uf": "SC",
+   "votou": 309,
+   "ultimos": [
+    {
+     "data": "2025-11-05",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 274; Não: 101; Total: 375.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-11-05",
+     "voto": "Sim",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 4.357, de 2023, adotada pelo relator da Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural, ressalvados os destaques. Sim: 287; Não: 113; Total: 400.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-11-05",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento. Sim: 100; Não: 259; Abstenção: 1; Total: 360.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-11-05",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 294; Total: 408.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-11-05",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento. Sim: 120; Não: 295; Total: 415.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "COBALCHINI": {
+   "cargo": "deputado",
+   "id": 98148,
+   "nome": "Cobalchini",
+   "partido": "MDB",
+   "uf": "SC",
+   "votou": 355,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Suprimido o texto. Sim: 221; Não: 242; Abstenção: 2; Total: 465.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "COVATTI FILHO": {
+   "cargo": "deputado",
+   "id": 178963,
+   "nome": "Covatti Filho",
+   "partido": "PP",
+   "uf": "RS",
+   "votou": 321,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Suprimido o texto. Sim: 221; Não: 242; Abstenção: 2; Total: 465.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Suprimido o texto. Sim: 15; Não: 334; Total: 349.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "DANIEL TRZECIAK": {
+   "cargo": "deputado",
+   "id": 204409,
+   "nome": "Daniel Trzeciak",
+   "partido": "PSDB",
+   "uf": "RS",
+   "votou": 364,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "DANRLEI DE DEUS HINTERHOLZ": {
+   "cargo": "deputado",
+   "id": 160552,
+   "nome": "Danrlei de Deus Hinterholz",
+   "partido": "PSD",
+   "uf": "RS",
+   "votou": 302,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Suprimido o texto. Sim: 221; Não: 242; Abstenção: 2; Total: 465.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Suprimido o texto. Sim: 15; Não: 334; Total: 349.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "ESPERIDIAO AMIN": {
+   "cargo": "senador",
+   "id": "22",
+   "nome": "Esperidião Amin",
+   "partido": "PP",
+   "uf": "SC"
+  },
+  "FILIPE BARROS": {
+   "cargo": "deputado",
+   "id": 204411,
+   "nome": "Filipe Barros",
+   "partido": "PL",
+   "uf": "PR",
+   "votou": 278,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Obstrução",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "GEOVANIA DE SA": {
+   "cargo": "deputado",
+   "id": 178966,
+   "nome": "Geovania de Sá",
+   "partido": "PSDB",
+   "uf": "SC",
+   "votou": 358,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Suprimido o texto. Sim: 221; Não: 242; Abstenção: 2; Total: 465.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "GIOVANI CHERINI": {
+   "cargo": "deputado",
+   "id": 160673,
+   "nome": "Giovani Cherini",
+   "partido": "PL",
+   "uf": "RS",
+   "votou": 367,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Obstrução",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Obstrução",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "HAMILTON MOURAO": {
+   "cargo": "senador",
+   "id": "6341",
+   "nome": "Hamilton Mourão",
+   "partido": "REPUBLICANOS",
+   "uf": "RS"
+  },
+  "HEITOR SCHUCH": {
+   "cargo": "deputado",
+   "id": 178964,
+   "nome": "Heitor Schuch",
+   "partido": "PSB",
+   "uf": "RS",
+   "votou": 223,
+   "ultimos": [
+    {
+     "data": "2025-12-11",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Parecer da Comissão de Constituição e Justiça e de Cidadania à Representação nº 2, de 2025, que conclui pela procedência da representação e pela perda do mandato da Dep. Carla Zambelli. Sim: 227; Não: 170; Abstenção: 10; Total: ",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-10",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento. Sim: 151; Não: 236; Abstenção: 3; Total: 390.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-10",
+     "voto": "Sim",
+     "votacao": "Aprovada a Emenda de Plenário nº 1. Sim: 318; Não: 141; Abstenção: 3; Total: 462.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-10",
+     "voto": "Sim",
+     "votacao": "Aprovada a Preferência. Sim: 226; Não: 220; Abstenção: 3; Total: 449.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-10",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento. Sim: 242; Não: 181; Abstenção: 1; Total: 424.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "IVETE DA SILVEIRA": {
+   "cargo": "senador",
+   "id": "6010",
+   "nome": "Ivete da Silveira",
+   "partido": "MDB",
+   "uf": "SC"
+  },
+  "JORGE SEIF": {
+   "cargo": "senador",
+   "id": "6342",
+   "nome": "Jorge Seif",
+   "partido": "PL",
+   "uf": "SC"
+  },
+  "LUIS CARLOS HEINZE": {
+   "cargo": "senador",
+   "id": "1186",
+   "nome": "Luis Carlos Heinze",
+   "partido": "PP",
+   "uf": "RS"
+  },
+  "LUIZ CARLOS BUSATO": {
+   "cargo": "deputado",
+   "id": 141485,
+   "nome": "Luiz Carlos Busato",
+   "partido": "UNIÃO",
+   "uf": "RS",
+   "votou": 381,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Sim",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "MARCON": {
+   "cargo": "deputado",
+   "id": 160535,
+   "nome": "Marcon",
+   "partido": "PT",
+   "uf": "RS",
+   "votou": 389,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Sim",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "OSMAR TERRA": {
+   "cargo": "deputado",
+   "id": 73692,
+   "nome": "Osmar Terra",
+   "partido": "MDB",
+   "uf": "RS",
+   "votou": 356,
+   "ultimos": [
+    {
+     "data": "2025-12-16",
+     "voto": "Obstrução",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Suprimido o texto. Sim: 221; Não: 242; Abstenção: 2; Total: 465.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Suprimido o texto. Sim: 15; Não: 334; Total: 349.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "PAULO PAIM": {
+   "cargo": "senador",
+   "id": "825",
+   "nome": "Paulo Paim",
+   "partido": "PT",
+   "uf": "RS"
+  },
+  "PEDRO UCZAI": {
+   "cargo": "deputado",
+   "id": 160604,
+   "nome": "Pedro Uczai",
+   "partido": "PT",
+   "uf": "SC",
+   "votou": 368,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Sim",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovadas as Emendas de Redação nºs 1, 2 e 4. Sim: 408; Não: 3; Abstenção: 1; Total: 412.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "POMPEO DE MATTOS": {
+   "cargo": "deputado",
+   "id": 73486,
+   "nome": "Pompeo de Mattos",
+   "partido": "PDT",
+   "uf": "RS",
+   "votou": 376,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Sim",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Sim",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Suprimido o texto. Sim: 221; Não: 242; Abstenção: 2; Total: 465.",
+     "proposicao": ""
+    }
+   ]
+  },
+  "SANDERSON": {
+   "cargo": "deputado",
+   "id": 204416,
+   "nome": "Sanderson",
+   "partido": "PL",
+   "uf": "RS",
+   "votou": 393,
+   "ultimos": [
+    {
+     "data": "2025-12-17",
+     "voto": "Não",
+     "votacao": "Mantido o texto. Sim: 286; Não: 116; Total: 402.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-17",
+     "voto": "Obstrução",
+     "votacao": "Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvado o destaque. Sim: 310; Não: 85; Abstenção: 1; Total: 396.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Não",
+     "votacao": "Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.",
+     "proposicao": ""
+    },
+    {
+     "data": "2025-12-16",
+     "voto": "Sim",
+     "votacao": "Suprimido o texto. Sim: 221; Não: 242; Abstenção: 2; Total: 465.",
+     "proposicao": ""
+    }
+   ]
+  }
+ }
+}

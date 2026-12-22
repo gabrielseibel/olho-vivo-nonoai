@@ -11,6 +11,7 @@ import { join } from 'node:path';
 import type { AreaGasto, Contas, IndicadorConta } from '../lib/types';
 
 export const DIR_CONTAS = 'ingest/cache/contas';
+export const DIR_SIOPE = 'ingest/cache/siope';
 const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
 
 type Linha = [string, string, string, string, number];
@@ -103,12 +104,34 @@ function minimo(
   };
 }
 
-export function lerContas(ano: number, dir = DIR_CONTAS): Contas | null {
+/** Educação e FUNDEB declarados ao SIOPE (scripts/siope_fnde.py), para quando o RREO vem sem esses percentuais. */
+function doSiope(ano: number, dir: string): IndicadorConta[] {
+  const arq = join(dir, `${ano}.json`);
+  if (!existsSync(arq)) return [];
+  const d = JSON.parse(readFileSync(arq, 'utf8')) as { periodo: number; indicadores: { codigo: string; valor: number }[] };
+  const v = (c: string) => d.indicadores.find((i) => i.codigo === c)?.valor ?? null;
+  const fechado = d.periodo === 6;
+  const periodo = fechado ? `em ${ano}, declarado ao SIOPE (FNDE)` : `até o ${d.periodo}º bimestre de ${ano}, declarado ao SIOPE (FNDE)`;
+  const out: IndicadorConta[] = [];
+  const ind = (id: 'educacao' | 'fundeb', nome: string, regra: string, pct: number | null, ref: number, valor: number | null) => {
+    if (pct === null) return;
+    const ok = pct >= ref;
+    out.push({
+      id, nome, regra, tipo: 'minimo', pct: r2(pct), referencia: ref, valor, periodo,
+      situacao: ok ? 'ok' : fechado ? 'fora' : 'parcial',
+      texto: ok ? (fechado ? 'Cumpriu o mínimo no ano' : 'Acima do mínimo até agora') : fechado ? 'Ficou abaixo do mínimo no ano' : 'Abaixo do mínimo até agora; a regra vale para o ano inteiro',
+    });
+  };
+  ind('educacao', 'Educação', 'Pelo menos 25% dos impostos', v('1.1'), 25, v('8.2'));
+  ind('fundeb', 'Salário dos profissionais da educação', 'Pelo menos 70% do FUNDEB', v('1.2'), 70, null);
+  return out;
+}
+
+export function lerContas(ano: number, dir = DIR_CONTAS, dirSiope = DIR_SIOPE): Contas | null {
   const arq = join(dir, `${ano}.json`);
   if (!existsSync(arq)) return null;
   const d = JSON.parse(readFileSync(arq, 'utf8')) as Arquivo;
   const indicadores: IndicadorConta[] = [];
-  let semSaudeEducacao = false;
   let orcamento: Contas['orcamento'] = null;
   let investimentos: Contas['investimentos'] = null;
   let areas: AreaGasto[] = [];
@@ -125,7 +148,6 @@ export function lerContas(ano: number, dir = DIR_CONTAS): Contas | null {
       minimo('educacao', a14, 'MinimoAnualDasReceitasDeImpostosNaManutencaoEDesenvolvimentoDoEnsinoDemonstrativoSimplificado', 'Educação', (m) => `Pelo menos ${m}% dos impostos`, rr.bimestre, periodo),
       minimo('fundeb', a14, 'MinimoAnualDoFUNDEBNaRemuneracaoDoMagisterioComEducacaoInfantilEnsinoFundamentalEMedioDemonstrativoSimplificado', 'Salário dos profissionais da educação', (m) => `Pelo menos ${m}% do FUNDEB`, rr.bimestre, periodo),
     ].filter((x): x is IndicadorConta => !!x);
-    semSaudeEducacao = !ind.some((i) => i.id === 'saude' || i.id === 'educacao');
     indicadores.push(...ind);
 
     // Sem as intraorçamentárias (a prefeitura pagando a si mesma, como a contribuição patronal ao fundo de
@@ -210,12 +232,17 @@ export function lerContas(ano: number, dir = DIR_CONTAS): Contas | null {
     }
   }
 
+  // o que faltou no RREO e foi declarado ao SIOPE entra antes do gasto com pessoal
+  for (const x of doSiope(ano, dirSiope)) {
+    if (!indicadores.some((i) => i.id === x.id)) indicadores.splice(indicadores.findIndex((i) => i.id === 'pessoal') === -1 ? indicadores.length : indicadores.findIndex((i) => i.id === 'pessoal'), 0, x);
+  }
+  const ausentes = (['saude', 'educacao'] as const).filter((id) => !indicadores.some((i) => i.id === id)).map((id) => (id === 'saude' ? 'saúde' : 'educação'));
   if (!indicadores.length && !orcamento && !areas.length) return null;
   return {
     ano,
     bimestre: rr?.bimestre ?? null,
     indicadores,
-    semSaudeEducacao,
+    ausentes,
     orcamento,
     investimentos,
     areas,

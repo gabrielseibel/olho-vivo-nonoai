@@ -1,0 +1,119 @@
+{
+ "versao": 1,
+ "ano": 2025,
+ "periodo": 6,
+ "fonte": "SIOPE, Sistema de Informações sobre Orçamentos Públicos em Educação (FNDE/MEC), dados declarados pela prefeitura",
+ "baixadoEm": "2026-12-22",
+ "indicadores": [
+  {
+   "codigo": "1.1",
+   "nome": "Percentual de aplicação das receitas de impostos e transferências vinculadas à educação em MDE (mínimo de 25% para estados, DF e municípios)",
+   "valor": 28.07
+  },
+  {
+   "codigo": "1.4",
+   "nome": "Percentual das receitas do  FUNDEB não aplicadas no exercício (máximo de 10%)",
+   "valor": 0.32
+  },
+  {
+   "codigo": "2.1",
+   "nome": "Percentual dos recursos do FUNDEB aplicados na educação infantil",
+   "valor": 47.69
+  },
+  {
+   "codigo": "2.2",
+   "nome": "Percentual dos recursos do FUNDEB aplicados no ensino fundamental",
+   "valor": 51.56
+  },
+  {
+   "codigo": "2.4",
+   "nome": "Percentual das despesas com educação infantil em relação à despesa total com educação",
+   "valor": 40.2
+  },
+  {
+   "codigo": "2.5",
+   "nome": "Percentual das despesas com ensino fundamental em relação à despesa total com educação",
+   "valor": 49.66
+  },
+  {
+   "codigo": "2.8",
+   "nome": "Percentual das despesas em educação em relação às despesas de todas as áreas",
+   "valor": 24.4
+  },
+  {
+   "codigo": "4.1",
+   "nome": "Investimento educacional por aluno da educação infantil",
+   "valor": 15365.71
+  },
+  {
+   "codigo": "4.2",
+   "nome": "Investimento educacional por aluno do ensino fundamental",
+   "valor": 17470.53
+  },
+  {
+   "codigo": "4.5",
+   "nome": "Investimento educacional por aluno da educação de jovens e adultos",
+   "valor": 15365.71
+  },
+  {
+   "codigo": "4.8",
+   "nome": "Investimento educacional por aluno da educação básica",
+   "valor": 17830.34
+  },
+  {
+   "codigo": "4.9",
+   "nome": "Investimento educacional por aluno",
+   "valor": 17830.34
+  },
+  {
+   "codigo": "4.10",
+   "nome": "Despesa com professores por aluno da educação básica",
+   "valor": 8566.37
+  },
+  {
+   "codigo": "4.11",
+   "nome": "Despesas com profissionais não docentes da área educacional por aluno da educação básica",
+   "valor": 597.54
+  },
+  {
+   "codigo": "1.2",
+   "nome": "Percentual de aplicação do FUNDEB na remuneração dos profissionais da educação (mínimo de 70%) - Inciso XXII, Portaria Conjunta MGI/MF/CGU Nº 33 de30-08-2023",
+   "valor": 91.66
+  },
+  {
+   "codigo": "1.3",
+   "nome": "Percentual de aplicação do FUNDEB em despesas com MDE, que não remuneração dos profissionais da educação (máximo de 30%)",
+   "valor": 8.02
+  },
+  {
+   "codigo": "7.1",
+   "nome": "Superávit/Déficit do ente federado no exercício",
+   "valor": 13881487.16
+  },
+  {
+   "codigo": "7.2",
+   "nome": "Saldo financeiro do FUNDEB no exercício atual",
+   "valor": 35152.18
+  },
+  {
+   "codigo": "4.15",
+   "nome": "Investimento educacional por aluno da educação infantil - pre-escola",
+   "valor": 15365.71
+  },
+  {
+   "codigo": "7.3",
+   "nome": "Recursos do FUNDEB do exercício não utilizado",
+   "valor": 39877.31
+  },
+  {
+   "codigo": "8.1",
+   "nome": "Valor exigido de aplicação de impostos em MDE (Mínimo de 25%)",
+   "valor": 16110643.5
+  },
+  {
+   "codigo": "8.2",
+   "nome": "Valor aplicado em MDE da receita de impostos",
+   "valor": 18089011.9
+  }
+ ]
+}

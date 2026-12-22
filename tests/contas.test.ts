@@ -1,12 +1,13 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { lerContas } from '../ingest/contas';
 import { classificarReceita } from '../ingest/receitas';
 
 const A14 = 'RREO-Anexo 14';
+const SEM_SIOPE = '/nao/existe';
 const S = 'DemonstrativoSimplificadoBalancoOrcamentario';
 const SAUDE = 'AplicacaoTotalDasDespesasComAcoesEServicosPublicosDeSaude';
 const MDE = 'MinimoAnualDasReceitasDeImpostosNaManutencaoEDesenvolvimentoDoEnsinoDemonstrativoSimplificado';
@@ -49,7 +50,7 @@ function arquivo(bimestre: number, extra: unknown[][] = [], pessoal = 41.11) {
 }
 
 test('regras da lei: mínimos de saúde e educação e limite de pessoal, com o período certo', () => {
-  const c = lerContas(2026, arquivo(5))!;
+  const c = lerContas(2026, arquivo(5), SEM_SIOPE)!;
   const saude = c.indicadores.find((i) => i.id === 'saude')!;
   assert.equal(saude.pct, 14.2);
   assert.equal(saude.situacao, 'parcial'); // abaixo do mínimo, mas o ano não fechou
@@ -59,17 +60,33 @@ test('regras da lei: mínimos de saúde e educação e limite de pessoal, com o 
   assert.equal(p.situacao, 'ok');
   assert.equal(p.periodo, 'nos 12 meses até junho de 2026');
   assert.deepEqual(p.marcas, [48.6, 51.3]);
-  assert.equal(c.semSaudeEducacao, false);
+  assert.deepEqual(c.ausentes, []);
+});
+
+test('SIOPE completa a educação quando o RREO vem sem ela', () => {
+  const dir = arquivo(6);
+  const sem = JSON.parse(readFileSync(join(dir, '2026.json'), 'utf8'));
+  sem.rreo.linhas = sem.rreo.linhas.filter((l: unknown[]) => l[1] !== MDE);
+  writeFileSync(join(dir, '2026.json'), JSON.stringify(sem));
+  const siope = mkdtempSync(join(tmpdir(), 'siope-'));
+  writeFileSync(join(siope, '2026.json'), JSON.stringify({ periodo: 6, indicadores: [{ codigo: '1.1', valor: 27.29 }, { codigo: '1.2', valor: 89.03 }, { codigo: '8.2', valor: 1000 }] }));
+  const c = lerContas(2026, dir, siope)!;
+  const ed = c.indicadores.find((i) => i.id === 'educacao')!;
+  assert.equal(ed.pct, 27.29);
+  assert.match(ed.periodo, /SIOPE/);
+  assert.equal(c.indicadores.at(-1)!.id, 'pessoal'); // pessoal continua por último
+  assert.deepEqual(c.ausentes, []);
+  assert.deepEqual(lerContas(2026, dir, join(siope, 'nada'))!.ausentes, ['educação']);
 });
 
 test('ano fechado: abaixo do mínimo vira "ficou abaixo" e o resultado aparece', () => {
-  const c = lerContas(2026, arquivo(6, [], 52))!;
+  const c = lerContas(2026, arquivo(6, [], 52), SEM_SIOPE)!;
   assert.equal(c.indicadores.find((i) => i.id === 'saude')!.situacao, 'fora');
   const p = c.indicadores.find((i) => i.id === 'pessoal')!;
   assert.equal(p.situacao, 'atencao');
   assert.match(p.texto, /prudencial/);
   assert.equal(c.orcamento!.resultado, 100);
-  assert.equal(lerContas(2026, arquivo(5))!.orcamento!.resultado, null);
+  assert.equal(lerContas(2026, arquivo(5), SEM_SIOPE)!.orcamento!.resultado, null);
 });
 
 test('arrecadado e gasto sem as intraorçamentárias, quando o Anexo 01 traz', () => {
@@ -77,7 +94,7 @@ test('arrecadado e gasto sem as intraorçamentárias, quando o Anexo 01 traz', (
     ['RREO-Anexo 01', 'ReceitasExcetoIntraOrcamentarias', 'RECEITAS (EXCETO INTRA)', 'Até o Bimestre (c)', 880],
     ['RREO-Anexo 01', 'DespesasExcetoIntraOrcamentarias', 'DESPESAS (EXCETO INTRA)', 'DESPESAS EMPENHADAS ATÉ O BIMESTRE (f)', 790],
     ['RREO-Anexo 01', 'DespesasExcetoIntraOrcamentarias', 'DESPESAS (EXCETO INTRA)', 'DESPESAS PAGAS ATÉ O BIMESTRE (j)', 600],
-  ]))!;
+  ]), SEM_SIOPE)!;
   assert.equal(c.orcamento!.arrecadado, 880);
   assert.equal(c.orcamento!.empenhado, 790);
   assert.equal(c.orcamento!.pago, 600);
@@ -86,12 +103,12 @@ test('arrecadado e gasto sem as intraorçamentárias, quando o Anexo 01 traz', (
 });
 
 test('gasto por área: só funções de governo, com nomes do dia a dia, e investimentos', () => {
-  const c = lerContas(2026, arquivo(5))!;
+  const c = lerContas(2026, arquivo(5), SEM_SIOPE)!;
   assert.deepEqual(c.areas.map((a) => a.nome), ['Educação', 'Saúde', 'Estradas e transporte']); // subfunção "Atenção Básica" fica de fora
   assert.equal(c.areas[0].pct, 50);
   assert.equal(c.investimentos!.empenhado, 90);
   assert.equal(c.investimentos!.pct, 10);
-  assert.equal(lerContas(2025, arquivo(5)), null);
+  assert.equal(lerContas(2025, arquivo(5), SEM_SIOPE), null);
 });
 
 test('emendas Pix têm grupo próprio nas receitas', () => {

@@ -104,7 +104,11 @@ export function SecaoContas() {
               {c.indicadores.map((i) => <Indicador key={i.id} i={i} />)}
             </ul>
             <div className="space-y-1.5 border-t border-linha px-4 py-3 text-[12.5px] leading-snug text-suave">
-              {c.semSaudeEducacao && <p>O relatório de {c.ano} entregue ao Tesouro veio sem os percentuais de saúde e educação.</p>}
+              {c.ausentes.length > 0 && (
+                <p>
+                  Os relatórios de {c.ano} entregues ao Tesouro{c.ausentes.includes('educação') ? ' e ao FNDE' : ''} vieram sem o percentual de {c.ausentes.join(' e ')}.
+                </p>
+              )}
               <p>
                 A Constituição manda aplicar ao menos 15% dos impostos em saúde e 25% em educação. A Lei de Responsabilidade Fiscal limita o gasto com pessoal da prefeitura a 54% da receita corrente líquida. A linha na barra marca a regra.
               </p>

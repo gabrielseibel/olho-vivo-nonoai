@@ -281,8 +281,8 @@ export interface Contas {
   /** último bimestre do RREO entregue (6 = ano fechado) */
   bimestre: number | null;
   indicadores: IndicadorConta[];
-  /** o relatório veio sem os percentuais de saúde e educação */
-  semSaudeEducacao: boolean;
+  /** regras que não vieram em nenhum relatório (RREO nem SIOPE): 'saúde', 'educação' */
+  ausentes: string[];
   /** resultado: arrecadado − empenhado, só no ano fechado */
   orcamento: { periodo: string; previsto: number; arrecadado: number; empenhado: number; liquidado: number; pago: number; resultado: number | null; restosAPagar: number | null } | null;
   investimentos: { periodo: string; empenhado: number; liquidado: number; pct: number } | null;
@@ -317,6 +317,44 @@ export interface Eleitos {
   candidatosVereador: number;
 }
 
+// ---- emendas parlamentares (Portal da Transparência) e quem as mandou (Câmara dos Deputados e Senado) ----
+export interface VotoDeputado { data: string; voto: string; votacao: string; proposicao: string }
+export interface Parlamentar {
+  cargo: 'deputado' | 'senador';
+  id: number | string;
+  nome: string;
+  partido: string;
+  uf: string;
+  /** votações nominais do Plenário da Câmara no ano em que votou */
+  votou?: number;
+  ultimos?: VotoDeputado[];
+}
+export interface RecebimentoEmenda {
+  emenda: string;
+  /** AAAA-MM em que o dinheiro chegou */
+  mes: string;
+  favorecido: string;
+  valor: number;
+  tipo: 'pix' | 'definida' | 'bancada' | 'comissao' | 'relator' | 'outra';
+  area: string;
+  objeto: string;
+  anoEmenda: number | null;
+}
+export interface AutorEmenda { autor: string; rotulo: string; total: number; itens: RecebimentoEmenda[]; parlamentar?: Parlamentar | null }
+export interface Emendas {
+  ano: number;
+  mes: number | null;
+  total: number;
+  quantidade: number;
+  porAno: { ano: number; total: number }[];
+  autores: AutorEmenda[];
+  favorecidos: { nome: string; total: number }[];
+  votacoesPlenario: number | null;
+  fonte: string;
+  fonteVotacoes: string | null;
+  baixadoEm: string;
+}
+
 export interface Dataset {
   geradoEm: string;
   /** até quando vão os dados na fonte (ex.: "Base de dados atualizada até" do portal) */
@@ -340,6 +378,8 @@ export interface Dataset {
   contas?: Contas | null;
   /** prefeito, vice e vereadores da eleição cujo mandato inclui o ano (só no ano inteiro) */
   eleitos?: Eleitos | null;
+  /** emendas parlamentares que chegaram no período */
+  emendas?: Emendas | null;
   fotos?: Record<string, FotoCredito>;
   pessoalResumo?: PessoalResumo | null;
   /** no resumo.json (primeira tela): quantas empresas há no total, já que só vêm as 5 maiores */

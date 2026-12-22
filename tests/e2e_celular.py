@@ -175,6 +175,23 @@ with sync_playwright() as p:
             pg.goto(URL + f'/{_ANOS["padrao"]}/{_MESES[-1]:02d}/', wait_until='networkidle')
             conferir(pg.get_by_role('heading', name='O que a lei exige').count() == 0, 'as regras da lei apareceram na tela de um mês')
 
+    # Emendas parlamentares (Portal da Transparência) e votações dos deputados (Câmara)
+    _emd = json.load(open(f'public/dados/{_ANOS["padrao"]}/resumo.json')).get('emendas')
+    if _emd and _emd['autores']:
+        pg.goto(URL + '/', wait_until='networkidle')
+        expect(pg.get_by_role('heading', name='Emendas parlamentares')).to_be_visible(timeout=10000)
+        _a = _emd['autores'][0]
+        _sum = pg.locator('section[aria-labelledby="emendas"] summary').filter(has_text=_a['autor']).first
+        _sum.click()
+        _it = _a['itens'][0]
+        if _it['objeto']:
+            expect(pg.locator('section[aria-labelledby="emendas"]').get_by_text(_it['objeto'][:30]).first).to_be_visible()
+        _dep = next((x for x in _emd['autores'] if (x.get('parlamentar') or {}).get('cargo') == 'deputado' and x['parlamentar'].get('votou') is not None), None)
+        if _dep and _emd.get('votacoesPlenario'):
+            if _dep['autor'] != _a['autor']:
+                pg.locator('section[aria-labelledby="emendas"] summary').filter(has_text=_dep['autor']).first.click()
+            expect(pg.get_by_text(f"de {_emd['votacoesPlenario']:,}".replace(',', '.') + ' votações nominais').first).to_be_visible()
+
     # Quem foi eleito (TSE): prefeito, vice e vereadores, só no ano inteiro
     _ele = json.load(open(f'public/dados/{_ANOS["padrao"]}/resumo.json')).get('eleitos')
     if _ele:

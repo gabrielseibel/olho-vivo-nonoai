@@ -8,6 +8,7 @@ import { CATEGORIAS } from '../labels';
 import { useNav } from '../nav';
 import { Barra, Cartao, cx, IconeCategoria, Titulo } from '../ui';
 import { SecaoContas } from './Contas';
+import { SecaoEmendas } from './Emendas';
 import { SecaoEleitos } from './Eleitos';
 import { SecaoReceitas } from './Receitas';
 
@@ -134,6 +135,8 @@ export function TelaResumo() {
       {!r.periodo && <MesAMes />}
 
       <SecaoReceitas />
+
+      <SecaoEmendas />
 
       <section aria-labelledby="categorias">
         <Titulo id="categorias">Para onde vai o dinheiro</Titulo>

@@ -8,6 +8,7 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { lerContas } from './contas';
 import { lerEleitos } from './eleitos';
+import { lerEmendas } from './emendas';
 import { lerReceitas } from './receitas';
 
 const RAIZ = 'public/dados';
@@ -19,12 +20,14 @@ for (const ano of existsSync(RAIZ) ? readdirSync(RAIZ).filter((x) => /^\d{4}$/.t
     const receitas = lerReceitas(Number(ano), mes);
     const contas = mes ? undefined : lerContas(Number(ano));
     const eleitos = mes ? undefined : lerEleitos(Number(ano));
+    const emendas = lerEmendas(Number(ano), mes);
     for (const nome of ['resumo.json', 'extrato.json']) {
       const arq = join(dir, nome);
       if (!existsSync(arq)) continue;
       const ds = JSON.parse(readFileSync(arq, 'utf8'));
       if (!ds || typeof ds !== 'object') continue;
       ds.receitas = receitas;
+      ds.emendas = emendas;
       if (!mes) {
         ds.contas = contas;
         ds.eleitos = eleitos;
