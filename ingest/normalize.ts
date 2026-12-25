@@ -48,7 +48,8 @@ function proporcaoMaiusculas(s: string) {
 }
 
 export function limparEspacos(s: string): string {
-  return s.replace(/\s+/g, ' ').replace(/\s+([,.;:!?])/g, '$1').trim();
+  // "Empenho referenteFérias" (palavras coladas no sistema da prefeitura) → "Empenho referente Férias"
+  return s.replace(/\b(referente|REFERENTE)(?=[A-ZÀ-Ý][a-zà-ÿ])/g, '$1 ').replace(/\s+/g, ' ').replace(/\s+([,.;:!?])/g, '$1').trim();
 }
 
 export function limparDescricao(original: string): string {
@@ -77,7 +78,7 @@ export function limparDescricao(original: string): string {
 }
 
 const MINUSCULAS = new Set(['de', 'da', 'do', 'das', 'dos', 'e', 'em', 'para', 'a', 'o', 'p/']);
-const MANTER = new Set(['ME', 'MEI', 'EPP', 'EIRELI', 'S/A', 'SA', 'S.A.', 'II', 'III', 'IV', 'RS', 'SC', 'BR']);
+const MANTER = new Set(['S.A', 'ME', 'MEI', 'EPP', 'EIRELI', 'S/A', 'SA', 'S.A.', 'II', 'III', 'IV', 'RS', 'SC', 'BR']);
 
 // A Receita Federal guarda razões sociais sem acento; devolve os acentos das palavras comuns.
 const ACENTOS: Record<string, string> = Object.fromEntries(
