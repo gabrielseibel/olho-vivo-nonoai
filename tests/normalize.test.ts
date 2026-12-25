@@ -28,3 +28,11 @@ test('privacidade: CPF mascarado, CNPJ completo', () => {
   assert.equal(formatarDocumento('12345678901', 'PF'), '***.456.789-**');
   assert.equal(formatarDocumento('87613428000198', 'PJ'), '87.613.428/0001-98');
 });
+
+test('privacidade: CPF escrito na descrição sai mascarado', () => {
+  const t = ocultarPacientes('Bloqueio judicial da paciente Ana Souza CPF (123.456.789-00), processo 50168123420264047117');
+  assert.ok(!t.includes('123.456.789-00') && !t.includes('Ana Souza'), t);
+  assert.ok(t.includes('***.456.789-**') && t.includes('50168123420264047117'), t);
+  assert.equal(ocultarPacientes('Diária CPF: 12345678900'), 'Diária CPF: ***.456.789-**');
+  assert.equal(ocultarPacientes('CNPJ 12.345.678/0001-90'), 'CNPJ 12.345.678/0001-90');
+});

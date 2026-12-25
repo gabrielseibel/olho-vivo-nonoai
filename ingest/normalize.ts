@@ -160,8 +160,15 @@ const FIM_DO_NOME = new Set([
   'consulta', 'consultas', 'exame', 'exames', 'tratamento', 'cirurgia', 'hemodiálise', 'hemodialise', 'sessão', 'sessao',
   'retorno', 'acompanhante', 'acompanhado', 'acompanhada', 'residente', 'internado', 'internada', 'conforme', 'ref',
 ]);
+/** CPF escrito no meio do texto ("CPF 123.456.789-00", "CPF: 12345678900"): mascarado como no resto do site. */
+export function ocultarCpfs(texto: string): string {
+  return texto
+    .replace(/(?<!\d)\d{3}\.(\d{3})\.(\d{3})-\d{2}(?!\d)/g, '***.$1.$2-**')
+    .replace(/(\bCPF\b\s*(?:n[º°o.]*\s*)?:?\s*)\d{3}(\d{3})(\d{3})\d{2}(?!\d)/gi, '$1***.$2.$3-**');
+}
+
 export function ocultarPacientes(texto: string): string {
-  return (texto ?? '').replace(/\b(pacientes?|gestantes?)\b(\s*:?\s+)([^\s,.;:()/]+(?:\s+[^\s,.;:()/]+){0,7})/gi, (m, chave: string, sep: string, resto: string) => {
+  return ocultarCpfs(texto ?? '').replace(/\b(pacientes?|gestantes?)\b(\s*:?\s+)([^\s,.;:()/]+(?:\s+[^\s,.;:()/]+){0,7})/gi, (m, chave: string, sep: string, resto: string) => {
     const toks = resto.split(/\s+/);
     const nome: string[] = [];
     let n = 0;

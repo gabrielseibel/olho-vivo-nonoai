@@ -9,8 +9,9 @@ atualizado todo dia) traz, entre outros:
   EmendasParlamentares_Parcerias.csv        objeto das parcerias (fundo a fundo, Transferegov)
   EmendasParlamentares_PlanodeTrabalhoTransferenciasEspeciais.csv   em que a "emenda Pix" vai ser usada
 
-Entram os favorecidos com sede na cidade (prefeitura, fundos municipais, hospital, associações). Pessoa física
-aparece só como "Pessoa física", sem nome nem CPF.
+Entram os favorecidos com sede na cidade que são órgãos públicos ou entidades sem fins lucrativos (prefeitura, fundos
+municipais, hospital, associações). Ficam de fora empresas e pessoas físicas: nesses casos o dinheiro é pagamento de
+um órgão federal a um fornecedor que tem sede na cidade, e não verba que chegou à cidade.
 
 Grava ingest/cache/emendas/emendas.json. Uso: python3 scripts/emendas_cgu.py [--zip ARQUIVO_JA_BAIXADO]
 """
@@ -65,6 +66,9 @@ def nome_entidade(s):
     return ' '.join(p)
 
 
+EMPRESA = re.compile(r'sociedade (empres|an[oô]nima|simples)|empres[aá]ri|eireli|empresa individual|microempreendedor|limitada', re.I)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--zip')
@@ -88,19 +92,22 @@ def main():
     z = zipfile.ZipFile(caminho)
 
     # 1) quanto chegou a cada favorecido da cidade
-    receb = []
+    receb, fora = [], defaultdict(float)
     for r in linhas(z, 'EmendasParlamentares_PorFavorecido.csv'):
         if sem_acento(r['Município Favorecido']) != alvo or r['UF Favorecido'].strip() != uf:
             continue
         pf = 'FISICA' in sem_acento(r['Tipo Favorecido'])
+        if pf or EMPRESA.search(r['Natureza Jurídica'] or ''):
+            fora['pessoa física' if pf else 'empresas'] += valor(r['Valor Recebido'])
+            continue
         am = r['Ano/Mês'].strip()
         receb.append({
             'emenda': r['Código da Emenda'].strip(),
             'autor': r['Nome do Autor da Emenda'].strip(),
             'tipo': r['Tipo de Emenda'].strip(),
             'mes': f'{am[:4]}-{am[4:6]}' if len(am) == 6 else am,
-            'favorecido': 'Pessoa física' if pf else nome_entidade(r['Favorecido']),
-            'cnpj': '' if pf else re.sub(r'\D', '', r['Código do Favorecido']),
+            'favorecido': nome_entidade(r['Favorecido']),
+            'cnpj': re.sub(r'\D', '', r['Código do Favorecido']),
             'natureza': texto(r['Natureza Jurídica']),
             'valor': valor(r['Valor Recebido']),
         })
@@ -149,6 +156,8 @@ def main():
     anos = defaultdict(float)
     for x in receb:
         anos[x['mes'][:4]] += x['valor']
+    if fora:
+        print('fora (pagamentos a fornecedores, não verba para a cidade): ' + ', '.join(f'{k} R$ {v:,.0f}' for k, v in fora.items()))
     print(f'{nome}/{uf}: {len(receb)} recebimentos de {len(codigos)} emendas; por ano: '
           + ', '.join(f'{k} R$ {v:,.0f}' for k, v in sorted(anos.items())))
     if not receb:
