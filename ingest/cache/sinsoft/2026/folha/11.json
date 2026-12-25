@@ -10882,7 +10882,7 @@
 "total": 0.0
 }
 },
-"coletadoEm": "2026-12-24T05:17:10-03:00",
+"coletadoEm": "2026-12-25T06:51:12-03:00",
 "fonte": "https://sistema.sinsoft.com.br/portal.nonoai-rs/WebPessoal.aspx",
 "nota": "Em Nonoai a folha sai em PDF sem o tipo de vínculo, sem a secretaria e sem dizer quem recebe função gratificada (FG). Aqui, cargo em comissão (CC) é quem tem o salário-base igual a um dos valores de CC da tabela salarial do mês; efetivo é o cargo de carreira (\"EST\", \"estatutário\" ou valor da tabela de carreira); o setor foi deduzido pelo cargo. \"Outros valores do mês\" juntam adicionais, gratificações (inclusive FG), horas extras e férias. Descontos legais são a previdência e o imposto de renda, como o PDF publica. A Câmara de Vereadores tem folha própria, no botão acima.",
 "camara": {
