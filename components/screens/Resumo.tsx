@@ -246,6 +246,9 @@ export function TelaResumo() {
           <a className="font-semibold text-marca underline underline-offset-2" href={ds.links.dadosAbertos} target="_blank" rel="noopener noreferrer">dados abertos</a>.
         </p>
         <p>O total de {porExtenso(r.total)} é o valor empenhado, ou seja, reservado para pagar. Cada gasto mostra quanto já foi entregue e transferido.</p>
+        <p className="pt-1">
+          <a className="inline-flex h-11 items-center rounded-xl border border-linha bg-white px-4 text-[15px] font-semibold text-marca" href="https://gabrielseibel.github.io/olho-vivo/">Ver outras cidades</a>
+        </p>
       </footer>
 
       <Detalhes p={pilha} />
