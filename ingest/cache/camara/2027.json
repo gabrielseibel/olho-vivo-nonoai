@@ -1,0 +1,100 @@
+{
+ "versao": 1,
+ "ano": 2027,
+ "fonte": "Câmara dos Deputados (dados abertos: deputados e votações do Plenário) e Senado Federal (senadores em exercício)",
+ "baixadoEm": "2027-01-01",
+ "votacoesPlenario": 0,
+ "parlamentares": {
+  "AFONSO HAMM": {
+   "cargo": "deputado",
+   "id": 136811,
+   "nome": "Afonso Hamm",
+   "partido": "PP",
+   "uf": "RS"
+  },
+  "AFONSO MOTTA": {
+   "cargo": "deputado",
+   "id": 178835,
+   "nome": "Afonso Motta",
+   "partido": "PDT",
+   "uf": "RS"
+  },
+  "ANY ORTIZ": {
+   "cargo": "deputado",
+   "id": 220549,
+   "nome": "Any Ortiz",
+   "partido": "CIDADANIA",
+   "uf": "RS"
+  },
+  "CARLOS GOMES": {
+   "cargo": "deputado",
+   "id": 178962,
+   "nome": "Carlos Gomes",
+   "partido": "REPUBLICANOS",
+   "uf": "RS"
+  },
+  "COVATTI FILHO": {
+   "cargo": "deputado",
+   "id": 178963,
+   "nome": "Covatti Filho",
+   "partido": "PP",
+   "uf": "RS"
+  },
+  "DANIEL TRZECIAK": {
+   "cargo": "deputado",
+   "id": 204409,
+   "nome": "Daniel Trzeciak",
+   "partido": "PSDB",
+   "uf": "RS"
+  },
+  "DANRLEI DE DEUS HINTERHOLZ": {
+   "cargo": "deputado",
+   "id": 160552,
+   "nome": "Danrlei de Deus Hinterholz",
+   "partido": "PSD",
+   "uf": "RS"
+  },
+  "GIOVANI CHERINI": {
+   "cargo": "deputado",
+   "id": 160673,
+   "nome": "Giovani Cherini",
+   "partido": "PL",
+   "uf": "RS"
+  },
+  "HEITOR SCHUCH": {
+   "cargo": "deputado",
+   "id": 178964,
+   "nome": "Heitor Schuch",
+   "partido": "PSB",
+   "uf": "RS"
+  },
+  "LUIS CARLOS HEINZE": {
+   "cargo": "senador",
+   "id": "1186",
+   "nome": "Luis Carlos Heinze",
+   "partido": "PP",
+   "uf": "RS"
+  },
+  "MARCON": {
+   "cargo": "deputado",
+   "id": 160535,
+   "nome": "Marcon",
+   "partido": "PT",
+   "uf": "RS"
+  },
+  "PAULO PAIM": {
+   "cargo": "senador",
+   "id": "825",
+   "nome": "Paulo Paim",
+   "partido": "PT",
+   "uf": "RS"
+  },
+  "POMPEO DE MATTOS": {
+   "cargo": "deputado",
+   "id": 73486,
+   "nome": "Pompeo de Mattos",
+   "partido": "PDT",
+   "uf": "RS"
+  }
+ }
+}
